@@ -1,11 +1,11 @@
 ---
 schema_version: 2
 id: "330016397-en"
-title: "Enforcement Rules of KONEX Market Listing Regulation 20260701"
+title: "Enforcement Rules of KONEX Market Listing Regulation 20260923"
 source_url: "https://rule.krx.co.kr/out/regulation/regulationViewPop.do"
-collected_at: "2026-10-28T13:34:23.906010Z"
-content_hash: "29a7b0867bf8068e4c946f1f00f38034ee28792dc355825adc55eb6b48083132"
-body_hash: "ee464ad724cb95b3c15444221e4e892a8c406cd04cae413b2d036a3e329dd6b2"
+collected_at: "2026-11-30T07:55:53.025869Z"
+content_hash: "1ad8e2d076d141c45b9018631ddab72b83dff48c5b66b1f5c6527c3e068c1891"
+body_hash: "90463397ebb2db64fda3128ac09f79eab7ca875edcacc6a25349ae1bcfe46f77"
 document_type: "rule"
 language: "en"
 conversion_status: "converted"
@@ -14,11 +14,11 @@ category: "업무규정 / 코넥스시장규정"
 effective_date: "2026-09-23"
 published_date: "2026-09-23"
 source_id: "330016397"
-file_name: "Enforcement Rules of KONEX Market Listing Regulation_20260701.pdf"
+file_name: "Enforcement Rules of KONEX Market Listing Regulation_20260923.pdf"
 raw_path: "en/rules/enforcement-rules-of-konex-market-listing-regulation-20260701-330016397-en/raw/english-full-text.pdf"
 text_path: "en/rules/enforcement-rules-of-konex-market-listing-regulation-20260701-330016397-en/attachments/english-full-text.md"
-file_content_hash: "3dda046eb271612118b6674077608701d9e357c12bd247c2eb10b6c8bccc17dc"
-raw_file_hash: "3dda046eb271612118b6674077608701d9e357c12bd247c2eb10b6c8bccc17dc"
+file_content_hash: "e15ccc046b83a8fa68c7fb2643bae45c300946c7d181940cdecaf3bd1db254d4"
+raw_file_hash: "e15ccc046b83a8fa68c7fb2643bae45c300946c7d181940cdecaf3bd1db254d4"
 converter_version: "2+pdf-coordinate-order-v2"
 preservation_status: "preserved"
 quality_status: "ok"
@@ -43,7 +43,7 @@ March 8, 2021; October 27, 2021; December 10, 2021
 April 28, 2022; July 5, 2022, December 9, 2022
 June 14, 2024
 March 18, 2025
-May 15, 2026; July 1, 2026
+May 15, 2026; July 1, 2026; September 23, 2026
 
 This  English  version  does  not  warrant  or  assume  any  liability  or  responsibility  for  the
 accuracy,  completeness  or  usefulness  of  any  information  contained  herein.  Only  Korean
@@ -188,7 +188,7 @@ bankruptcy), 7, 9 (limited to a case where the appointment contract for the desi
 is  terminated  after  the  occurrence  of  causes  stated  in  [§28(1)7,  10  and  [§28(2)2]  of  the
 Regulation.[June 26, 2014] (Amended on January 31, 2018)
 
-(4)In order to  deliberate on whether to  take an action within 15 days (if there is  a need for
+(4)In order to  deliberate on whether to  take an action within 15 days  (if there is  a need for
 additional investigation, the period may be extended within 15 days) for the date on which any
 of cases stipulated in each subparagraph of [§7(3)] of the Regulation is identified, The KONEX
 Market  Listing  and  Disclosure  Committee  (hereinafter  referred  to  as  “the  Committee”)
@@ -236,7 +236,7 @@ evidence thereof; and
 
 2.Other documents that the Exchange deems necessary in relation to the objection.
 
-(2)  If  an objection is  filed pursuant  to  paragraph (1), the Exchange shall hold  a Committee
+(2)  If  an objection is  filed pursuant  to  paragraph (1),  the Exchange shall hold  a Committee
 meeting  and  grant  the  representative  of  the  designated  advisor  concerned  an  opportunity  to
 state his/her opinion. (Amended on March 11, 2020)
 
@@ -309,7 +309,7 @@ CHAPTER III. LISTING
 
 §12. Documents to Be Submitted for Initial Listing, etc.
 
-(1) “Application for initial listing (hereinafter referred to as  “the initial listing application”)
+(1) “Application for initial listing (hereinafter referred to as “the initial listing application”)
 stipulated in the Enforcement Rules” in [§12(2)] of the Regulation shall refer to [Listing Form
 No. 3] and “report for listing eligibility (hereinafter referred to as “the listing eligibility report”)
 prepared by the designated advisor in charge shall refer to [Listing Form No. 4]. (Amended on
@@ -351,9 +351,9 @@ transfer agent for the provision of transfer agent services, etc.; the same here
 
 10. The KONEX Market listing agreement;
 
-11.   The  written  small  and  medium  enterprise  certificate  pursuant  to  Article  2  of  the
-
-Framework Act on Small and Medium Enterprises;
+11.   Documents proving that the entity is a small and medium-sized enterprise pursuant to
+Article  2  of  the  Framework  Act  on  Small  and  Medium  Enterprises  (provided  that  a
+market transfer company is excluded); (Amended on September 23, 2026)
 
 12. In addition, other documents that are deemed necessary by the Exchange.
 
@@ -398,9 +398,10 @@ any of following subparagraphs:
 2.  KRW 5,000.
 
 (2) Paragraph (1) shall apply mutatis mutandis to the case of stock split or reverse stock split
-among the reasons for listing changes pursuant to [§19]of the Regulations.
 
 7
+
+among the reasons for listing changes pursuant to [§19]of the Regulations.
 
 §13-2. [Deleted on June 11, 2015]
 
@@ -422,7 +423,7 @@ mean any of the following subparagraphs:
 2.  Transfer into capital pursuant to Article 30 of the Assets Revaluation Act.
 
 (3) “Documents stipulated in the Enforcement Rules” in [§13-2(2)4] of the Regulation shall
-refer to  documents,  issued by the Korea Securities Depository (KSD), which can prove the
+refer to  documents, issued by the Korea Securities Depository (KSD), which can prove the
 mandatory holding of stocks, etc. of designated institutional investors. Provided that, if stocks,
 etc. issued by the technology evaluation corporations is not registered electronically yet, they
 may  be  replaced  with  a  certificate  of  storage  of  the  stocks,  etc.  owned  by  the  designated
@@ -447,9 +448,9 @@ may be deferred until the day before the date of initial listing. (Amended on Se
 
 (1)  In  examining  a  technology  evaluation  corporation  that  applied  for  initial  listing,  the
 Exchange  may  request  an  expert  group  to  provide  advice  on  the  professional  and  objective
-information on the technology of industry and the relevant field to which the corporation that
 8
 
+information on the technology of industry and the relevant field to which the corporation that
 applied for initial listing belongs. (Amended on December 29, 2016)
 
 (2) The Exchange may hold an expert meeting if it deems necessary to consult the expert
@@ -459,14 +460,14 @@ group pursuant to paragraph (1).
 
 §13-5.Calculation of Number of Investors Participating in Crowdfunding, etc.
 
-(1)“Requirements stipulated in  the Enforcement  Rules” in  the proviso to  [§13-2(3)2] of the
+(1)“Requirements stipulated in  the Enforcement  Rules” in  the proviso to [§13-2(3)2] of the
 Regulation shall refer to the completion of a training course for listing support established by
 the Exchange. [June 19, 2017]
 
 (2)  Pursuant  to  the  latter  part  of  [§13-2(3)3]  of  the  Regulation,  the  number  of  investors
 participating in crowdfunding shall be calculated by subtracting the number of persons falling
 under each of the following subparagraphs from the number of investors who have invested in
-stocks through the online small investment brokerage (hereinafter referred to as  “the online
+stocks through the online small investment brokerage (hereinafter referred to as “the online
 small investment brokerage”) stated in [§2(18)] of the Regulation: (Amended on June 10, 2016)
 
 1.An investor whose investment amount is less than KRW 500,000;
@@ -536,28 +537,65 @@ unavoidable.
 
 [December 29, 2016]
 
-§13-7.Recommendation Institutions
+§13-7. Recommendation Institutions
 
 “Recommendation  institution  prescribed  in  the  Enforcement  Rules”  in  [§13-2(5)]  of  the
 Regulation shall refer to an institution falling under any of the following subparagraphs:
 
 1. The Korea Credit Guarantee Fund under the Credit Guarantee Fund Act;
 
-2. The Korea Technology Finance Corporation under the Technology Guarantee Fund Act;
+2. The Korea Technology Finance Corporation under the Technology Guarantee Fund
+
+Act;
 
 3. Industrial Bank of Korea under the Industrial Bank of Korea Act;
 
-4.Korea Growth Investment Management Co., Ltd. registered as a specialized private
+4. Korea Growth Investment Management Co., Ltd. registered as a specialized private
 
 equity investment business pursuant to Article 249-3 of the Act; or
 
-5.The Center for Creative Economy Innovation under Article 24-4(1) of the Enforcement
+5. The Center for Creative Economy Innovation under Article 24-4(1) of the Enforcement
 
 Decree of the Framework Act on Science and Technology.
 
-[December 29, 2016]
+§13-8. Criteria for Application of Financial Requirements for Market Transfer
+Companies
 
-§14.Postponement of Notification of Results of Initial Listing Application, etc.
+The criteria for applying specific financial requirements pursuant to the latter part of [§13-
+2(10)3] of the Regulation shall be as follows:
+
+1. Capital impairment and equity capital: Based on the annual report, semit-annual report,
+or  quarterly  report  with  the  latest  reporting  period  ending  at  eht  date  of  application  for
+initial listing (for entities subject to preparing consolidated financial statements, based on
+the consolidated financial statements, excluding non-controlling interests); and
+
+2. Operating income: Based on the annual reports for the latest three (3) fiscal years as of
+the  application  date  for  ninitial  listing  (for  entities  subject  to  preparing  consolidated
+financial statements, based on the consolidated financial statements).
+
+[September 23, 2026]
+
+§13-9. Documents for Initial Listing Application of Market Transfer Company
+
+(1) In the part other than each subparagraph of [§13-2(12)] of the Regulation,  “Application
+for  Initial  Listing”  shall  refer  to  Listing  Form  No.  3-1,  and  “Request  for  Initial  Listing
+Examination”  shall refer to Listing Form No. 22-2.
+
+(2)  “Documents prescribed by the Enforcement Rules”  in [§13-2(12)2] of the Regulation
+shall refer to the documents listed in each of the following subparagraphs:
+
+1. Documents corresponding to [§12(3)] (excluding documents under subparagraphs 5, 9,
+and 11) and [§12(4) and (6)]
+
+2. Other documents deemed necessary by the Exchange.
+
+(3) Notwithstanding paragraph (2), the submission of documents corresponding to paragraph
+(2)1 may be deferred until the day before the date of initial listing if the Exchange deems it
+unavoidable.
+
+[September 23, 2026]
+
+§14. Postponement of Notification of Results of Initial Listing Application, etc.
 (Amended on December 29, 2016)
 
 (1) “Documents prescribed in the Enforcement Rules” in the proviso to [§15(2)] of the
@@ -570,11 +608,17 @@ stated in each subparagraph of [§12(2)] of the Regulation;
 2.  In the case of a technology evaluation corporation that has applied for initial listing
 pursuant to [§13-2(1)] of the Regulation: Application for initial listing, a request for initial
 listing examination, a listing agreement and documents stated in each subparagraph of [§13-
-2(2)] of the Regulation; and
+2(2)] of the Regulation;
 
 3.  In the case of a crowdfunding corporation that has applied for initial listing pursuant
 to [§13-2(3)] of the Regulation: Application for initial listing, a request for initial listing
-examination, and documents stated in each subparagraph of [§13-2(4)] of the Regulation.
+examination, and documents stated in each subparagraph of [§13-2(4)] of the Regulation;
+and
+
+4. In the case of a market transfer company that has applied for initial listing pursuant to
+[§13-2(10)]  of  the  Regulation:  Application  for  initial  listing,  request  for  initial  listing
+examination,  and  the  documents  specified  in  each  subparagrph  of  [§13-2(12)]  of  the
+Regulation. [September 23, 2026]
 
 (2) “Other  reasons  prescribed  in  the  Enforcement  Rules”  in  the  proviso  to  [§15(2)]  of  the
 Regulation shall refer to the reason in each of the following subparagraphs: (Amended on
@@ -585,19 +629,20 @@ occurrence of a disaster or change in assets equivalent to 10/100 or more of equ
 or other equivalent matters are discovered during the examination period and the Exchange
 deems that additional examination is necessary;
 
-2.In case where the number of corporations applying for initial listing increases in a short
+2. In case where the number of corporations applying for initial listing increases in a short
 
 period of time or it is necessary to finalize financial statements;
 
-3.In case where the deliberation of the Committee is extended or there is an application for
+3. In case where the deliberation of the Committee is extended or there is an application for
 challenge against a Committee member (limited to technology evaluation corporations that
 have applied for initial listing pursuant to [§13-2(1)] of the Regulation).
 
-§15.Cancellation of Results of Initial Listing Examination
+4. Other reasons deemed necessary by the Exchange. [September 23, 2026]
+
+§15. Cancellation of Results of Initial Listing Examination
 
 “Other cases recognized by the Exchange as having a significant impact on the results of the
 initial listing examination” in [§16(1)4)] of the Regulation shall refer to each of the following
-
 subparagraphs:
 
 1. In case where the appointment contract for the designated advisor is terminated; and
@@ -606,20 +651,21 @@ subparagraphs:
 
 protection.
 
-§16.Procedure for Appeal against Results of Listing Examination, etc.
+§16. Procedure for Appeal against Results of Listing Examination, etc.
 
-(1)In the case of an objection pursuant to [§17] of the Regulation, the interested party under
-any  of  the  following  subparagraphs  must  file  an  objection  within  30  days  from  the  date  of
-decision by the Exchange:(Amended on June 30, 2016; December 29, 2016)
+(1) In the case of an objection pursuant to [§17] of the Regulation, the interested party under
+any of the following subparagraphs must file an objection within 30 days (in the case of market
+transfer company, 3 days) from the date of decision by the Exchange:(Amended on June 30,
+2016; December 29, 2016; September 23, 2026)
 
-1.Representative Director of the corporation; or
+1.Representative director of the corporation; or
 
-2. Designated advisor (excluding technology evaluation corporations that have applied for
-initial listing pursuant to [§13-2(1)] of the Regulation and crowdfunding corporations that
-have  applied  for  initial  listing  pursuant  to  paragraph  (3)  of  the  same  Article;  the  same
-hereinafter in paragraph (2)2.
+2.  Designated  advisor  (excluding  technology  evaluation  corporations,  crowdfunding
+corporations and market transfer corporations that have applied for initial listing pursuant
+to  [§13-2]  of  the  Regulation;  the  same  hereinafter  in  paragraph  (2)2.)  (Amended  on
+September 23, 2026)
 
-(2)Each  of  the  following  documents  shall  be  submitted  at  the  time  of  filing  the  objection
+(2)  Each  of  the  following  documents  shall  be  submitted  at  the  time  of  filing  the  objection
 pursuant to paragraph (1):
 
 1.A statement of reasons for objecting to the decisions of the Exchange and documentation
@@ -630,17 +676,22 @@ of evidence thereof;
 
 3. Other documents that the Exchange deems necessary in relation to the objection.
 
-(3)In  cases  where  an  official  objection  has  been  filed,  the  Exchange  shall  hold  a  hearing
+(3)  In  cases  where  an  official  objection  has  been  filed,  the  Exchange  shall  hold  a  hearing
 procedure within 30 days from the filing date concerned. In such case, the Exchange shall grant
 the  representative  of  the  corporation  that  filed  the  objection  an  opportunity  to  state  his/her
-opinion at least once.
+opinion at least once. Provided that, the hearing procedure shall be omitted for market transfer
+companiesthat have applied for initial listing pursuant to [§13-2] of the Regulation. (Amended
+on September 23, 2026)
 
-(4)The Exchange shall  make a decision on the  objection within 7 days  from  the end of the
-hearing procedure and, in such case, notify the interested parties of the result.
+(4) The Exchange shall make a decision on the objection within 7 days (however, in the case
+of  a  market  transfer  company  that  has  applied  for  initial  listing  pursuant  to  [§13-2]  of  the
+Regulation, 3 days from the date of receipt of the objection) from the date of conclusion of the
+hearing procedure and, in such case, notify the interested parties of the result. (Amended on
+September 23, 2026)
 
-(5)The interested parties shall not file another objection to the decision made in paragraph (4).
+(5) The interested parties shall not file another objection to the decision made in paragraph (4).
 
-(6)The hearing procedure under paragraph (3) shall be conducted by the following members:
+(6) The hearing procedure under paragraph (3) shall be conducted by the following members:
 
 1.Head of the KOSDAQ Market Division of the Exchange (hereinafter referred to as “the
 
@@ -689,6 +740,7 @@ protection of investors.
 
 (3)The change of industry classification of a KONEX-listed corporation shall be made when
 the  corporation  falls  under  any  of  the  following  subparagraphs.  Provided  that  this  shall  not
+
 apply to cases where the Exchange deems that the industry reclassification is not necessary in
 consideration of the business history and future business prospects of the corporation, and the
 change of sub-sector within the same sector may not be made.
@@ -717,7 +769,7 @@ follows: (Amended on June 19, 2019; March 20, 2019; March 11, 2020)
 
 1.In the case of paragraph (3)1, 4, and 5, when the relevant fact is confirmed;
 
-2.In the  case of paragraph (3)2, when  the document proving  that the  main business  has
+2.In the  case of paragraph (3)2, when the document proving that the  main business  has
 changed  due  to  the  relevant  merger,  spin-off,  or  transfer  or  takeover  of  business  was
 submitted; and
 
@@ -742,7 +794,6 @@ set a separate submission date. (Amended on June 19, 2017)
 (1) “Application for listing change/supplementary listing prescribed by the Enforcement
 Rules” [§19(1)] of the Regulation shall refer to [Listing Form No. 13] or [Listing Form No.
 13-1] and the attached documents shall refer to the following documents: (Amended on
-
 March 15, 2019; September 10, 2019; December 10, 2021)
 
 1.Two (2) copies of the minutes of board meeting or general meetings of shareholders;
@@ -787,12 +838,12 @@ new stocks is being made, and the Exchange deems that there is little or no poss
 court refuting the validity of issuance of new stocks; and
 
 2. Case where the Exchange acknowledges that the trading safety would not be undermined
+
 by the listing change or supplementary listing in light of such factors as the reason for the
 lawsuit related to the validity of issuance of new stocks.
 
 (2)In the case of filing an official objection pursuant to [§19(4)] of the Regulation, the applicant
 for listing change or supplementary listing shall submit to the Exchange the notice of objection
-
 in  accordance  with  [Listing  Form  No.  14],  with  the  documents  in  each  of  the  following
 subparagraphs attached:
 
@@ -883,13 +934,15 @@ Section 3. Assignment and Change of Corporation Division
 (1) The change of corporation division pursuant to [§26(3)] of the Regulations shall be put
 into effect on the day after the date of conclusion of the appointment contract for the
 designated advisor (in the case of the appointment contract becoming effective after the date
-
 of conclusion of the appointment contract for the designated advisor, on the day of the
 effective date).
 
-(2)The change of corporation division pursuant to [§26(3)] of the Regulation is limited to the
-change from the Startups Division or the Crowdfunding Corporation Division to the Ordinary
-Corporation Division. (Amended on December 29, 2016)
+(2) The change of corporation division pursuant to [§26(3)] of the Regulation is limited to the
+change from the Startups Division, the Crowdfunding Corporation Division, or Market
+Transfer Corporation Division to the General Corporation Division, and once changed to the
+General Corporation Division, it cannot be redesignated to the Startups Division, the
+Crowdfunding Corporation Division, or Market Transfer Corporation Division. (Amended on
+December 29, 2016; September 23, 2026)
 
 [June 30, 2015]
 
@@ -978,7 +1031,6 @@ shall grant the representative of the designated institutional investor that fil
 opportunity to state opinion at least once.
 
 (4)The Exchange shall decide whether to take action against designated institutional investors
-
 within 3 days from the date of deliberation by the Committee.
 
 [June 30, 2015]
@@ -991,7 +1043,7 @@ Section 5. Suspension and Resumption of Trading
 §23. Suspension and Resumption of Trading
 
 (1)  The  period  of  trading  suspension  of  stocks  suspended  in  trading  pursuant  to
-[§27(1)1(excluding cases of listing on the KOSPI or KOSDAQ market and  being acquired)
+[§27(1)1(excluding cases of listing on the KOSPI or KOSDAQ market and being acquired)
 and  2]  of  the  Regulations  shall  be  from  the  date  on  which  the  fact  falling  under  any  of
 subparagraphs of [§28(1) and (2)] of the Regulation is confirmed to the date of resolving the
 reasons  for  delisting  in  accordance  with  [§29(4)  through  (6)]  of  the  Regulation  or  [§30(3)
@@ -1015,9 +1067,11 @@ Regulation is cancelled: The period from the date of confirming the cancellation
 appointment contract for the designated advisor to the date of confirming a conclusion
 of an appointment contract for a designated advisor;
 
-3.  Cases falling under [§28(1)12 or 13] of the Regulation: The period from the date on
-which one (1) year has elapsed from the date of listing to the date of confirming the
-conclusion of the appointment contract for the designated advisor; and
+3.  Cases falling under [§28(1)12, 13, or 15] of the Regulation: The period from the date
+
+on which one (1) year has elapsed from the date of listing to the date of confirming the
+conclusion of the appointment contract for the designated advisor; and (Amended on
+September 23, 2026)
 
 4.  [Deleted on May 15, 2026]
 
@@ -1025,7 +1079,7 @@ conclusion of the appointment contract for the designated advisor; and
 Regulation shall be as follows. (Amended on July 26, 2014; June 30, 2015; April 17, 2019;
 April 28, 2022)
 
-1. In cases falling under the proviso to  [§28(1)7] of the Regulation, the period from the
+1. In cases falling under the proviso to [§28(1)7] of the Regulation, the period from the
 confirmation of the audit opinion on the financial statements of the latest business year until
 the decision on whether to delist or not;
 
@@ -1049,7 +1103,7 @@ pursuant  to  [§29(1)]  of  the  Regulation,  the  period  from  the  date  of 
 corporation  as  being  subject  to  deliberation  by  the  Committee  pursuant  to  the  same
 paragraph of the same Article to the date of determining whether the corporation falls under
 a cause for delisting pursuant to paragraph (4) through (6) of the same Article; (Amended
-on May 15, 2026)
+on May 15, 2026; September 23, 2026)
 
 4. In cases of an application for commencement of rehabilitation proceedings (including an
 application  for  commencement  of  simplified  rehabilitation  proceedings)  pursuant  to  the
@@ -1063,6 +1117,8 @@ the protection of investors, it may continue the suspension of trading; (Amended
 5.  In  cases  where  a  cause  for  trading  suspension  is  recognized  as  resolved  pursuant  to
 [§30(4) or (5)] of the Regulations after the termination of the period of cancellation of the
 suspension of trading, until the date of confirmation;
+
+22
 
 6.In  cases  where  a  corporation  files  bankruptcy  pursuant  to  Article  294  of  the  Debtor
 Rehabilitation and Bankruptcy Act, the period from the date on which the fact concerned
@@ -1109,6 +1165,8 @@ of matters breaching the accounting standards that have been confirmed through t
 annual report, correction of annual report, details of accusation by the prosecutor, and
 result of investigation by the Securities and Futures Commission; or
 
+23
+
 (b) Case where the fact that the Financial Services Commission (FSC) or the Securities
 and Futures Commission has made a resolution to inform to or file a complaint against
 the  KONEX-listed  corporation  (including  former  and  current  executives)  with  the
@@ -1117,8 +1175,6 @@ that, this excludes cases where the Financial Services Commission or the Securit
 Futures Commission decides that measures for listing management of the Exchange are
 not  necessary  while  making  a  resolution  on  filing  a  complaint  with  or  notifying  to
 prosecutor’s office.
-
-22
 
 3. “Suspension of main business” in [§28(2)6] of the Regulation shall refer to the cases
 falling under any of the following subparagraphs in which it is difficult to carry out a viable
@@ -1160,6 +1216,8 @@ deadline and the situation is recognized through approval by the FSC or the Secu
 Futures Commission: Period until the date determined through approval, etc. by the FSC
 or the Securities and Futures Commission
 
+24
+
 (5)  Notwithstanding  paragraph  (4),  a  KONEX-listed  corporation  falls  under  any  of  the
 subparagraphs of paragraph (4) within three months before the statutory submission deadline
 of the business report, and the Exchange recognizes that this situation is the main reason for
@@ -1167,8 +1225,6 @@ not submitting the business report by the statutory submission deadline through 
 of the corporation, the Exchange may apply the statutory submission deadline under [§28(1)1,
 7  and  7-2]  of  the  Regulation  by  adding  the  period  specified  in  each  of  the  subparagraphs
 concerned. [June 19, 2017] (Amended on March 11, 2020; May 15, 2026)
-
-23
 
 (6) [Deleted on January 31, 2018]
 
@@ -1208,6 +1264,9 @@ subparagraphs: (Amended on April 28, 2022; May 15, 2026)
 
 1.In cases where the corporation falls under the causes for stock distribution not meeting
 criteria based on the register of shareholders, etc. as of the end of the latest fiscal year (if
+
+25
+
 the register of shareholders is closed after the end of the latest fiscal year, it shall be as of
 the time of closure); and
 
@@ -1217,9 +1276,6 @@ after the statutory submission deadline for the business report for the latest f
 
 (4) In relation to paragraph (1), a KONEX-listed corporation shall submit the summary of the
 register of shareholders in the [Listing Form No. 10] to the Exchange two (2) weeks before the
-
-24
-
 statutory submission deadline for the business report (It can be submitted through the electronic
 disclosure system in accordance with [§29(1)] of the KONEX Market Disclosure Regulation).
 
@@ -1253,11 +1309,14 @@ to the report, the cause shall apply based on the corrected details.
 statements pursuant to [§3(2)] of the Regulation and the fiscal year of the concerned financial
 statements.
 
-(3)  In cases  where a KONEX-listed corporation falling  under the cause for delisting due to
+(3)  In cases where a KONEX-listed corporation falling  under the cause for delisting due to
 capital impairment has filed an objection against delisting pursuant to [§30] of the Regulation
 and submitted financial statements (based on consolidated financial statements for corporations
 subject to the preparation of consolidated financial statements) and an auditor’s report on these
 financial statements (limited to cases where the auditor’s opinion is unqualified), which prove
+
+26
+
 that the relevant cause has been resolved, it may be deemed that the relevant cause has been
 resolved.
 
@@ -1267,8 +1326,6 @@ shall not apply during the fiscal year in which the split-off has taken place an
 fiscal year.
 
 [April 28, 2022]
-
-25
 
 §24-4. Exclusion from Listing Maintenance Review
 
@@ -1305,6 +1362,9 @@ Exchange. (Amended on March 8, 2021, May 15, 2026)
 (b) [Deleted on May 15, 2026]
 
 (c) [Deleted on May 15, 2026]
+
+27
+
 2. [Deleted on May 15, 2026]
 
 3. [Deleted on May 15, 2026]
@@ -1313,8 +1373,6 @@ Exchange. (Amended on March 8, 2021, May 15, 2026)
 (b) [Deleted on May 15, 2026]
 
 4. [Deleted on May 15, 2026]
-
-26
 
 (a) [Deleted on May 15, 2026]
 
@@ -1356,6 +1414,8 @@ implementation of the improvement plan. [May 15, 2026]
 (7) Unless there are special circumstances, the Exchange shall convene the Committee pursuant
 to [§29(5)] of the Regulation within twenty (20) days from the date of submission of documents
 pursuant  to  paragraph  (6).  In  this  case,  if  the  company  falls  under  any  of  the  following
+28
+
 subparagraphs, the Committee may grant an additional improvement period of up to three (3)
 months, and paragraph (6) and the main sentence of this paragraph shall apply mutatis mutandis
 to the deliberation procedures following the expiration of the improvement period. [May 15,
@@ -1365,16 +1425,15 @@ to the deliberation procedures following the expiration of the improvement perio
 plan, such as a change in the largest shareholder, a paid-in capital increase, etc. will be
 implemented; and [May 15, 2026]
 
-27
-
 2. Cases where a court judgment, decision or other determination that may have a material
 impact on the implementation of the improvement plan is pending, and further review of
 the improvement plan is necessary. [May 15, 2026]
 
 (8)  Pursuant  to  [§30(1)]  of  the  Regulation,  the  Exchange  shall  notify  the  KONEX-listed
-company  (except  for  companies  under  Startups  Division  and  Crowdfunding  Corporation
-Division; the same hereinafter) and designated advisor in charge of the results in writing within
-three (3) days from the date of the deliberation of the Committee. [May 15, 2026]
+company (excluding companies under Startups Division, Crowdfunding Corporation Division,
+and  Market  Transfer  Corporation  Division;  the  same  hereinafter)  and  designated  advisor  in
+charge of the results in writing within three (3) days from the date of the deliberation of the
+Committee. [May 15, 2026] (Amended on September 23, 2026)
 
 (9) Notwithstanding paragraphs (1) and (7), if an event that could have a significant impact on
 the results of deliberation, such as a judgment or decision on a lawsuit, the submission of an
@@ -1395,26 +1454,27 @@ cases falling under [§28(1)5, 6, 6-2, 7-2, 9, and 11] of the Regulation. (Amend
 31, 2018; March 11, 2020, December 9, 2022; May 15, 2026)
 
 (2)When a KONEX-listed corporation files an official objection pursuant to [§30(2)] of the
-Regulation,  it shall submit  the following  documents attached to  the official  objection under
-[Listing  Form No.  18]: (Amended on June 30, 2015;  December 29, 2016;  March 20, 2019;
+Regulation,  it shall submit  the following  documents  attached to  the official  objection under
+[Listing  Form No. 18]: (Amended on June 30, 2015;  December 29, 2016;  March 20, 2019;
 December 10, 2021)
 
 1. An improvement plan that includes plan to resolve the cause for delisting (in case of
 falling  under  audit  opinion-related  delisting  causes,  the  improvement  plan  to  resolve
 delisting cause by revising the audit opinion on the audit report of the relevant fiscal year
+
+29
+
 or to receive an ‘unqualified’ audit opinion on the audit report of the following fiscal year);
 
 2. Opinion statements issued by experts in the relevant fields, including lawyers, certified
 public  accountants,  and  appraisers,  etc.  (excluding  KONEX-listed  corporations  falling
-under the causes in [§28(1)7-3, 10, 12 and 13] of the Regulation); and
+under  the  grounds  specified  in  [§28(1)7-3,  10,  12,  13,  and  15]  of  the  Regulation);  and
+(Amended on May 15, 2026; September 23, 2026)
 
 3. Other documents that the Exchange deems necessary in relation to the official objection.
 
 (3) When an official objection under paragraph (2) has been filed, unless there is any special
 reason,  the  Exchange  shall  call  a  meeting  of  the  Committee  within  twenty  (20)  days  of
-
-28
-
 receiving  the  concerned  objection  and  make  a  deliberation  on  the  matters  in  each  of  the
 following  subparagraphs.  In  such  cases,  the  Exchange  shall  grant  a  representative  of  the
 concerned KONEX-listed corporation an opportunity to attend the Committee and state his/her
@@ -1441,7 +1501,7 @@ special reason, the length of such period shall not exceed the period in each of
 subparagraphs: (Amended on November 13, 2013; June 30, 2015; December 29, 2016; March
 20, 2019; April 17, 2019; April 28, 2022)
 
-1. In the case of falling [§28(1)7, 7-3, 12, 13, and 14] of the Regulation: Within one (1)
+1. In the case of falling [§28(1)7, 7-3, 12, 13, 14, and 15] of the Regulation: Within one (1)
 
 year;
 
@@ -1455,18 +1515,18 @@ combined period of the improvement period concerned and the improvement period u
 improvement plan through such means as annual reports and quarterly reports, etc. (Amended
 on November 13, 3013; June 10, 2020)
 
+30
+
 (6)  A  KONEX-listed  corporation  that  has  been  granted  an  improvement  period  pursuant  to
 paragraph (4) shall submit the documents in each of the following subparagraphs within fifteen
 (15) days after the end of the improvement period (in the case of filing an application pursuant
 to [§30(5)3] of the Regulation before the expiration of the improvement period, the date of
 such application). Provided that this shall not be the case for a KONEX-listed corporation that
-falls under causes stated in [§28(1)12 and 13] of the Regulation: (Amended on June 30, 2015;
-December 29, 2016; March 20, 2019; April 17, 2019; June 10, 2020; March 8, 2021; December
-10, 2021; April 28, 2022)
+falls under causes stated in [§28(1)12, 13, and 15] of the Regulation: (Amended on June 30,
+2015; December 29, 2016; March 20, 2019; April 17, 2019; June 10, 2020; March 8, 2021;
+December 10, 2021; April 28, 2022; September 23, 2026)
 
 1.An implementation statement of the improvement plan;
-
-29
 
 2.A written confirmation on the outcome of implementation of the improvement plan issued
 by experts in the relevant fields such as lawyers, certified public accountants, or appraisers
@@ -1483,14 +1543,17 @@ the auditor’s report on these financial statements; and
 implementation of the improvement plan.
 
 (7) Unless there is  any special reason, the Exchange shall  call a meeting  of the Committee
-within twenty (20) days from the submission date of documents under paragraph (6) to make
-a deliberation on whether the improvement plan was implemented and whether or not to delist
+within  twenty  (20)  days  from  the  submission  date  (in  the  case  of  a  KONEX  market-listed
+company falling  under the reasons  specified in  [§28(1)12, 13, and 15] of the Regulation,  it
+refers to the end date of the improvement period) of documents under paragraph (6) to make a
+deliberation on whether the improvement plan was implemented and whether or not to delist
 the stocks and decide whether the concerned stock will be delisted or not within three (3) days
 from the date of the deliberation. In this case, if the company falls under any of the following
 subparagraphs, the Committee may grant an additional improvement period of up to three (3)
 months, and paragraph (6) and the main clause of this paragraph shall apply mutatis mutandis
-to  the deliberation procedures following the  expiration of the  relevant  improvement period.
-(Amended on June 30, 2015; December 29, 2016; June 10, 2020; March 8, 2021; May 15, 2026)
+to  the deliberation procedures following  the  expiration of the  relevant  improvement period.
+(Amended on June 30, 2015; December 29, 2016; June 10, 2020; March 8, 2021; May 15, 2026;
+September 23, 2026)
 
 1. Cases where it is clearly recognized that the implementation of important parts of the
 improvement plan, such as a change in the largest shareholder, paid-in capital increase,
@@ -1505,6 +1568,8 @@ KONEX-listed corporation concerned and the designated advisor in charge of the d
 decision in writing without delay. (Amended on June 30, 2015; December 29, 2016; May 15,
 2026)
 
+31
+
 (9)  KONEX-listed  corporations  cannot  file  another  official  objection  to  the  decision  on
 delisting under paragraph (4) or (7).
 
@@ -1518,8 +1583,6 @@ Exchange  grants  an  improvement  period.  In  such  cases,  the  Exchange  sha
 improvement period from the day after the statutory submission deadline to the 10th day for
 the business report for the fiscal year following the fiscal year corresponding to the audit
 opinion-related delisting causes;
-
-30
 
 2. Cases where, once after an audit opinion subject to delisting was issued, the Exchange
 decides to maintain the listing because the revised audit opinion on the audit report of the
@@ -1555,6 +1618,8 @@ period for a cause due to failing to submit annual report under [§28(1)1] of th
 the Exchange determines to maintain the listing status.
 
 (11) Notwithstanding paragraphs (3) and (7), if an event that could have a significant impact
+32
+
 on the results of deliberation, such as a judgment or decision on a lawsuit, the submission of
 an audit report, etc., is scheduled after the deadline for holding the meeting under paragraph
 (3) or (7), the Exchange may extend the deadline for holding the meeting of the Committee
@@ -1567,9 +1632,6 @@ within a period of up to twenty (20) days. [May 15, 2026]
 [Listing Form No. 17-2].
 
 (2) Unless there is a special reason, the Exchange shall hold a Committee meeting pursuant to
-
-31
-
 the main sentence of [§30-2(1)] of the Regulation within twenty (20) days from the date of
 receiving the auditor’s opinion pursuant to paragraph (1)
 
@@ -1603,8 +1665,10 @@ of different classes of stocks concerned with the delisting; and
 
 2. Two (2) copies of the consent on delisting of the designated advisor in charge.
 
+33
+
 (3) When an application for delisting noted in [§31(1) & (2)] of the Regulation has been filed,
-unless there is  any  special  reason, the Exchange  shall call a meeting of the Committee and
+unless there is  any special  reason, the Exchange  shall call a meeting of the Committee and
 make a deliberation on the matters noted in each of the following subparagraphs within fifteen
 (15) days of receiving the concerned application. Provided that, this provision shall not apply
 to the case under [§28(1)11] of the Regulation: (Amended on February 3, 2014; April 15, 2019;
@@ -1617,9 +1681,6 @@ June 10, 2020)
 corporation;  hereinafter  referred  to  as  “the  largest  shareholder”  in  this  Article)  have
 faithfully observed the procedures for shareholder protection by such means of acquiring
 stocks  from  the  shareholders  who  held  the  concerned  stocks  before  the  application  for
-
-32
-
 delisting (including tender offers and other means equivalent thereto), or guaranteeing the
 acquisition of the concerned stocks fora specified period after the delisting; and
 
@@ -1651,6 +1712,9 @@ to the calendar.
 
 (2)  Notwithstanding  to  paragraph  (1)2,  [§20(2)2],  [§21(2)],  [§24-2(3)2],  [§27(10)]  and
 [§28(1)2, 7 and 7-2] of the Regulation shall be computed according to the calendar. (Amended
+
+34
+
 on April 17, 2019; April 28, 2022; May 15, 2026; July 1, 2026)
 
 §30. Listing Fees and Annual Dues
@@ -1662,15 +1726,13 @@ under  [§37(2)]  of  the  Regulation  and  other  necessary  matters  shall  ap
 
 §31. Public Opinion Gathering
 
-33
-
 Public  opinion  gathering  pursuant  to  [§37-2]  of  the  Regulation  shall  be  governed  by  the
 provisions  of  [§5]  of  the  Internal  Regulations  Management  Regulation  and  [§6]  of  the
 Regulations Management Regulation
 
 [May 6, 2020]
 
-34
+35
 
 ADDENDA
 (September 13, 2013)
@@ -1689,6 +1751,8 @@ submitted.
 
 A  committee  for  electing  the  designated  advisor  pursuant  to  the  former  KOSDAQ  Market
 Listing Regulation as of the effective date of these Enforcement Rules shall be construed as
+36
+
 the KONEX Market Listing and Disclosure Committee pursuant to these Enforcement Rules
 until the KONEX Market Listing and Disclosure Committee are composed.
 
@@ -1704,8 +1768,6 @@ separately determined by the Exchange. (Amended on June 11, 2015; June 27, 2016;
 
 A part of the Enforcement Rules of the KOSDAQ Market Listing Regulation shall be amended
 as in the followings:
-
-35
 
 - Chapter V-II ([§36-2 through §36-37]) shall be deleted;
 - Listing Fees and Annual Dues stipulated in subparagraph 4(h) of Annex 4 shall be deleted;
@@ -1734,6 +1796,8 @@ ADDENDA
 
 These Enforcement Rules shall become effective on July 14, 2014.
 
+37
+
 ADDENDA
 (October 2, 2014)
 
@@ -1747,8 +1811,6 @@ ADDENDA
 These Enforcement Rules shall become effective on July 6, 2015.
 
 §2.Effective Date of KONEX Market Listing Regulation
-
-36
 
 “Date specified in the Enforcement Rules” in the proviso in the Addenda of the KONEX
 Market Listing Regulation, Regulation No. 1198, shall refer to the date of June 6, 2015.
@@ -1775,10 +1837,13 @@ Market Listing Regulation, Regulation No. 1385, shall refer to the date of Febru
 ADDENDA
 (June 19, 2017)
 
-These Enforcement Rules shall become effective on June  26, 2017. However, the  amended
+These Enforcement Rules shall become effective on June 26, 2017. However, the  amended
 provision of Annex 2 shall become effective on July 1, 2017.
 
 ADDENDUM
+
+38
+
 (August 4, 2017)
 
 These Enforcement Rules shall become effective on August 7, 2017.
@@ -1793,10 +1858,7 @@ These Enforcement Rules shall become effective on February 1, 2018.
 §2 Applicable Case Concerning Measures against Designated Advisor
 
 Among the amended provisions of [§8(3)],[matters concerning measures against the designated
-
-37
-
-advisor according to  the  termination of the appointment contract  for the  designated advisor
+advisor according to  the termination of the appointment contract  for the  designated advisor
 shall apply  starting from  a KONEX-listed corporation newly listed after these Enforcement
 Rules become effective.
 
@@ -1820,11 +1882,13 @@ These Enforcement Rules shall become effective on March 21, 2019.
 §2. Applicable Case Concerning Official Objection to Audit Opinion-Related Delisting Causes
 
 The amended provisions of [§24] and [§27]shall apply starting from the corporation that files
-an official objection pursuant  to  [§30(2)]  of the  Regulation  after the  effective date of these
+an official objection pursuant  to  [§30(2)] of the  Regulation  after the  effective date of these
 Enforcement Rules due to the occurrence of an audit opinion-related delisting cause.
 
 ADDENDA
 (April 17, 2019)
+
+39
 
 §1. Effective Date
 
@@ -1838,8 +1902,6 @@ of the KOSDAQ Market Listing Regulation after the effective date of these Enforc
 Rules.
 
 §3. Applicable Case Concerning on Suspension of Trading of Special Listing Corporation
-
-38
 
 The amended provisions of [§23(2)] shall apply starting from the KONEX-listed corporation
 newly listed after the effective date of these Enforcement Rules.
@@ -1870,6 +1932,8 @@ These Enforcement Rules shall become effective on October 15, 2019.
 ADDENDUM
 (Regulation No. 1785 / March 11, 2020)
 
+40
+
 These Enforcement Rules shall become effective on March 12, 2020.
 
 ADDENDA
@@ -1881,8 +1945,6 @@ ADDENDA
 These Enforcement Rules shall become effective on May 8, 2020.
 
 §2. Amendment of Other Regulation
-
-39
 
 (1) The Enforcement Rules of the KONEX Market Listing Regulations shall be amended
 in part as follows.
@@ -1919,6 +1981,8 @@ shall be included.
 §3. Interim Measures Concerning Calculation of Period for Filing of Objection to Delisting
 Procedure
 
+41
+
 When calculating the period pursuant to the amended provisions of [§27(3), (6) and (7)], the
 period elapsed in accordance with the previous provisions before the effective date of these
 Enforcement Rules shall be included.
@@ -1928,8 +1992,6 @@ ADDENDA
 (Regulation No. 1990 /    October 27, 2021)
 
 §1. Regulation on the Enforcement of the KOSDAQ Market Listing Regulation
-
-40
 
 The  wholly  amended  KOSDAQ  Market  Listing  Regulation,  Regulation  No.  1977,  shall
 become effective on November 1, 2021. However, the amended provisions of [§2(1)1(f) (ii)],
@@ -1966,9 +2028,11 @@ These Enforcement Rules shall become effective on December 13, 2021.
 
 §2. Application Case concerning Listing Application
 
+42
+
 The amended provisions of [§12(3) and (4)] and [§18(1) and (3)] concerning the applications
 for  initial  listing,  listing  change  and  supplementary  listing  shall  apply  starting  with  the
-corporation that applies  for  initial  listing, listing change  and supplementary listing after  the
+corporation that applies  for initial  listing, listing change  and supplementary listing after  the
 effective date of these Enforcement Rules.
 
 ADDENDA
@@ -1978,8 +2042,6 @@ ADDENDA
 
 These Enforcement Rules shall become effective on May 2, 2022. Provided that, the amended
 provision of [§3(1)] shall be effective from May 30, 2022.
-
-41
 
 §2. Application Case concerning Granting Improvement Periods
 
@@ -2014,6 +2076,8 @@ These Enforcement Rules shall become effective on December 12, 2022.
 The amended provision of [§24-4] shall apply from the corporation that is confirmed of the
 cause for listing maintenance review after the effective date of these Enforcement Rules.
 
+43
+
 ADDENDUM
 (Regulation No. 2234 / June 14, 2024)
 
@@ -2022,8 +2086,6 @@ provisions of [Annex 2] shall take effect from July 1, 2024
 
 ADDENDA
 (Regulation No. 2312/ March 18, 2025)
-
-42
 
 §1. Effective Date
 
@@ -2060,6 +2122,8 @@ These Enforcement Rules shall become effective on May 18, 2026.
 
 §2. Application Case concerning Contracts for Appointment of Designated Advisor, etc.
 
+44
+
 The amended provisions of [§3(2)8] shall apply to KONEX-listed corporations applying for
 initial listing on or after the effective date of these Enforcement Rules.
 
@@ -2068,20 +2132,38 @@ Requirements
 
 (1) For a KONEX-listed corporation that has been listed on the KONEX market for more than
 one (1) year as of the effective date of these Enforcement Rules, it shall be deemed that one
-
-43
-
 (1) year has elapsed since the date of initial listing on the effective date of these Enforcement
 Rules in applying the amended provisions of [§24-2(1)].
 
 (2) The amended provisions of [§24-2(2)] shall apply from the end of the fiscal year following
 the fiscal year in which the effective date of these Enforcement Rules falls.
 
-44
+ADDENDA
+(Regulation No. 2508 / September 23, 2026)
+
+§1. Effective Date
+
+These Enforcement Rules shall become effective on September 23, 2026.
+
+§2. Transitional Provisions
+
+Even in cases where a company listed on the KOSPI market (limited to companies designated
+as  administrative  issues  due  to  failing  to  meet  the  market  capitalization  threshold  under
+[§47(1)9] of the KOSPI Market Listing Regulation after July 1, 2026) or a company listed on
+the KOSDAQ market (limited to companies designated as administrative issues due to failing
+to meet the market capitalization threshold under [§53(1)9] of the KOSDAQ Market Listing
+Regulation  after  July  1,  2026)  has  applied  for  prior  consultation  for  initial  listing  on  the
+KONEX  market  because  a  reason  for  delisting  (limited  to  reasons  under  [§47(1)9]  of  the
+KOSPI Market Listing Regulation or [§53(1)9] of the KOSDAQ Market Listing Regulation)
+has occur or is likely to occur in the relevant market, amended provisions of [§12], [§13-8],
+[§13-9], [§14], [§16], [§22-2], [§23], [§25], [§27], [Listing Form No. 21], and [Listing Form
+No. 22-2] shall apply
+
+45
 
 [Annex 1] [Deleted on June 11, 2015]
 
-45
+46
 
 [Annex 2] Industry Classification
 (Amended on June 19, 2017; June 14, 2024)
@@ -2219,7 +2301,7 @@ Other paper products & cardboard products
 manufacturing
 Printing & printing related business
 
-46
+47
 
 Recorded media reproduction business
 
@@ -2367,7 +2449,7 @@ motor vehicles (new products)
 Motor vehicle parts and accessories
 manufacturing (remanufacturing products)
 
-47
+48
 
 31
 
@@ -2533,7 +2615,7 @@ goods
 Fuel retailing
 Other goods specialized retailing
 
-48
+49
 
 49
 
@@ -2743,7 +2825,7 @@ and industrial facilities
 Landscape management and maintenance
 services
 
-49
+50
 
 industry
 
@@ -2911,7 +2993,7 @@ International and
 foreign
 organizations
 
-50
+51
 
 [Annex 3]Listing Fees and Annual Dues
 
@@ -2996,7 +3078,7 @@ from the exercise of conversion rights.
 a same day, listing change fees shall be determined by handling the applications filed on the same
 day as a single case.
 
-51
+52
 
 2. Annual Dues
 
@@ -3065,7 +3147,7 @@ be calculated by multiplying the number of listed stocks by the base price.
 
 3. Payment Time of Listing Fees and Annual Dues
 
-52
+53
 
 Payment Time
 
@@ -3120,12 +3202,12 @@ delisted corporations.
 
 (b)Refund
 
-53
+54
 
 The Exchange shall refund the listing fees to the corporation of which listing application was
 rejected.
 
-54
+55
 
 [Annex 4]Technology Evaluation Grade
 [June 30, 2015]
@@ -3177,15 +3259,15 @@ Average skill level
 (Very likely to be affected by future environmental changes)
 Below-average skill level
 
-55
+56
 
 [Listing Form No. 1][Deleted on June 11, 2015]
 
-56
+57
 
 [Listing Form No. 2] [Deleted on June 11, 2015]
 
-57
+58
 
 [Listing Form No.3] Initial Listing Application
 
@@ -3228,7 +3310,7 @@ Name of company:
 
 Name & seal of representative director:
 
-58
+59
 
 [Listing Form No. 4] Listing Eligibility Report
 (Amended on November 13, 2013; July 11, 2014; June 11, 2015; August 4, 2017; March 20, 2019; April 17,
@@ -3254,7 +3336,7 @@ important matters in this listing eligibility report are not subject to liabilit
 under  Article  125  of  the  Financial  Investment  Services  and  Capital  Markets  Act  and
 securities-related class action.
 
-59
+60
 
 LISTING ELIGIBILITY REPORT
 
@@ -3339,7 +3421,7 @@ shall be compared by period, and if the half of the business year to which the r
 belongs has elapsed, the entire data for the last two business years and semi-annual data for the relevant
 business year shall be recorded.
 
-60
+61
 
 <Table of Contents>
 
@@ -3391,7 +3473,7 @@ II. Matters concerning Management Organization
 
 3. Executives and employees
 
-61
+62
 
 A. Status of executives
 (1) Executives as of the date of report submission
@@ -3445,7 +3527,7 @@ C. Price fluctuations of raw materials
 A. Production capacity and production performance
 B. Production facilities
 
-62
+63
 
 (1) Current status
 (2) Changes for the last 3 years
@@ -3497,7 +3579,7 @@ D. Consolidated statement of cash flows
 A. Financial ratio analysis
 B. Factors that change financial ratios
 
-63
+64
 
 8.Contingent liabilities, etc.
 A. Important litigation, etc.
@@ -3553,7 +3635,7 @@ E. Status of remuneration of directors
 
 2.Status of Affiliates
 
-64
+65
 
 3.Executives of affiliated companies
 
@@ -3586,7 +3668,7 @@ C. Use of funds
 
 4. Calculation method of public offering (private placement) price
 
-65
+66
 
 Confirmation of Management
 
@@ -3607,7 +3689,7 @@ Name & seal of representative director:
 
 Name & seal of officer in charge:
 
-66
+67
 
 Confirmation of Designated Advisor
 
@@ -3638,7 +3720,7 @@ Name & seal of head of team in charge:
 
 Name & seal of employee in charge:
 
-67
+68
 
 <General Opinion on Listing Eligibility of Designated Advisor>
 
@@ -3693,7 +3775,7 @@ matters of the listing eligibility report were prepared based on the financial s
 company and the designated advisor verified the financial matters of the listing qualification report through ‘4.
 Procedures to verify transparency of accounting information’.
 
-68
+69
 
 I. Overview of Company
 
@@ -3724,7 +3806,7 @@ mm
 
 B. Status of SMEs
 
-Note: Attach documents confirming that it falls under Article 2 of the Framework Act on Small and Medium
+Note: Attach documents confirming that it falls under Article 2 of  the Framework Act on Small and Medium
 Enterprises.
 
 C. Status of venture company/Innobiz company
@@ -3758,7 +3840,7 @@ etc.
 
 B. Experience of initial listing application
 
-69
+70
 
 Note: Write the application date, withdrawal date, non-approval decision date/reason/whether resolution is made
 as of the report submission date. (including the experience of applying for preliminary examination for listing in
@@ -3875,7 +3957,7 @@ No. of authorized
 shares
 No. of outstanding
 
-70
+71
 
 shares
 No. shares not issued
@@ -3960,7 +4042,7 @@ Note:
 whether or not redemption will be made automatically at a certain point in time without request for repayment.
 2.Redemption period indicates a certain period or a specific point in time from the date of issuance.
 
-71
+72
 
 3.If redemption is scheduled within 1 year, enter the expected number of shares and the expected amount.
 
@@ -4120,7 +4202,7 @@ of Article 3(1) of the Enforcement Decree of the same Act, and also includes tho
 
 understood, such as parent, mother, children, sister, and brother.
 
-72
+73
 
 5. Describe the cause of change in detail.
 
@@ -4205,7 +4287,7 @@ shares
 (      %)
 
 Note:
-1.List  the  stocks  of  the  applicant  company  held  by  shareholders  holding  5%  or  more  of  the  stocks  as  of  the
+1.List  the  stocks  of  the  applicant  company  held  by  shareholders  holding  5%  or  more of  the  stocks  as  of  the
 
 submission date
 
@@ -4259,7 +4341,7 @@ E. Treasury stocks for the past 3 years
 Note: For the changes in treasury stocks for the most recent three business years and the date of report submission,
 describe the acquisition date, type and quantity, acquisition price, acquisition purpose or cause, relevant laws
 
-73
+74
 
 F. Shareholdings of employee stock ownership association
 
@@ -4364,7 +4446,7 @@ of convertible bonds for which the conversion right has not been exercised as of
 report
 1. Describe the CB allocation method such as shareholder allocation, public offering, and private placement
 2. In the major CB holders, enter the name of company or individual who holds 10% or more of the total face
-74
+75
 
 value of each type of convertible bond and indicate the total holding amount and ratio in parentheses.
 3.In the remarks, write the following.
@@ -4438,7 +4520,7 @@ II. Matters concerning Management Organization
 Note:
 1.The entire company should be written in consideration of the size of the company, etc.
 
-75
+76
 
 2. CEO
 
@@ -4446,7 +4528,7 @@ Note:
 1. Describe in detail the CEO's educational background, major career, background of company establishment (or
 inauguration  background),  management  philosophy,  affiliated  organizations,  legal  violations,  and  litigation
 related to the CEO.
-2.  In the CEO's major careers, his/her duties as executives of financial  institutions such as  Community Credit
+2. In the CEO's major careers, his/her duties as executives of financial  institutions such as Community Credit
 Cooperatives, and credit unions shall be classified into former and current positions.
 3.Write the name of the CEO in both English and Chinese characters.
 
@@ -4495,7 +4577,7 @@ Note: As of the date of submission of the report, it should be written in each o
 2. In the title of the position, it should be written in detail such as director, outside director, auditor, outside auditor,
 advisor, consultant, commissioned, etc., and whether full-time or registered is indicated in parentheses.
 3. In the major careers, enter academic background and major past careers along with the relevant year and month,
-and record the duties of executives of financial institutions such as  Community Credit Cooperatives and credit
+and record the duties of executives of financial institutions such as Community Credit Cooperatives and credit
 unions by dividing them into former and current positions.
 4. In the relations, describe the relationship with the largest shareholder and the CEO.
 5. For the total annual remuneration and average remuneration per person, indicate the actual wage standard and
@@ -4512,7 +4594,7 @@ duties, etc.) shall be separately added and stated.
 
 (2) Changes in executives
 
-76
+77
 
 Date
 
@@ -4607,7 +4689,7 @@ Remarks
 ABC Company (1998-2020)
 XYZ Company (2021-present)
 
-77
+78
 
 Note: Classify by position and print the name, duties, major careers, and the name of the job currently held
 concurrently.
@@ -4687,7 +4769,7 @@ company
 
 Total assets
 
-78
+79
 
 Paid-in capital
 
@@ -4757,7 +4839,7 @@ Debts acquired/transferred
 
 Note: If there is a company spin-off (only for surviving spin-off) after company incorporation, the following
 
-79
+80
 
 items shall be entered.
 1. Purpose of spin-off
@@ -4819,7 +4901,7 @@ Note: When a company to which K-IFRS has been applied applies the revaluation mo
 accordance with K-IFRS No. 1016, the revaluation base date, the method used for fair value measurement, and
 important assumptions shall be stated.
 
-80
+81
 
 IV. Matters concerning Business
 
@@ -4890,7 +4972,7 @@ Sales amount
 
 Ratio
 
-81
+82
 
 1st in sales
 
@@ -4989,7 +5071,7 @@ materials
 
 Sub-total
 
-82
+83
 
 Domestic
 
@@ -5062,7 +5144,7 @@ Note:
 1. In the name of the major product, enter the product name stated in “3. Major product” above.
 2. The names of raw materials shall be written in the order of their proportion in the major product, but the raw
 
-83
+84
 
 materials whose proportion in each product is less than 10% shall be listed as other category, and the proportion
 shall be based on the amount.
@@ -5166,7 +5248,7 @@ year-end
 
 Increase  Decrease
 
-84
+85
 
 at the
 beginning
@@ -5232,7 +5314,7 @@ D. Outsourced production
 
 (1) Reasons of outsourced production
 
-85
+86
 
 Note: Describe the reasons for using outsourcing, such as insufficient production capacity, cost reduction, and
 special production facilities.
@@ -5313,7 +5395,7 @@ Total
 
 Note:
 
-86
+87
 
 1. Enter the details of the latest 3 business years (including half a year of the relevant business year if half a year
 of the relevant business year has elapsed).
@@ -5412,7 +5494,7 @@ Note: The product (product) demand fluctuation factors (including future sales e
 and the basis for the estimation, etc.) and industry supply fluctuation factors are analyzed and described in
 detail. If there are objective data on this, the source of the data should be stated.
 
-87
+88
 
 7. Matters concerning sales
 
@@ -5486,13 +5568,12 @@ service fee
 
 Other expense
 
-88
+89
 
 Sub-total
 
 Accounting
-for as a
-cost
+for as a    cost
 
 Manufacturing
 cost
@@ -5568,7 +5649,7 @@ D. Benefits and details of technology transfer
 Note: Describe the benefits of technology transfer or the details of technology transfer related to major products
 (including research and development).
 
-89
+90
 
 V. Financial Matters
 
@@ -5646,7 +5727,7 @@ include those such as corporate bonds.
 
 (In KRW millions)
 
-90
+91
 
 Fiscal year
 
@@ -5738,7 +5819,7 @@ xxxx year 1st half
 
 B. (Comprehensive) Income Statement
 
-91
+92
 
 (In KRW millions)
 
@@ -5843,7 +5924,7 @@ Other non-current assets
 
 Total assets
 
-92
+93
 
 Current liabilities
 Non-current liabilities
@@ -5886,11 +5967,9 @@ Note:
 2. List companies included in the consolidated financial statements for the latest 3 business years (including the
 half-year of the relevant business year if the half-year of the relevant business year has elapsed)
 
-Subsidiary
-
 Fiscal year
 
-name
+Subsidiary      name
 
 Company name
 included in the
@@ -5920,7 +5999,7 @@ xxxx year 1st half
 3. For a consolidated company, state the cause of an account with significant difference from that of individual
 (separate) financial statements separately.
 
-93
+94
 
 5. Consolidated financial statements
 
@@ -6027,7 +6106,7 @@ xxxx year
 xxxx year 1st half
 (xx th period 1st half)
 
-94
+95
 
 6. Accounting changes
 
@@ -6115,7 +6194,7 @@ conversion.
 4. Prepare the financial statements based on the accounting standards for the latest business year so that
 comparison by period is possible.
 
-95
+96
 
 B. Factors that change financial ratios
 
@@ -6173,7 +6252,7 @@ profit and loss from such trade.
 
 D. Discounted bills (including check endorsed)
 
-96
+97
 
 Customer
 
@@ -6253,7 +6332,7 @@ xxxx year
 Note:
 1. Audit opinion shall include the audit opinion expressed in the audit report of the auditor (certified public
 
-97
+98
 
 accountant) for the last 3 business years.
 2. In case the audit opinion is qualified, adverse, or disclaimer of opinion, enter the amendment and its effect on
@@ -6343,7 +6422,7 @@ and the Institute of Certified Public Accountants
 
 4. Transaction details and other relationships with auditors (CPAs)
 
-98
+99
 
 Note:
 1. Enter the current status of management consulting such as tax and accounting advice as well as the amount of
@@ -6402,7 +6481,7 @@ meeting round
 Note: State the details of the main activities of the BOD in the following manner.
 1. Enter the title and main contents of an agenda.
 
-99
+100
 
 2. In the approval or not, state as approved, rejected, or withheld for each agenda.
 3. In the remarks, enter the reasons in case of rejection or withholding.
@@ -6466,7 +6545,7 @@ Note: Enter the personal information of the audit committee (auditor) in each of
 1. In major career, write academic background and biography in the order of year.
 2. Indicate whether or not it falls under the provisions of Article 542-11 of the Commercial Act (in the case of a
 
-100
+101
 
 full-time auditor, Article 542-10 of the Commercial Act).
 3. In remarks, additional matters such as supplementary explanations for members can be written.
@@ -6534,7 +6613,7 @@ exercise requirements.
 
 E. Status of remuneration of directors
 
-101
+102
 
 (Unit:            )
 
@@ -6654,7 +6733,7 @@ Type
 
 Quantity
 
-102
+103
 
 Note: Complete the table in each of the following methods based on the date of submission of the report.
 1. Executives should be listed according to their substance, regardless of whether they are registered or not.
@@ -6754,7 +6833,7 @@ year
 xxxx
 year
 
-103
+104
 
 Increase  Decrease  Increase  Decrease  Increase  Decrease
 
@@ -6852,7 +6931,7 @@ parentheses.
 
 D. Sales and purchase transactions
 
-104
+105
 
 (Unit:            )
 
@@ -6978,7 +7057,7 @@ Sell
 
 Buy
 
-105
+106
 
 Decrease
 
@@ -7146,7 +7225,7 @@ ote:
 1. Indicate whether registered shares or bearer shares.
 2. Enter the type of stocks, such as common stock, preferred stock, etc.
 
-106
+107
 
 3. The (expected) public offering (private offering) price per share refers to the desired price based on the price
 determined solely by the issuer or the price negotiated between the designated advisor and the issuer. However,
@@ -7208,7 +7287,7 @@ presented at the time of book building and indicate that the usage of the funds 
 use of public offering funds) is 90% or more of the public offering amount.
 4. State the funds that can be raised additionally according to the over-allocation option separately, and if the
 
-107
+108
 
 purpose of the funds is different from the original purpose of the public offering, specify it.
 
@@ -7257,7 +7336,7 @@ be followed.
 
 8. The term “related parties” refers to related parties stipulated in Chapter 25 (Disclosure of
 
-108
+109
 
 Related Parties) of K-GAAP [No. 1024 (Disclosure of Related Parties) in K-IFRS (referring
 to Korean International Financial Reporting Standards)].
@@ -7305,7 +7384,7 @@ year.
 5. Corporations subject to the preparation of consolidated financial statements shall prepare the
 report on the basis of individual (separate) financial statements, unless otherwise specified.
 
-109
+110
 
 IV. Base Time
 
@@ -7347,7 +7426,7 @@ The  report  is  prepared  in  two  copies  and  submitted  together  with  the 
 containing the report to the KONEX Market Department of the KOSDAQ Market Division of
 the Korea Exchange.
 
-110
+111
 
 [Listing Form No. 5]Opinion Letter of Main Creditor Bank
 
@@ -7381,7 +7460,7 @@ Name of main creditor bank:
 
 Name and seal of Bank’s branch manager:
 
-111
+112
 
 [Listing Form No. 6]Confirmation of Investments by Parties in Special Relationship
 (Amended on June 30, 2015; December 29, 2016)
@@ -7424,7 +7503,7 @@ Date:
 Name of company:
 Name and seal of the representative director:
 
-112
+113
 
 [Listing Form No. 7] KONEX Market Listing Agreement
 
@@ -7473,7 +7552,7 @@ Article 3. Maintaining Corporate Continuity and Ensuring Management Transparency
 
 The  Company  shall  not  conduct  such  activities  as  unfair  fund  transactions  with  the  largest
 
-113
+114
 
 shareholder  and  the  related  persons  that  may  significantly  impede  maintaining  the
 independence  and  the  nature  as  a  going-concern  of  the  Company  and  shall  ensure  the
@@ -7506,7 +7585,7 @@ Name and signature/seal of the representative director:
 
 Name and signature/seal of the chairperson of KRX:
 
-114
+115
 
 [Listing Form No. 8] Affirmation on Fulfillment of Obligations
 
@@ -7514,7 +7593,7 @@ Affirmation on Fulfillment of Obligations
 
 We,  the  undersigned,  hereby  affirm  that  all  material  facts  in  relation  with  the  management
 specified in [§14(2)] of the KONEX Market Listing Regulation from the date of applying for
-initial listing  to  the date of listing are reported to the Exchange, and in  case of a breach of
+initial  listing  to  the date of listing are reported to the Exchange, and in  case of a breach of
 reporting duty, we make no objections to delisting, trading suspension and release, etc. taken
 by the Exchange pursuant to the KOSDAQ Market Listing Regulation and the Enforcement
 Rules of the same Regulation. Also, we shall indemnify any and all claims and damages which
@@ -7526,7 +7605,7 @@ Name of company:
 
 Name and seal of the representative director:
 
-115
+116
 
 [Listing Form No. 9] Confirmation on Non-existence of Holding of Shares, etc.
 
@@ -7550,7 +7629,7 @@ Name and seal of the representative director:
 
 \
 
-116
+117
 
 [Listing Form No. 10] Summary List of Shareholders of KONEX-listed Corporations
 (Amended on April 17, 2019)
@@ -7647,7 +7726,7 @@ Date:
 Name of company:
 Name and seal of the representative director:
 
-117
+118
 
 <Instructions for filling out the summary list of shareholders for the application for
 initial listing>
@@ -7690,7 +7769,7 @@ excluded.
 5. In the “Remarks” column, describe the relationship with the largest shareholder or the
 position in the company.
 
-118
+119
 
 Summary List of Shareholders of KONEX-listed Corporations
 (For confirming status of stock distribution of KONEX-listed corporation)
@@ -7764,7 +7843,7 @@ shareholder/related person)
 
 Total
 
-119
+120
 
 4. Status of stocks held by institutional investors who are major shareholders ()
 
@@ -7802,7 +7881,7 @@ Date:
 Name of company:
 Name and seal of the representative director:
 
-120
+121
 
 <Instructions for filling out the summary list of shareholders for the confirmation of
 stock distribution>
@@ -7853,14 +7932,14 @@ indicate the number of employees in the employee stock ownership association.
 4. In table 2 through 5, the shareholders with the largest number of common stocks are listed
 in order.
 
-121
+122
 
 5. Indicate the ratio to two decimal places.
 
 6.  In  the  “Remarks”  column,  describe  the  relationship  with  the  largest  shareholder  or  the
 position in the company.
 
-122
+123
 
 [Listing Form No. 11] Certification of Issuance of Stock Certificates by Transfer Agent
 
@@ -7893,7 +7972,7 @@ etc.):
 Date:
 Name and seal of transfer agent:
 
-123
+124
 
 [Listing Form No. 11-1] Recommendation Letter for KONEX Market Listing of
 Crowdfunding Corporation
@@ -7924,7 +8003,7 @@ Date:
 Name of recommending company:
 Name and seal of the representative director:
 
-124
+125
 
 <Instructions for Preparation>
 
@@ -7956,7 +8035,7 @@ Securities  and  Futures  Commission  (Financial  Supervisory  Service)]  and  t
 write an application for initial listing (ability to complete an application for initial listing
 review when a recommended corporation applies for initial listing), etc. are considered.
 
-125
+126
 
 [Listing Form No. 12] Confirmation on Listing on the KONEX Market
 
@@ -7998,7 +8077,7 @@ As stated above, it is confirmed that the corporation above is listed on the KON
 Date:
 Name and seal of the Chairperson of Korea Exchange:
 
-126
+127
 
 [Listing Form No. 13] Application for Listing Change/Supplementary Listing
 
@@ -8042,7 +8121,7 @@ Date:
 Name of company:
 Name and seal of the representative director:
 
-127
+128
 
 [Listing Form No. 14] Official Objection to Decision on Postponement of Listing
 
@@ -8101,7 +8180,7 @@ Date:
 Name of company:
 Name and seal of the representative director:
 
-128
+129
 
 [Listing Form No. 15] Application for Shelf-Listing
 (Amended on August 4, 2017)
@@ -8142,7 +8221,7 @@ References:
 4. Expected total number of stocks to be issued by the exercise of convertible rights, subscription
 rights or stock options shall be stated in the column of expected number of stocks to be issued.
 
-129
+130
 
 □ Issuing terms of convertible bonds and bonds with warrants
 Name of issue
@@ -8216,7 +8295,7 @@ Exercise period of stock option
 Date of start
 Date of end
 
-130
+131
 
 (expected) Date of registration
 
@@ -8224,7 +8303,7 @@ Method of granting stocks by exercise
 
 Exercise price (KRW)
 
-131
+132
 
 [Listing Form No. 16] Written Notice on Issuance of New Shares
 (Amended on August 4, 2017; September 10, 2019)
@@ -8285,7 +8364,7 @@ payment
 
 Remarks
 
-132
+133
 
 References:
 1. Common and preferred stocks of shall be stated in the column of Name of issue.
@@ -8373,7 +8452,7 @@ Number of stocks to be issued
 
 Circulation date
 
-133
+134
 
 Amount of exercise of subscription rights (KRW)
 
@@ -8439,7 +8518,7 @@ Number of stocks to be issued by exercise of rights
 
 Change in exercise prices
 
-134
+135
 
 [Listing Form No. 17] Confirmation on Removing Causes for Uncertainties as Going
 Concern
@@ -8468,7 +8547,7 @@ Name of accounting firm:
 Address:
 Name and seal of the representative director:
 
-135
+136
 
 [Listing Form No. 17-2] Confirmation Regarding Possibility of Removing Causes for
 Uncertainties as Going Concern
@@ -8502,7 +8581,7 @@ Name of accounting firm:
 Address:
 Name and seal of the representative director:
 
-136
+137
 
 [Listing Form No. 18] Official Objection to Decision on Delisting
 
@@ -8562,9 +8641,9 @@ Date:
 Name of company:
 Name and seal of the representative director:
 
-137
-
 138
+
+139
 
 [Listing Form No. 19] Application for Delisting
 
@@ -8591,7 +8670,7 @@ Date:
 Name of corporation:
 Name and seal of the representative director:
 
-139
+140
 
 [Listing Form No. 20] Application for Delisting of Class Stocks
 
@@ -8612,7 +8691,7 @@ Date:
 Name of corporation:
 Name and seal of the representative director:
 
-140
+141
 
 [Listing Form No. 21] Corporate Status Report
 
@@ -8635,11 +8714,11 @@ missing of important matters in this report are not subject to liability for com
 under Article  125  of  the  Financial  Investment  Services  and  Capital  Markets Act  and
 securities-related class action.
 
-141
+142
 
 Investors Note (Example)
 
-※ For companies in the Startups Division or the Crowdfunding Corporation Division,
+※  For companies in the Startups Division or the Crowdfunding Corporation Division,
 
 please refer to the following information.
 
@@ -8660,7 +8739,7 @@ missing of important matters in this report are not subject to liability for com
 under Article  125  of  the  Financial  Investment  Services  and  Capital  Markets Act  and
 securities-related class action.
 
-142
+143
 
 CORPORATE STATUS REPORT
 
@@ -8748,7 +8827,7 @@ shall be compared by period, and if the half of the business year to which the r
 belongs has elapsed, the entire data for the last two business years and semi-annual data for the relevant
 business year shall be recorded.
 
-143
+144
 
 <Table of Contents>
 
@@ -8799,7 +8878,7 @@ II. Matters concerning Management Organization
 
 3. Executives and employees
 
-144
+145
 
 A. Status of executives
 (1) Executives as of the date of report submission
@@ -8851,7 +8930,7 @@ D. Benefits and details of technology transfer
 
 IV. Financial Matters
 
-145
+146
 
 1. Summary of statement of financial position
 
@@ -8890,7 +8969,7 @@ V. Other matters to Consider for Investment
 
 * Instructions to Prepare the Corporate Status Report
 
-146
+147
 
 Confirmation of Management
 
@@ -8914,7 +8993,7 @@ Name & seal of officer in charge:
 * This form shall be filled out by a company in the General Corporation Division pursuant
 to Subparagraph 1, Article 26-2of the KONEX Market Listing Regulation.
 
-147
+148
 
 Confirmation of Management
 
@@ -8937,7 +9016,7 @@ Name & seal of officer in charge:
 * This form shall be filled out by a company in the General Corporation Division pursuant
 to Subparagraphs2 and 3, Article 26-2of the KONEX Market Listing Regulation.
 
-148
+149
 
 Confirmation of Designated Advisor
 
@@ -8966,14 +9045,14 @@ Name & seal of employee in charge:
 * This form shall be filled out by a company in the General Corporation Division pursuant
 to Subparagraph 1, Article 26-2of the KONEX Market Listing Regulation.
 
-149
+150
 
 <General Opinion on Status of Listed Corporation of Designated Advisor>
 
 1. Opinions on the status of listed companies
 
 Note:
-1. Describe  the opinion of the designated advisor in detail focusing on  corporate  continuity, growth potential,
+1. Describe  the opinion of the designated advisor in detail focusing on corporate  continuity, growth potential,
 transparency and safety of management, and other investor protection.
 2. The financial matters in the Corporate Status Report were prepared based on the financial statements presented
 by the company, and the contents shall be included that the designated advisor has verified the financial matters
@@ -8992,7 +9071,7 @@ verify the financial matters of the corporate status report.
 Division pursuant to Subparagraph 1, Article 26-2of the KONEX Market Listing
 Regulation.
 
-150
+151
 
 I. Overview of Company
 
@@ -9089,7 +9168,7 @@ Note: Describe changes in capital stock from the incorporation of the company to
 report in the following manner.
 1. In the date, state the effective date of the change in capital.
 
-151
+152
 
 2. Type of stocks refers to common stock, class stocks, etc.
 3. In the remarks, state the causes of changes in capital, such as paid-in capital increase, capital increase
@@ -9187,7 +9266,7 @@ Note:
 
 different from common stocks are issued.
 
-152
+153
 
 2. In the number of outstanding shares, state the number of outstanding shares as of the date of submission of
 this report.
@@ -9276,7 +9355,7 @@ Note:
 2. In the Type or number of shares to be issued by conversion, state the type and number of shares to be newly
 issued upon request for conversion of unconverted shares as of the date of submission of this report.
 
-153
+154
 
 6. Shareholders
 
@@ -9442,7 +9521,7 @@ understood, such as parent, mother, children, sister, and brother
 
 C. Stocks held by shareholders with share ownership of 5% or more
 
-154
+155
 
 Remarks
 
@@ -9598,9 +9677,9 @@ period
 Date of
 grant
 
-155
+156
 
-Note: If there is a stock option granted or decided to be granted by the corporation as of the report submission
+Note: If there is a stock option granted or decided to be granted by the corporation as of the report  submission
 date, write it in the form above, and separately add the purpose, exercise method, adjustment of exercise price
 and quantity, and measures in case of retirement.
 
@@ -9628,10 +9707,10 @@ convertible shares and
 conversion period
 Remarks
 
-Note: Describe the convertible bonds issued for the most recent three business years and the period up to the date
-of submission of the report, and state the details of each type of CBs in the following manner if there is a balance
-of convertible bonds for which the conversion right has not been exercised as of the date of submission of the
-report
+Note: Describe the convertible bonds issued for the most recent three business years and the period up to the
+date of submission of the report, and state the details of each type of CBs in the following manner if there is a
+balance of convertible bonds for which the conversion right has not been exercised as of the date of submission
+of the report
 1. Describe the CB allocation method such as shareholder allocation, public offering, and private placement
 2. In the Major CB holders, enter the name of company or individual who holds 10% or more of the total face
 
@@ -9665,7 +9744,7 @@ xxxx year 1st half
 
 Net income
 
-156
+157
 
 Number of outstanding shares
 Earnings per share
@@ -9711,7 +9790,7 @@ Note:
 1. Describe in detail the CEO's educational background, major career, background of company establishment (or
 inauguration  background),  management  philosophy,  affiliated  organizations,  legal  violations,  and  litigation
 related to the CEO.
-2.  In the CEO's major careers, his/her duties as executives of financial  institutions such as  Community Credit
+2. In the CEO's major careers, his/her duties as executives of financial  institutions such as Community Credit
 Cooperatives, and credit unions shall be classified into former and current positions.
 3.Print the name of the CEO in both English and Chinese characters.
 
@@ -9741,7 +9820,7 @@ Name
 (Date of
 Birth)
 
-157
+158
 
 As of
 reporting
@@ -9762,7 +9841,7 @@ Note: As of the date of submission of the report, it should be written in each o
 2. In the title of the position, it should be written in detail such as director, outside director, auditor, outside auditor,
 advisor, consultant, commissioned, etc., and whether full-time or registered is indicated in parentheses.
 3. In the major careers, enter academic background and major past careers along with the relevant year and month,
-and record the duties of executives of financial institutions such as  Community Credit Cooperatives and credit
+and record the duties of executives of financial institutions such as Community Credit Cooperatives and credit
 unions by dividing them into former and current positions.
 4. Relations describe the relationship with the largest shareholder and the CEO.
 5. For the total annual remuneration and average remuneration per person, indicate the actual wage standard and
@@ -9809,7 +9888,7 @@ if any, are included.
 
 B. Status of employees
 
-158
+159
 
 Number of employees
 
@@ -9879,7 +9958,7 @@ Note: For the business management contract, trademark introduction contract, bus
 contract, and other major business contracts as of the date of submission of the report (including contracts that
 have not taken effect), enter the following items. However, if it is judged that the disclosure may cause
 
-159
+160
 
 significant loss as it falls under the company's trade secret, the details may be briefly described.
 a. contracting party
@@ -9982,7 +10061,7 @@ Total
 Note: Classify products according to purchase type for the latest business year and described in each of the
 following methods.
 
-160
+161
 
 1. Purchase types are classified into goods, raw materials, subsidiary materials, stored goods, and outsourcing
 costs.
@@ -10045,7 +10124,7 @@ Note:
 
 4. Production and production facilities
 
-161
+162
 
 A. Production capacity and production performance
 
@@ -10132,7 +10211,7 @@ submission date.
 3. Semi-annual value refers to the amount as of the end of the first half of the business year to which the report
 submission date belongs.
 
-162
+163
 
 restricts the exercise of rights such as the establishment of the right to open-end mortgage, the specific details
 shall be separately recorded.
@@ -10208,7 +10287,7 @@ year of the relevant business year has passed),
 2. Outsourcing proportion refers to the ratio of a specific company out of the total outsourcing amount for each
 business year.
 
-163
+164
 
 5. Matters concerning sales
 
@@ -10309,7 +10388,7 @@ including local exports).
 aggregated and counted as other category.
 4. Export amount must be given in US dollars in parentheses.
 
-164
+165
 
 C. Status of orders received
 
@@ -10381,7 +10460,7 @@ C. Sales strategy
 
 Note: Enter a summary of the company's basic sales strategies for increasing sales, such as advertisements,
 
-165
+166
 
 expansion of direct sales stores or agencies, and establishment of sales companies.
 
@@ -10483,7 +10562,7 @@ authority
 Korean
 Intellectual
 
-166
+167
 
 Property
 Office
@@ -10543,7 +10622,7 @@ Other non-current
 receivables
 Total assets
 
-167
+168
 
 Current liabilities
 
@@ -10625,7 +10704,7 @@ income tax expense
 Continuing operations net
 income
 
-168
+169
 
 Discontinued operations net
 income
@@ -10718,7 +10797,7 @@ xxxx year
 1st half
 (xx th period
 
-169
+170
 
 1st half)
 
@@ -10784,7 +10863,7 @@ Consolidated retained earnings
 
 Total capital
 
-170
+171
 
 Revenue
 Cost of goods sold
@@ -10811,10 +10890,9 @@ Note:
 2. List companies included in the consolidated financial statements for the latest 3 business years (including the
 half-year of the relevant business year if the half-year of the relevant business year has elapsed)
 
-Subsidiary
-
 Fiscal year
 
+Subsidiary
 name
 
 Company name
@@ -10867,7 +10945,7 @@ xxxx year
 xxxx year 1st half
 (xx th period 1st half)
 
-171
+172
 
 B. Consolidated (comprehensive) income statement
 
@@ -10970,7 +11048,7 @@ Company
 Industry
 average
 
-172
+173
 
 Sales growth rate
 
@@ -11042,7 +11120,7 @@ confirmation of pending litigation, confirmation of legal counsel, etc.
 1. Date of occurrence
 2. Parties to litigation
 
-173
+174
 
 3. Contents of the lawsuit
 4. Progress or results
@@ -11116,7 +11194,7 @@ report.
 2. The date of settlement indicates the actual settlement date of the discount bill.
 3. In the Bank, enter the name of bank for bill settlement and also the name of the branch.
 
-174
+175
 
 4. In the case of endorsement bills, write them separately, and indicate the payment destination in the bank
 column.
@@ -11140,7 +11218,7 @@ of Korean Generally Accepted Accounting Principles in detail. However, state the
 
 Ⅴ. Other Matters to Consider When Making Investment Decisions
 
-175
+176
 
 Guideline for Preparing Corporate Status Report
 
@@ -11178,7 +11256,7 @@ business such as production or sales activities of the enterprise.
 6. The term “products, etc.” refers to goods, products, services, and other objects of business
 that are ultimately produced as a result of the company's business activities.
 
-7. The term  “item” refers  to  products  or raw materials,  etc., which are classified by similar
+7. The term  “item” refers to  products  or raw materials,  etc., which are classified by similar
 characteristics such as types or functions, but, if necessary, other classification methods shall
 be followed.
 
@@ -11186,9 +11264,9 @@ be followed.
 Related Parties) of K-GAAP [No. 1024 (Disclosure of Related Parties) in K-IFRS (referring
 to Korean International Financial Reporting Standards)].
 
-9. The term “related person” refers to a person who falls under any subparagraphs of Article
+177
 
-176
+9. The term “related person” refers to a person who falls under any subparagraphs of Article
 
 10. The terms “corporate accounting standards” and “accounting auditing standards” refer to
 the accounting standards and audit standards set by the Financial Services Commission and the
@@ -11232,9 +11310,9 @@ In  principle,  the  report  should  be  prepared  as  of  the  date  of  submis
 distribution and financial matters may be prepared based on the settlement date or semi-annual
 settlement date to enhance the convenience in preparation and the comparability by period.
 
-V. Scope of Entry, etc.
+178
 
-177
+V. Scope of Entry, etc.
 
 1. Scope of entry
 
@@ -11268,7 +11346,7 @@ The  report  is  prepared  in  two  copies  and  submitted  together  with  the 
 containing the report to the KONEX Market Department of the KOSDAQ Market Division of
 the Korea Exchange.
 
-178
+179
 
 [Listing Form No. 22] Application for Initial Listing Examination for Technology
 Evaluation Corporation
@@ -11299,7 +11377,7 @@ securities-related class action.
 designated advisor by one year from the date of listing, it may be delisted in accordance
 with Article 28 (1) 12 of the KONEX Market Listing Regulations.
 
-179
+180
 
 Application for Initial Listing Examination for
 
@@ -11390,7 +11468,7 @@ shall be compared by period, and if the half of the business year to which the s
 application for initial listing examination belongs has elapsed, the entire data for the last two business
 years and semi-annual data for the relevant business year shall be recorded.
 
-180
+181
 
 <Table of Contents>
 
@@ -11438,11 +11516,10 @@ II. Matters concerning Management Organization
 
 2. CEO
 
+182
+
 3. Executives and employees
 A. Status of executives
-
-181
-
 (1) Executives as of the date of report submission
 (2) Changes in executives
 B. Status of employees
@@ -11490,11 +11567,10 @@ A. Status of purchase
 B. Proportion of raw materials by product
 C. Price fluctuations of raw materials
 
+183
+
 5. Production and production facilities
 A. Production capacity and production performance
-
-182
-
 B. Production facilities
 (1) Current status
 (2) Changes for the last 3 years
@@ -11542,11 +11618,10 @@ D. Consolidated statement of cash flows
 
 6. Accounting changes
 
+184
+
 7. Financial analysis
 A. Financial ratio analysis
-
-183
-
 B. Factors that change financial ratios
 
 8. Contingent liabilities, etc.
@@ -11599,9 +11674,9 @@ D. Exercise of voting rights by shareholders
 (2) Adoption of written voting system or electronic voting system
 (3) Exercise of minority shareholder rights
 
-E. Status of remuneration of directors
+185
 
-184
+E. Status of remuneration of directors
 
 2. Status of Affiliates
 
@@ -11636,7 +11711,7 @@ C. Use of funds
 
 4. Calculation method of public offering (private placement) price
 
-185
+186
 
 Confirmation of Management
 
@@ -11648,7 +11723,7 @@ application for initial listing examination submitted by the ____ Company
 
 -  There are no omissions of statements or indications of material facts or false statements
 or misrepresentation in the materials in the application for initial listing examination.
--  The financial statements and financial matters included in the  application for initial
+-  The financial statements and financial matters included in the application for initial
 listing examination are consistent with those audited or reviewed by the auditor.
 -  The ____ Company has legal ownership of all assets, and no collateral or mortgage is
 established  for  any  of  the  _____  Company's  assets  except  for  matters  listed  in  the
@@ -11670,7 +11745,7 @@ Name & seal of representative director:
 
 Name & seal of officer in charge:
 
-186
+187
 
 Confirmation of External Auditor
 
@@ -11678,7 +11753,7 @@ To ____ Company
 
 We, ABC Accounting  Firm  (hereinafter  referred  to  as  “the  auditor”),  have  audited  the
 financial statements of the XYZ Company (hereinafter referred to as “the Company”) for
-the business year to which December 31,  yyyy is included(in the case of application for
+the business year to which December 31, yyyy is included(in the case of application for
 initial listing pursuant to Article 12(2)2, including the audit on the semi-annual financial
 statements under item A of the same subparagraph), and confirm the following matters with
 respect to the listing eligibility report scheduled to be submitted as of mm/dd/yyyy for the
@@ -11700,9 +11775,9 @@ Name of accounting Firm:
 
 Name & seal of representative director:
 
-I. Overview of Company
+188
 
-187
+I. Overview of Company
 
 1. Outline
 
@@ -11764,13 +11839,12 @@ Financial Companies own the largest number of shares
 7. Occurrence of important matters related to business activities, such as mergers, spin-offs, business transfers,
 etc.
 
+189
+
 B. Experience of initial listing application
 
 Note: Write the application date, withdrawal date, non-approval decision date/reason/whether resolution is made
 as of the report submission date. (including the experience of applying for preliminary examination for listing in
-
-188
-
 the KOSPI market and KOSDAQ market other than the KONEX market)
 
 4. Matters concerning capital
@@ -11863,7 +11937,7 @@ Total
 Note:
 1. In the category, state public offering or private placement separately.
 2. Type of stocks refers to common stocks, class stocks, etc. separately.
-3. In the Issuing price  per share, enter expected price  for private  placement and the range of price  of public
+3. In the  Issuing price per share, enter expected price  for private  placement and the range of price  of public
 
 offering expected to be presented at the time of book building.
 
@@ -11882,13 +11956,13 @@ Total
 No. of authorized
 shares
 No. of outstanding
+
+190
+
 shares
 No. shares not issued
 (including no. of
 shares to be publicly
-
-189
-
 offered
 
 B. Stocks other than common stocks
@@ -11967,11 +12041,12 @@ Note:
 1. In the Terms of redemption, describe the person who can claim redemption (issuer, shareholder) and whether
 or not redemption will be made automatically at a certain point in time without request for repayment
 2. Redemption period indicates a certain period or a specific point in time from the date of issuance.
+
+191
+
 3. If redemption is scheduled within 1 year, enter the expected number of shares and the expected amount.
 
 (2) Convertible stocks (as of mm/dd/yyyy)
-
-190
 
 (Unit: shares, KRW)
 
@@ -12123,12 +12198,13 @@ Note:
 2. The largest shareholder, etc. includes the largest shareholder under subparagraph 6(a) of Article 2 of the Act
 on Corporate Governance of Financial Companies and related persons falling under any of the subparagraph of
 Article 3(1) of the Enforcement Decree of the same Act, and also includes those deemed to be the largest
+
+192
+
 3. Type of stocks refers to common stocks, class stocks, etc.
 4. In the relations, describe the relations with the largest shareholder in detail so that it can be generally
 understood, such as parent, mother, children, sister, and brother.
 5. Describe the cause of change in detail.
-
-191
 
 B. Changes in stocks held by the largest shareholder, etc.
 
@@ -12255,10 +12331,10 @@ on the cause of change and the date of change.
 
 E. Treasury stocks for the past 3 years
 
+193
+
 Note: For the changes in treasury stocks for the most recent three business years and the date of report submission,
 describe the acquisition date, type and quantity, acquisition price, acquisition purpose or cause, relevant laws
-
-192
 
 F. Shareholdings of employee stock ownership association
 
@@ -12357,15 +12433,14 @@ convertible shares and
 conversion period
 Remarks
 
-Note: Describe the convertible bonds issued for the most recent three business years and the period up to the date
-of submission of the report, and state the details of each type of CBs in the following manner if there is a balance
-of convertible bonds for which the conversion right has not been exercised as of the date of submission of the
-report
+Note: Describe the convertible bonds issued for the most recent three business years and the period up to the
+date of submission of the report, and state the details of each type of CBs in the following manner if there is a
+194
+
+balance of convertible bonds for which the conversion right has not been exercised as of the date of submission
+of the report
 1. Describe the CB allocation method such as shareholder allocation, public offering, and private placement
 2. In the major CB holders, enter the name of company or individual who holds 10% or more of the total face
-
-193
-
 value of each type of convertible bond and indicate the total holding amount and ratio in parentheses.
 3. In the remarks, write the following.
 a. Underwriter in the case of private placement
@@ -12434,10 +12509,10 @@ II. Matters concerning Management Organization
 
 1. Organization Chart
 
+195
+
 Note:
 1.The entire company should be written in consideration of the size of the company, etc.
-
-194
 
 2. CEO
 
@@ -12445,7 +12520,7 @@ Note:
 1. Describe in detail the CEO's educational background, major career, background of company establishment (or
 inauguration  background),  management  philosophy,  affiliated  organizations,  legal  violations,  and  litigation
 related to the CEO.
-2.  In the CEO's major careers, his/her duties as executives of financial  institutions such as  Community Credit
+2. In the CEO's major careers, his/her duties as executives of financial  institutions such as Community Credit
 Cooperatives, and credit unions shall be classified into former and current positions.
 3.Print the name of the CEO in both English and Chinese characters.
 
@@ -12494,7 +12569,7 @@ Note: As of the date of submission of the report, it should be written in each o
 2. In the title of the position, it should be written in detail such as director, outside director, auditor, outside auditor,
 advisor, consultant, commissioned, etc., and whether full-time or registered is indicated in parentheses.
 3. In the major careers, enter academic background and major past careers along with the relevant year and month,
-and record the duties of executives of financial institutions such as  Community Credit Cooperatives and credit
+and record the duties of executives of financial institutions such as Community Credit Cooperatives and credit
 unions by dividing them into former and current positions.
 4. Relations describe the relationship with the largest shareholder and the CEO.
 5. For the total annual remuneration and average remuneration per person, indicate the actual wage standard and
@@ -12506,12 +12581,13 @@ of stocks held, the acquisition date, and the reason for acquisition, etc. shall
 is currently in office. If the employee is currently in the 2nd term of office, enter the period of service.
 8. For executives concurrently serving as outside directors, outside auditors, and executives of other companies,
 the appointment period, concurrent positions, or concurrently serving company (job title, position, years of service,
+
+196
+
 duties, etc.) shall be separately added and stated.
 9. Write about the contents for the last 3 business years and up to the date of report submission.
 
 (2) Changes in executives
-
-195
 
 Date
 
@@ -12592,6 +12668,8 @@ III. Organization Advancement for Listing
 
 A. Organization chart in charge of corporate disclosure and stock management
 
+197
+
 Dept.
 
 Position
@@ -12603,8 +12681,6 @@ Duty
 Major career
 
 Remarks
-
-196
 
 ABC Company (1998-2020)
 XYZ Company (2021-present)
@@ -12654,9 +12730,9 @@ business years, the date, reason, and details shall be entered.
 
 6. Matters important to corporate management
 
-(A) Merger, business acquisition/transfer, corporate spin-off, capital reduction, etc.
+198
 
-197
+(A) Merger, business acquisition/transfer, corporate spin-off, capital reduction, etc.
 
 Note: Enter the following and attach the minutes of the general meeting of shareholders.
 
@@ -12743,9 +12819,10 @@ or transfer
 5. The first settlement date after business acquisition and transfer
 6. Prepare the relevant financial matters for each business subject to acquisition or transfer as follows, but for
 related assets and liabilities, list the assets and liabilities acquired or transferred, and note the total assets and total
-liabilities for the settlement period immediately before the transfer.
 
-198
+199
+
+liabilities for the settlement period immediately before the transfer.
 
 (Unit:                )
 
@@ -12808,10 +12885,10 @@ Note:
 normalization (plan) of the bankruptcy shall be stated.
 2. If there is a fact that a bankruptcy has occurred in a company in which the company has invested with an
 equity ratio of 10% or more during the last 3 business years, the name of the company, the amount invested and
+200
+
 the share ownership ratio, the amount, the reason and the date of default and normalization (plan) of the
 bankruptcy are additionally described.
-
-199
 
 (C) Matters related to asset revaluation
 
@@ -12874,10 +12951,9 @@ or that are newly implemented in the future through a resolution of the board of
 
 C. Major business contracts
 
+201
+
 Note: For the business management contract, trademark introduction contract, business license or franchise
-
-200
-
 contract, and other major business contracts as of the date of submission of the report (including contracts that
 have not taken effect), enter the following items. However, if it is judged that the disclosure may cause
 significant loss as it falls under the company's trade secret, the details may be briefly described.
@@ -12964,11 +13040,11 @@ trademarks
 Note:
 1. Products that account for less than 10% of total sales may be combined and counted as other category.
 2. In the main trademark, etc., describe the company's own trademark, but in the case of sales by the original
+
+202
+
 equipment manufacturer (OEM) method, the customer, trademark of the customer shall be separately entered.
 3. Sales (%) should include the sales of the latest business year before submitting the report.
-
-201
-
 4. In the product description, the characteristics, functions, main uses, and competition situation of each product
 should be described in order to enhance the understanding of the product.
 
@@ -13070,7 +13146,7 @@ xxxx year
 xxxx year
 (xx th period)
 
-202
+203
 
 xxxx year
 (xx th period)
@@ -13144,10 +13220,10 @@ performance
 
 Operating rate
 
+204
+
 Inventory at the
 end of year
-
-203
 
 Note:
 1. Production capacity and production performance should be written according to characteristics such as
@@ -13235,7 +13311,7 @@ destination of
 acquisition
 (disposition)
 
-204
+205
 
 Note: Production facilities acquired or disposed of in the last 3 years are listed separately by case. (However, if
 the acquisition amount is less than KRW 10 million, it can be divided into other categories.)
@@ -13290,30 +13366,29 @@ business year.
 
 A. Sales performance
 
-xxxx year
-(xx th period)
-
-xxxx year
-(xx th period)
-
-xxxx year
-(xx th period)
-
 Sales type
 
 Segments
+
+xxxx year
+(xx th period)
+
+xxxx year
+(xx th period)
+
+xxxx year
+(xx th period)
 
 (Unit:              )
 xxxx year 1st half
 (xx th period
 1st half)
 
+206
+
 Quantity  Amount  Quantity  Amount  Quantity  Amount  Quantity  Amount
 
 Export
-
-205
-
 Domestic
 
 Sub-total
@@ -13415,9 +13490,9 @@ Quantity
 
 Amount
 
-Total
+207
 
-206
+Total
 
 Note:
 1. Write the order backlog as of the date of submission of the report.
@@ -13470,21 +13545,22 @@ expansion of direct sales stores or agencies, and establishment of sales compani
 
 A. R&D expenses
 
-xxxx year
-(xx th period)
-
-xxxx year
-(xx th period)
-
-xxxx year
-(xx th period)
-
 (Unit:              )
+
+208
+
+xxxx year
+(xx th period)
+
+xxxx year
+(xx th period)
+
+xxxx year
+(xx th period)
+
 xxxx year 1st half
 (xx th period
 1st half)
-
-207
 
 Raw material
 cost
@@ -13571,12 +13647,11 @@ Intellectual
 Property
 Office
 
+209
+
 Note:
 1. Enter the industrial property rights, copyrights, computer program protection rights, etc.
 2. Write down the details of various technical certifications from the government, public institutions, etc.
-
-208
-
 3. In the applicable products, state the main products to which intellectual property rights, etc. are applied and
 the application contents.
 
@@ -13649,11 +13724,11 @@ Note:
 so that they can be compared by period (hereinafter commonly applied to financial matters).
 2. Enter the amount of the relevant account in the adjusted financial statements for the last 3 business
 years and the end of the first half of the relevant business year. For companies with less than 3 years
+
+210
+
 of establishment, enter the amount from the year of establishment (hereinafter commonly applied to
 financial matters)
-
-209
-
 3. Arrange the details of the latest business year in the rightmost column (or the bottom row).
 (hereinafter commonly applied to financial matters)
 4. Short-term borrowings include those such as liquid long-term liabilities, and long-term borrowings
@@ -13733,7 +13808,7 @@ Note: Prepare the statement of financial position, (comprehensive) statement of 
 equity, and statement of cash flow after adjustment for the latest 3 business years (including the half year of the
 relevant business year if half a year has passed) so that comparison by period is possible.
 
-210
+211
 
 A. Statement of financial position
 
@@ -13829,6 +13904,10 @@ xxxx year 1st half
 
 4. Summary of consolidated financials
 
+(In KRW millions)
+
+212
+
 Fiscal year
 
 xxxx year
@@ -13840,14 +13919,10 @@ xxxx year
 xxxx year
 (xx th period)
 
-(In KRW millions)
-xxxx year 1st half
-(xx th period
-
-211
-
 Accounts
 
+xxxx year 1st half
+(xx th period
 1st half)
 
 Accounting standards
@@ -13905,14 +13980,17 @@ Note:
 2. List companies included in the consolidated financial statements for the latest 3 business years (including the
 half-year of the relevant business year if the half-year of the relevant business year has elapsed)
 
-Subsidiary
-
 Fiscal year
 
+Subsidiary
 name
 
 Company name
 included in the
+consolidation
+
+Company name
+excluded from
 consolidation
 
 Company name added
@@ -13920,13 +13998,10 @@ to consolidation
 compared to the
 previous year
 
-Company name
-excluded from
-consolidation
+213
+
 compared to the
 previous year
-
-212
 
 xxxx year
 (xx th period)
@@ -14020,10 +14095,10 @@ xxxx year
 xxxx year
 (xx th period)
 
+214
+
 xxxx year
 (xx th period)
-
-213
 
 xxxx year
 1st half
@@ -14108,22 +14183,22 @@ Gross margin ratio
 
 Ordinary margin ratio
 
-Net margin ratio
-
 Profitability
+
+Net margin ratio
 
 Ordinary income to total
 asset
 
-Return on equity
+215
 
-Stability
+Return on equity
 
 Debt ratio
 
-214
-
 Reliance on borrowings
+
+Stability
 
 Current ratio
 
@@ -14178,10 +14253,10 @@ institutions
 
 Legal entity
 
+216
+
 Others
 (individuals)
-
-215
 
 Note:
 1. As of the date of submission of the report, Enter the contents of a bill or check for collateral or security
@@ -14247,7 +14322,7 @@ Note: Describe the matters stipulated in Chapter 14 (Provisions, Contingent Liab
 of Korean Generally Accepted Accounting Principles in detail. However, in the case of K-IFRS, state the
 matters specified in No. 1037.
 
-216
+217
 
 VI. Matters concerning Auditor, Audit Opinion and Tax Audit
 
@@ -14340,7 +14415,7 @@ separately stated.
 
 B. Audit report
 
-217
+218
 
 Schedule
 
@@ -14357,7 +14432,7 @@ of external auditor
 
 4. Regular general meeting of shareholders
 
-5. Submitted to the Securities and  Futures Commission
+5. Submitted to the Securities and Futures Commission
 and the Institute of Certified Public Accountants
 
 ㅇ  Audit report to the company
@@ -14398,12 +14473,12 @@ represented.
 1) Companies, individuals, and related parties who directly or indirectly influence the management or business
 of the relevant company.
 2) A company in which the relevant company directly or indirectly influences the management or business.
+
+219
+
 3) A company in which the persons prescribed in 1) or 2) directly or indirectly influence the management or
 
 business.
-
-218
-
 2. Enter changes of the largest shareholder and changes of their share ownership since incorporation.
 
 B. BOD system
@@ -14462,9 +14537,10 @@ Note:
 committee and the operation plan.
 2. Describe the composition of the audit committee including the number of members and external directors.
 3. If an audit committee is not established, state the authority and responsibility of an auditor, the number of
-auditors, and whether the auditor is full-time.
 
-219
+220
+
+auditors, and whether the auditor is full-time.
 
 (b) Internal devices for access to management information necessary for audit work of the
 
@@ -14529,9 +14605,9 @@ incorporation and, if adopted, the details of its operation.
 Note: If a written voting system or an electronic voting system is adopted, indicate the date of adoption, the
 relevant articles of incorporation, and details of the operation.
 
-(3) Exercise of minority shareholder rights
+221
 
-220
+(3) Exercise of minority shareholder rights
 
 Progress
 
@@ -14639,10 +14715,9 @@ Main product
 Relationship with
 company
 
+222
+
 Note: Describe the financial details of affiliates of the corporate group to which the relevant company belongs,
-
-221
-
 companies in a special relationship with the relevant company or a major shareholder of the relevant company,
 and companies for which the relevant company or a major shareholder of the relevant company is providing
 debt guarantees and collateral for the last 3 business years (If the settlement period is different, describe the
@@ -14742,11 +14817,11 @@ corporations, add the details separately.
 5. Transactions with stakeholders, etc.
 
 Note: Describe transactions with the largest shareholder, etc., related parties and other interested parties in the
+
+223
+
 following manner.
 1. The term “largest shareholder, etc.” includes the person under subparagraph 6 (a) of Article 2 of the Act on
-
-222
-
 Governance of Financial Companies and a specially related person falling under any subparagraph of Article 3
 2. “Related parties” refers to related parties in Chapter 25 (Disclosure of Related Persons) of K-GAAP (K-IFRS
 No. 1024).
@@ -14831,15 +14906,15 @@ Note: Describe the reason for the provision of collateral to related parties and
 
 C. Debt guarantee
 
+224
+
+xxxx
+year
+
+xxxx
+year
+
 (Unit:            )
-223
-
-xxxx
-year
-
-xxxx
-year
-
 xxxx
 year
 
@@ -14957,10 +15032,8 @@ Market Act and bills, CDs, and CPs.
 F. Sales and lease of real estate
 
 Note:
-1. Indicate the type of real estate (land, building, etc.).
-2. In the remarks, enter the market price information such as the official land price for land and the statutory
 
-224
+225
 
 Decrease
 
@@ -14980,6 +15053,8 @@ N
 
 N
 
+1. Indicate the type of real estate (land, building, etc.).
+2. In the remarks, enter the market price information such as the official land price for land and the statutory
 standard price of fair market value for local tax for buildings.
 3. For transactions during the business year to which the report submission date belongs, complete the following
 form.
@@ -15065,6 +15140,8 @@ lease
 
 G. Details of debt
 
+Balance as
+
 xxxx
 year
 
@@ -15075,8 +15152,8 @@ year
 xxxx
 year
 
-Balance as
 of the
+report
 
 Relations
 
@@ -15099,21 +15176,19 @@ Name
 (Name of
 company)
 
-report
+payment
+
+payment
+
+payment
+
+rate
+
+rate
+
+rate
+
 submission
-
-payment
-
-payment
-
-payment
-
-rate
-
-rate
-
-rate
-
 date
 
 ote: For the balance as of the date of submission for each individual or corporation, state separately the
@@ -15129,7 +15204,7 @@ ote:
 3. Describe the decision method (reflection of the articles of incorporation, approval of the board of directors,
 etc.) for transactions and loans to affiliates, the largest shareholders, and their related parties.
 
-225
+226
 
 VIII. Matters concerning Stocks for Public Offering and (Planned) Private Placement
 
@@ -15206,8 +15281,9 @@ Note: Indicate the amount that can be raised additionally according to the over-
 
 B. Details of issuing costs
 
+227
+
 (Unit:            )
-226
 
 Category
 
@@ -15238,7 +15314,7 @@ purpose of the funds is different from the original purpose of the public offeri
 
 Note: Describe in detail the method of calculating the public offering (private placement) price.
 
-227
+228
 
 Guideline for Preparing Application for Initial Listing Examination
 
@@ -15261,7 +15337,7 @@ examination shall be as follows.
 business year and the date six months from the start date of the business year, respectively.
 
 3. The term “business division” is based on the subcategories of the Korean Standard Industrial
-Classification Table. However, if the management proposes a classification method that can
+Classification Table. However, if the management proposes a classification method that  can
 accurately  reflect  the  diversification  of  business  in  consideration  of  the  interrelationship
 between the economic activities of the enterprise, the profit-generating unit, the characteristics
 of  the  product  and  manufacturing  process,  and  the  characteristics  of  the  market  and  sales
@@ -15274,15 +15350,16 @@ business such as production or sales activities of the enterprise.
 5. The term “products, etc.” refers to goods, products, services, and other objects of business
 that are ultimately produced as a result of the company's business activities.
 
-6. The term  “item” refers  to  products  or raw materials,  etc., which are classified by similar
+6. The term  “item” refers to  products  or raw materials,  etc., which are classified by similar
 characteristics such as types or functions, but, if necessary, other classification methods shall
 be followed.
 
 7. The term “related parties” refers to related parties stipulated in Chapter 25 (Disclosure of
 Related Parties) of K-GAAP [No. 1024 (Disclosure of Related Parties) in K-IFRS (referring
-to Korean International Financial Reporting Standards)].
 
-228
+229
+
+to Korean International Financial Reporting Standards)].
 
 8. The term “related person” refers to a person who falls under any subparagraphs of Article
 
@@ -15328,7 +15405,7 @@ year.
 5. Corporations subject to the preparation of consolidated financial statements shall prepare the
 report based on individual (separate) financial statements, unless otherwise specified.
 
-229
+230
 
 IV. Base Time
 
@@ -15372,7 +15449,7 @@ The application for initial listing examination is prepared in two copies and su
 with  the  storage  medium  containing  the  report  to  the  KONEX  Market  Department  of  the
 KOSDAQ Market Division of the Korea Exchange.
 
-230
+231
 
 [Listing Form No. 22-1] Application for Initial Listing Examination for Crowdfunding
 Corporation
@@ -15403,7 +15480,7 @@ securities-related class action.
 designated advisor by one year from the date of listing, it may be delisted in accordance
 with Article 28 (1) 13 of the KONEX Market Listing Regulations.
 
-231
+232
 
 Application for Initial Listing Examination for
 
@@ -15507,7 +15584,7 @@ year in order to make comparison by period possible, and if the half of the busi
 submission date of the application for initial listing examination belongs has elapsed, enter the entire
 data for the last two business years and semi-annual data for the relevant business year.
 
-232
+233
 
 2. If the number of crowdfunding is two or more times, state the cumulative scale (funding amount,
 number of investors).
@@ -15556,7 +15633,7 @@ G. Stock options
 H. Convertible bonds
 I. Bonds with warrants, etc.
 
-233
+234
 
 7. Dividends
 
@@ -15608,7 +15685,7 @@ A. Status and prospect of industry
 B. Status of company
 C. Major business contracts
 
-234
+235
 
 2. Matters for industry category review
 
@@ -15658,7 +15735,7 @@ B. (Comprehensive) Income Statement
 C. Statement of changes in shareholders’ equity
 D. Statement of cash flows
 
-235
+236
 
 4. Summary of consolidated financials
 
@@ -15712,7 +15789,7 @@ C. Audit system
 
 (1) Matters on audit organization
 
-236
+237
 
 (a) Establishment of audit committee (auditor) and member composition
 (b) Internal devices for access to management information necessary for audit work of the
@@ -15762,7 +15839,7 @@ C. Use of funds
 
 4. Calculation method of public offering (private placement) price
 
-237
+238
 
 Confirmation of Management
 
@@ -15796,7 +15873,7 @@ Name & seal of representative director:
 
 Name & seal of officer in charge:
 
-238
+239
 
 Confirmation of External Auditor
 
@@ -15804,7 +15881,7 @@ To ____ Company
 
 We, ABC Accounting  Firm  (hereinafter  referred  to  as  “the  auditor”),  have  audited  the
 financial statements of the XYZ Company (hereinafter referred to as “the Company”) for
-the business year to which December 31,  yyyy is included(in the case of application for
+the business year to which December 31, yyyy is included(in the case of application for
 initial listing pursuant to Article 12(2)2, including the audit on the semi-annual financial
 statements under item A of the same subparagraph), and confirm the following matters with
 respect to the listing eligibility report scheduled to be submitted as of mm/dd/yyyy for the
@@ -15826,7 +15903,7 @@ Name of accounting Firm:
 
 Name & seal of representative director:
 
-239
+240
 
 I. Overview of Company
 
@@ -15893,7 +15970,7 @@ etc.
 
 B. Experience of initial listing application
 
-240
+241
 
 Note: Write the application date, withdrawal date, non-approval decision date/reason/whether resolution is made
 as of the report submission date. (including the experience of applying for preliminary examination for listing in
@@ -15990,7 +16067,7 @@ Note:
 1. In the category, state public offering or private placement separately.
 
 2. Type of stocks refers to common stock, class stocks, etc.
-3.  In  the  issuing price  per  share,  enter  expected price  for private  placement  and  the range  of  price  of public
+3.  In  the  issuing  price  per  share,  enter  expected  price  for private  placement  and  the  range  of  price  of public
 offering expected to be presented at the time of book building.
 4. In the remarks, enter initial public offering or the secondary offering.
 
@@ -16009,7 +16086,7 @@ shares
 No. of outstanding
 shares
 
-241
+242
 
 No. shares not issued
 (including no. of
@@ -16093,7 +16170,7 @@ Note:
 whether or not redemption will be made automatically at a certain point in time without request for repayment
 2. Redemption period indicates a certain period or a specific point in time from the date of issuance.
 
-242
+243
 
 3. If redemption is scheduled within 1 year, enter the expected number of shares and the expected amount.
 
@@ -16250,7 +16327,7 @@ Note:
 on Corporate Governance of Financial Companies and related persons falling under any of the subparagraph of
 Article 3(1) of the Enforcement Decree of the same Act, and also includes those deemed to be the largest
 
-243
+244
 
 3. Type of stocks refers to common stocks, class stocks, etc.
 4. In the Relations, describe the relations with the largest shareholder in detail so that it can be generally
@@ -16388,7 +16465,7 @@ shares
 
 shares
 
-244
+245
 
 (    %)
 
@@ -16449,10 +16526,10 @@ convertible shares and
 conversion period
 Remarks
 
-Note: Describe the convertible bonds issued for the most recent three business years and the period up to the date
-of submission of the report, and state the details of each type of CBs in the following manner if there is a balance
-of convertible bonds for which the conversion right has not been exercised as of the date of submission of the
-report
+Note: Describe the convertible bonds issued for the most recent three business years and the period up to the
+date of submission of the report, and state the details of each type of CBs in the following manner if there is a
+balance of convertible bonds for which the conversion right has not been exercised as of the date of submission
+of the report
 1. Describe the CB allocation method such as shareholder allocation, public offering, and private placement
 2. In the Major CB holders, enter the name of company or individual who holds 10% or more of the total face
 
@@ -16467,7 +16544,7 @@ such conditions
 H. Bonds with warrants, etc.
 
 Note: Describe the bonds with warrants issued during the last three business years and the period up to the date
-245
+246
 
 of  submission  of  the  report.  If  there  are  bonds  with  warrants  that  have  not  been  exercised  as  of  the  report
 submission date, write the contents of the bonds with warrants in the case of non-detachable warrants and the
@@ -16564,7 +16641,7 @@ Note:  Enter  the  following  matters  regarding  crowdfunding  during  the  las
 application for initial listing examination.
 1. Enter the issuance date of stock certificates according to crowdfunding.
 
-246
+247
 
 2. If the type of stocks is a class stock and such stock is scheduled to be converted or converted to common
 stocks, describe details such as whether the class stock is converted and the (scheduled) date of conversion in
@@ -16591,7 +16668,7 @@ Note:
 1. Describe in detail the CEO's educational background, major career, background of company establishment (or
 inauguration  background),  management  philosophy,  affiliated  organizations,  legal  violations,  and  litigation
 related to the CEO.
-2.  In the CEO's major careers, his/her duties as executives of financial institutions such as  Community Credit
+2. In the CEO's major careers, his/her duties as executives of financial institutions such as Community Credit
 Cooperatives, and credit unions shall be classified into former and current positions.
 3.Print the name of the CEO in both English and Chinese characters.
 
@@ -16635,7 +16712,7 @@ Total annual remuneration: KRW _________ (Maximum remuneration approved by gener
 of shareholders: KRW __________ )
 Average remuneration per person: KRW
 
-247
+248
 
 Note: As of the date of submission of the report, it should be written in each of the following methods.
 1. Executives are listed according to their substance, regardless of whether they are registered or not.
@@ -16717,7 +16794,7 @@ Total
 
 Note: Stated as of the end of the latest business year.
 
-248
+249
 
 4. Major organizations (associations) joined by company
 
@@ -16785,7 +16862,7 @@ contract.
 
 3.Restrictions on transfer of stocks
 
-249
+250
 
 Note: If the transfer of stocks is restricted by other laws including a special act, the details thereof shall be
 described, and if there is a transfer restriction due to a mutual contract, the counterparty and the contract details
@@ -16870,7 +16947,7 @@ expenses
 
 Net income
 
-250
+251
 
 Earnings per share
 
@@ -16937,7 +17014,7 @@ b. In case of split-off
 (ii) The value of stocks issued due to division
 (iii) Gains on asset transfer
 
-251
+252
 
 (iv) Other matters leading to the change of the articles of incorporation
 
@@ -16999,7 +17076,7 @@ divisions, list each business division separately.
 
 B. Status of company
 
-252
+253
 
 Note:
 1. Describe in detail each period so that the business and production of the company from the time of
@@ -17082,7 +17159,7 @@ Note:
 Korean Standard Industrial Classification Table) is written in Korean.
 3. In the ratio, the relevant ratio to the total sales should be rounded up to the 3rd decimal place.
 
-253
+254
 
 4. If there is a subcontracted product (supplied by the applicant company as an outsourced processing company),
 add details such as product name, name of salesperson, product planner, and sales, etc. separately.
@@ -17191,7 +17268,7 @@ Total
 Note: Classify products according to purchase type for the latest business year and described in each of the
 following methods.
 
-254
+255
 
 1. Purchase types are classified into goods, raw materials, subsidiary materials, stored goods, and outsourcing
 costs.
@@ -17258,7 +17335,7 @@ Note:
 1. Describe only the raw materials among products stated in “A. Purchase status” above.
 2. State the price calculation standards and the causes of price fluctuations separately.
 
-255
+256
 
 3. The import price must be given in US dollars in parentheses.
 
@@ -17349,7 +17426,7 @@ Note:
 submission of the report separately.
 2. In the columns of the value at the beginning of year, increase/decrease in the year, depreciation of the year,
 
-256
+257
 
 and value at the end of year, enter the amount for each asset in the business year immediately before the report
 submission date.
@@ -17425,7 +17502,7 @@ xxxx year 1st half
 (xx th period
 1st half)
 
-257
+258
 
 Note:
 1. State for each outsourcing company that accounts for at least 10% of the total outsourcing amount in each
@@ -17531,7 +17608,7 @@ Total
 
 Note:
 
-258
+259
 
 1. Write down the details of the last 3 business years (including the half year of the business year if half a year
 of the business year has elapsed) (attach documents confirming export performance in the latest business year,
@@ -17603,7 +17680,7 @@ Domestic
 
 Note:
 1. For products with sales of 10% or more of the total sales as of the latest business year for each sales type, the
-259
+260
 
 main sales channels, from direct sales (including direct sales stores) and through affiliated company, agencies,
 wholesalers, etc. to consumers, and sales ratio by sales channel.
@@ -17680,7 +17757,7 @@ Note: For the results of R&D activities completed during the last 3 business yea
 4. If the research results are commercialized, the details
 5. If the research result is not commercialized, the reason
 
-260
+261
 
 C. Intellectual property rights, etc.
 
@@ -17770,7 +17847,7 @@ Other non-current
 receivables
 Total assets
 
-261
+262
 
 Current liabilities
 
@@ -17850,7 +17927,7 @@ Continuing operations
 profit before deducting
 corporate tax expenses
 
-262
+263
 
 Continuing operations
 income tax expense
@@ -17944,7 +18021,7 @@ xxxx year
 xxxx year
 (xx th period)
 
-263
+264
 
 xxxx year
 (xx th period)
@@ -18022,7 +18099,7 @@ Consolidated retained earnings
 
 Total capital
 
-264
+265
 
 Revenue
 Cost of goods sold
@@ -18049,10 +18126,9 @@ Note:
 2. List companies included in the consolidated financial statements for the latest 3 business years (including the
 half-year of the relevant business year if the half-year of the relevant business year has elapsed)
 
-Subsidiary
-
 Fiscal year
 
+Subsidiary
 name
 
 Company name
@@ -18108,7 +18184,7 @@ xxxx year
 xxxx year 1st half
 (xx th period 1st half)
 
-265
+266
 
 B. Consolidated (comprehensive) income statement
 
@@ -18214,7 +18290,7 @@ xxxx year
 xxxx year 1st half
 (xx th period
 
-266
+267
 
 1st half)
 
@@ -18297,7 +18373,7 @@ Note: If there are any litigation cases that have a significant impact on busine
 pollution cases, within the last 5 business years, summarize the contents of each of the followings and submit a
 confirmation of pending litigation, confirmation of legal counsel, etc.
 
-267
+268
 
 1. Date of occurrence
 2. Parties to litigation
@@ -18371,7 +18447,7 @@ Note:
 1. For discounted bills, state the status as of the end of the last business year and the date of submission of the
 report.
 
-268
+269
 
 2. The date of settlement indicates the actual settlement date of the discount bill.
 3. In the Bank, enter the name of bank for bill settlement and also the name of the branch.
@@ -18437,7 +18513,7 @@ above.
 
 A. Status of shareholding, etc.
 
-269
+270
 
 Increase  Decrease
 
@@ -18527,7 +18603,7 @@ Commission (Securities and Futures Commission) for the last 5 business years
 
 6. Tax audit, etc.
 
-270
+271
 
 Note: If the company has undergone a tax audit by the competent tax office, etc., or has been audited or
 inspected by a supervisory authority under relevant laws, etc. and has been pointed out for major errors in
@@ -18588,7 +18664,7 @@ Remarks
 No. of
 meeting round
 
-271
+272
 
 Note: Among the major activities of external directors, state the activities of the board of directors shall be
 recorded in the following manner.
@@ -18653,7 +18729,7 @@ round
 Note: State the details of the main activities of the audit committee (auditor) in the following manner.
 1. Enter the title and main contents of an agenda.
 
-272
+273
 
 2. In the approval or not, state as approved, rejected, or withheld for each agenda.
 3. In the remarks, enter the reasons in case of rejection or withholding.
@@ -18726,7 +18802,7 @@ auditors.
 3. For the amount approved by the general shareholders' meeting, indicate the maximum amount approved by
 the general shareholders' meeting by category.
 
-273
+274
 
 4. For the average amount paid per person, enter the amount obtained by dividing the total amount of payment
 by the number of members.
@@ -18833,7 +18909,7 @@ initial listing.
 
 4. Investment in other corporations
 
-274
+275
 
 (Unit:            )
 
@@ -18938,7 +19014,7 @@ Loans
 
 Receivables
 
-275
+276
 
 Note:
 1. Write the details of the use of provisional payments, loans and suspense receipts, the repayment date, etc. by
@@ -19054,7 +19130,7 @@ balance
 Purchase
 transaction
 
-276
+277
 
 Trade payable
 balance
@@ -19189,7 +19265,7 @@ rent
 For
 lease
 
-277
+278
 
 Decrease
 
@@ -19326,7 +19402,7 @@ offerings for the past 2 years.
 8. In the case of the secondary offering, state the names of shareholders, the number of shares owned, the
 number of shares sold and the address separately.
 
-278
+279
 
 2. Over-allotment option
 
@@ -19382,7 +19458,7 @@ purpose of the funds is different from the original purpose of the public offeri
 
 Note: Describe in detail the method of calculating the public offering (private placement) price.
 
-279
+280
 
 Guideline for Preparing Application for Initial Listing Examination
 
@@ -19405,7 +19481,7 @@ examination shall be as follows.
 business year and the date six months from the start date of the business year, respectively.
 
 3. The term “business division” is based on the subcategories of the Korean Standard Industrial
-Classification Table. However, if the management proposes a classification method that can
+Classification Table. However, if the management proposes a classification method that  can
 accurately  reflect  the  diversification  of  business  in  consideration  of  the  interrelationship
 between the economic activities of the enterprise, the profit-generating unit, the characteristics
 of  the  product  and  manufacturing  process,  and  the  characteristics  of  the  market  and  sales
@@ -19418,7 +19494,7 @@ business such as production or sales activities of the enterprise.
 5. The term “products, etc.” refers to goods, products, services, and other objects of business
 that are ultimately produced as a result of the company's business activities.
 
-6. The term  “item” refers  to  products  or raw materials,  etc., which are classified by similar
+6. The term  “item” refers to  products  or raw materials,  etc., which are classified by similar
 characteristics such as types or functions, but, if necessary, other classification methods shall
 be followed.
 
@@ -19429,7 +19505,7 @@ to Korean International Financial Reporting Standards)].
 8. The term “related person” refers to a person who falls under any subparagraphs of Article
 
 9. The terms “corporate accounting standards” and “accounting auditing standards” refer to the
-280
+281
 
 accounting standards and audit standards set by the Financial Services Commission and the
 Korea Institute of Certified Public Accountants in accordance with Articles 5 and 16 of the Act
@@ -19479,7 +19555,7 @@ submission. However, stock distribution and financial matters may be prepared ba
 settlement date or semi-annual settlement date to enhance the convenience in preparation and
 the comparability by period.
 
-281
+282
 
 V. Scope of Entry, etc.
 
@@ -19516,7 +19592,7 @@ The application for initial listing examination is prepared in two copies and su
 with  the  storage  medium  containing  the  report  to  the  KONEX  Market  Department  of  the
 KOSDAQ Market Division of the Korea Exchange.
 
-282
+283
 
 [Listing Form No. 23] Agreement of Designated Institutional Investor
 
@@ -19579,7 +19655,7 @@ designated institutional investor:
 Name and seal of the representative director of
 designated institutional investor:
 
-283
+284
 
 Confirmation of Designated Institutional Investor
 
@@ -19615,7 +19691,7 @@ designated institutional investor:
 Name and seal of the representative director of
 designated institutional investor:
 
-284
+285
 
 [Listing Form No. 24] Application for Designated Institutional Investor
 
@@ -19673,7 +19749,7 @@ a. Proprietary account
 
 (In KRW mil.)
 
-285
+286
 
 Acquisition
 
@@ -19744,7 +19820,7 @@ or not
 Total
 
 Note:
-1)Enter only when the collective investment scheme invested by the applicant has an  investment in small and
+1)Enter only when the collective investment  scheme invested by the applicant has an investment in small and
 medium-sized enterprises (SMEs) as of the end of the latest business year
 2)Limited to the case where the “investment corporation” is a small and medium-sized enterprise pursuant to Article 2 of the
 Framework Act on Small and Medium Enterprises as of the filing date of this application
@@ -19776,11 +19852,11 @@ Type
 Note:
 1) Enter the executives and employees in charge of business of designated institutional investors, such as corporate
 finance and investment/examination, who are full-time as of the date of submission of the application
-2) Total period of relevant experience: The total period of performing tasks related to designated institutional
+2) Total period of relevant experience: The total period of performing tasks related to  designated institutional
 investors, such as corporate finance and investment/examination, including the period of relevant experience in
 companies other than the applying company.
 
-286
+287
 
 3) Major experience: Please describe  the relevant work experience along with the period (e.g., January 2013–
 December 2014 in charge of investment business at **bank)
@@ -19843,7 +19919,7 @@ Name
 
 Responsibilities
 
-287
+288
 
 c. Matters concerning the largest shareholder and management
 
@@ -19873,7 +19949,7 @@ Investment
 type
 
 Note:
-1) Limited to an investment in a KONEX/KOSDAQ-listed company in which the acquisition date  is  within 3
+1) Limited to an investment in a KONEX/KOSDAQ-listed company in which the  acquisition date  is within 3
 years from the date of submission of this application
 2) Investment type: Participation in capital increase (common stock/preferred stock), acquisition of outstanding
 stocks (common stock/preferred stock), BW, CB, etc.
@@ -19945,7 +20021,7 @@ Investment
 corporatio
 n
 
-288
+289
 
 Note:
 1) Enter if the investment was made within 3 years from the date of application, and the date of execution of the
@@ -19966,7 +20042,7 @@ Date:
 Name of company:
 Name and seal of the representative director:
 
-289
+290
 
 [Listing Form No. 25] Written Affirmation on Mandatory Holding of Stocks, etc. Held
 (Amended on June 30, 2015; August 4, 2017; September 10, 2019)
@@ -20004,7 +20080,7 @@ the party undersigned, as the person subject to mandatory holding of stocks, etc
 regulations by presale contract, etc.; and not to raise any objection to any measures to be taken by
 the Exchange.
 
-290
+291
 
 5. Details of stocks, etc. under mandatory holding by designated institutional investors subject to
 mandatory holding
@@ -20060,4 +20136,4 @@ Name and seal of designated institutional investor:
 
 Name and seal of designated institutional investor:
 
-291
+292

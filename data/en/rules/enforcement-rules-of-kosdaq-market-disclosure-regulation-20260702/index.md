@@ -1,11 +1,11 @@
 ---
 schema_version: 2
 id: "330013193-en"
-title: "Enforcement Rules of KOSDAQ Market Disclosure Regulation 20260702"
+title: "Enforcement Rules of KOSDAQ Market Disclosure Regulation 20260911"
 source_url: "https://rule.krx.co.kr/out/regulation/regulationViewPop.do"
-collected_at: "2026-09-22T13:57:49.928310Z"
-content_hash: "fe960882e226993c497cc8c56827809307212f7602d1d980c65446c7a2cb0c0c"
-body_hash: "35189de07dfeaae33f08c526c0c64d9542a7ab7d3c99a1dd33f88f346942c678"
+collected_at: "2026-11-30T07:58:47.753919Z"
+content_hash: "44bb21672910c0c1cb002c87c95b445a482b8cd8e95f449b6eca5c06dd82731e"
+body_hash: "d843ef8fadf48bd1f317f4210b51567073945b2293889cef430f9b44a81ed3ab"
 document_type: "rule"
 language: "en"
 conversion_status: "converted"
@@ -14,11 +14,11 @@ category: "업무규정 / 코스닥시장규정"
 effective_date: "2026-09-14"
 published_date: "2026-09-11"
 source_id: "330013193"
-file_name: "Enforcement Rules of KOSDAQ Market Disclosure Regulation_20260702.pdf"
+file_name: "Enforcement Rules of KOSDAQ Market Disclosure Regulation_20260911.pdf"
 raw_path: "en/rules/enforcement-rules-of-kosdaq-market-disclosure-regulation-20260702/raw/english-full-text.pdf"
 text_path: "en/rules/enforcement-rules-of-kosdaq-market-disclosure-regulation-20260702/attachments/english-full-text.md"
-file_content_hash: "f9d1728fb4d9c1feba6752ba3f7e1cbb135be703a6cf476bb2b167177fb67cf4"
-raw_file_hash: "f9d1728fb4d9c1feba6752ba3f7e1cbb135be703a6cf476bb2b167177fb67cf4"
+file_content_hash: "68bb50108cebefcbc84e0d4cbc827b1708881a62f122f01c95ed6b5cf9fe565b"
+raw_file_hash: "68bb50108cebefcbc84e0d4cbc827b1708881a62f122f01c95ed6b5cf9fe565b"
 converter_version: "2+pdf-coordinate-order-v2"
 preservation_status: "preserved"
 quality_status: "ok"
@@ -51,7 +51,7 @@ December 9, 2022
 March 29, 2023
 May 23, 2024; November 14, 2024
 February 27, 2025; March 28, 2025; July 9, 2025; October 20, 2025
-February 27, 2026; April 24, 2026; July 2, 2026
+February 27, 2026; April 24, 2026; July 2, 2026;September 11, 2026
 
 This English version does not warrant or assume any liability or responsibility for the accuracy,
 completeness  or  usefulness  of  any  information  contained  herein.  Only  Korean  version  shall  be
@@ -62,8 +62,8 @@ TABLE OF CONTENTS
 §17-2. Request for Replacement of Disclosure Officer, etc. of Unfaithful Disclosure Corporation,
 §17-3. Imposition of Demerit Points, etc. with Regard to Monitoring of Fulfillment of Disclosure
 
-[Annex 1] Guidelines for Deliberation of Disciplinary Actions against Unfaithful Disclosure .. 51
-[Disclosure Form No. 3] Notification of Fine for Noncompliance with Disclosure Obligations 60
+[Annex 1] Guidelines for Deliberation of Disciplinary Actions against Unfaithful Disclosure .. 53
+[Disclosure Form No. 3] Notification of Fine for Noncompliance with Disclosure Obligations 62
 [Disclosure Form No. 5] Written Report on Appointment (New or Change) of Disclosure Officer,
 [Disclosure  Form  No.  6]  Acceptance  of  Responsibilities  as  Disclosure  Officer  of  KOSDAQ-
 [Disclosure Form No. 8] Written Request for Linked Disclosure of Material Business Matters of
@@ -437,7 +437,7 @@ requirement is met;
 3. Shall meet any of the following requirements:
 
 (a)  A  person  who  has  more  than  one  (1)  year  of  experience  as  a  disclosure  staff
-(including the disclosure agent; the same hereinafter in  this Article) of a  KOSDAQ-
+(including the disclosure agent; the same hereinafter in  this Article)  of a  KOSDAQ-
 listed corporation (including KOSPI-stock-listed corporations; the same hereinafter in
 this Article); and
 
@@ -858,7 +858,7 @@ corporation pursuant to the main sentence of [§32(3)] of the Regulation followi
 and the deferred demerit points shall be imposed.
 
 (3)  Pursuant  to  [§32(5)]  of  the  Regulation,  the  Exchange  shall  publish  the  facts  about  the
-postponement of designation as unfaithful disclosure corporation and the designation of the
+postponement of designation as unfaithful disclosure  corporation and the designation of the
 postponed  case  as  unfaithful  disclosure  corporation  pursuant  to  paragraph  (2)  through  the
 disclosure media.
 
@@ -866,7 +866,7 @@ disclosure media.
 corporation,  which  has  been  deferred  from  the  designation  as  an  unfaithful  disclosure
 corporation  pursuant  to  paragraph  (1),  fails  to  meet  the  obligation  under  [§45(2)]  of  the
 Regulation within six (6) months. Provided, That, in the case where the relevant corporation
-becomes subject  to  the  listing  maintenance review pursuant  to  [§56(1)12] of the KOSDAQ
+becomes subject  to  the listing  maintenance review pursuant  to  [§56(1)12] of the KOSDAQ
 Market  Listing  Regulation  as  a  result  of  the  concerned  demerit  points,  the  demerit  points
 imposed may be reduced or exempted by deliberation of the Committee. [November 25, 2021]
 (Amended on December 9, 2022; July 10, 2025)
@@ -983,7 +983,7 @@ materials. Provided, That, if, as a result of the imposition of such demerit poi
 corporation  may  be  subject  to  the  listing  maintenance  review  pursuant  to  [§56(1)12]  of  the
 KOSDAQ Market Listing Regulation, the demerit points may be reduced or exempted through
 
-the deliberation by the Committee. (Amended on May 2, 2018; July 28, 2020, December 9,
+the deliberation by the Committee. (Amended on May 2, 2018; July 28, 2020, December  9,
 2022; July 10, 2025)
 
 (2)  In  the  case  of  imposing  demerit  points  pursuant  to  paragraph  (1),  the  Exchange  may
@@ -1111,6 +1111,33 @@ Regulation. (Amended on December 26, 2005; February 27, 2013; August 31, 2015)
 (7) The  Exchange  may  provide  information  on  trading  suspension  to  a  multilateral  trading
 company when necessary for investor protection and market management. [February 27, 2025]
 
+(8) After the deadline for public disclosure on the same day pursuant to [§23(4)], the Exchange
+may suspend trading in accordance with [§37(1)1] of the Regulations if it confirms a rumor or
+report  falling  under  any  of  the  following  subparagraphs.  Provided  that,  cases  under
+subparagraphs 3 through 5 shall be excluded if the relevant matters are deemed not to fall under
+the criteria for delisting pursuant to the KOSDAQ Market Listing Regulations. [September 11,
+2026]
+
+1.  Case  where  an  issued  bill  or  check  is  dishonored  or  transactions  with  the
+banks are suspended; [September 11, 2026]
+
+2.  Application  for  commencement  of  rehabilitation  proceedings,  dismissal  of  application
+for  commencement  of  rehabilitation  proceedings,  cancellation  of  decision  to  commence
+rehabilitation  proceedings,  non-approval  of  rehabilitation  plan,  decision  to  terminate
+rehabilitation proceedings, etc.; [September 11, 2026]
+
+3. Adverse opinion,  disclaimer of opinion, or qualified opinion due to  limitation  of audit
+scope in the audit report of the latest fiscal year; [September 11, 2026]
+
+4.  Prosecution  by  the  public  prosecutor's  office  regarding  embezzlement  and  breach  of
+trust by executives and employees, etc.; or [September 11, 2026]
+
+5.  Resolution  by  the  Financial  Services  Commission  or  the  Securities  and  Futures
+Commission  to  file  a  complaint  or  notify  the  prosecution  for  violations  of  accounting
+standards, and measures by the Financial Services Commission or the Securities and Futures
+Commission  to  impose  fines  on  administraitive  issues  or  investment  caution  issues  for
+violations of accounting standards. [September 11, 2026]
+
 §18-2. Matters to be Reported for Market Management
 
 The  demerit  points  under  [§38(2)]  shall  be  two  (2).  Provided,  That,  if,  as  a  result  of  the
@@ -1177,7 +1204,6 @@ disclosure of which is to be withheld pursuant to paragraph (1). [May 2, 2018]
 
 (4) When intending to report pursuant to the proviso to [§42(3)] of the Regulation, a KOSDAQ-
 listed corporation shall submit a written request under [Disclosure Form No. 4-1] by the day
-
 following the day on which the withholding period ends or the conditions for withholding are
 lifted. In such cases, the corporation may only state overall contents of the contract such as the
 nationality and industry of the counterparty, not the name thereof. [May 2, 2018]
@@ -1250,6 +1276,7 @@ months from the date of reporting (the listing date in the case of initial listi
 complete the training courses under paragraph (2)1 at least once a year. Provided, That this
 shall not apply to the year during which the training course under subparagraph 1 has been
 completed, and for the disclosure officers and staff of the KOSDAQ-listed corporation that
+
 was selected as  an outstanding  disclosure corporation, this  shall not  apply to  the year in
 which the month of selection falls; and
 
@@ -1278,7 +1305,6 @@ refer to the training courses falling under any of the followings:
 2. The education programs under [§21(2)3].
 
 (2) Pursuant to [§44(8)] of the Regulation, in cases where a disclosure officer and disclosure
-
 staff (including disclosure agents; the same hereinafter in this Article)  of a KOSDAQ-listed
 corporation fails to complete the training courses under each subparagraph of paragraph (1),
 the  Exchange  may  request  the  relevant  KOSDAQ-listed  corporation  for  replacement  of  the
@@ -1309,7 +1335,7 @@ such fact, etc. through disclosure media.
 
 §21-3. Qualifications of Disclosure Agents
 
-“A person who meets  the qualification requirements  set  forth  in  the  Enforcement Rules” in
+“A person who meets  the qualification requirements  set  forth  in  the Enforcement Rules” in
 [§44-2(1)] of the Regulation shall refer to the person who meets all of the requirements in each
 of the following subparagraphs: (Amended on July 28, 2020)
 
@@ -1327,7 +1353,6 @@ than two (2) years in the field of auditing or business consulting; and
 (d) A person who has served for not less than two (2) year in the businesses of corporate
 finance, research and analysis or operation of proprietary property of a company that is
 engaged  in  the  investment  trading  business  or  investment  brokerage  business  under
-
 Article 8 of the Act.
 
 2.  The  accumulated  demerit  points  imposed  as  having  been  designated  as  an  unfaithful
@@ -2051,7 +2076,7 @@ the KOSDAQ Market Listing Regulation”.
 Of [§7(1)1(e)], “[§23(2)] of the KOSDAQ Market Listing Regulation” shall be “[§51(1)]
 of the KOSDAQ Market Listing Regulation”.
 
-Of [§15(6)], “[§47] of the KOSDAQ Market Listing  Regulation” shall be “[§23] of the
+Of [§15(6)], “[§47] of the KOSDAQ Market Listing Regulation” shall be “[§23] of the
 KOSDAQ Market Listing Regulation”.
 
 Of  [§15(9)2],  “[§38(2)5(l)]  of  the  KOSDAQ  Market  Listing  Regulation”  shall  be
@@ -2065,7 +2090,7 @@ Of [§17-2(2)], “[§38(2)5(l)] of the KOSDAQ Market Listing Regulation” shal
 
 Of [§17-3(1)], “[§38(2)5(l)] of the KOSDAQ Market Listing Regulation” shall be
 
-Of [§18(1)6],  “[§29(1)5(d)] of the  Enforcement  Rules of the  KOSDAQ  Market  Listing
+Of [§18(1)6],  “[§29(1)5(d)] of the Enforcement  Rules of the  KOSDAQ  Market  Listing
 Regulation”  shall  be  “[§19(1)3(b)]  of  the  Enforcement  Rules  of  the  KOSDAQ  Market
 Listing Regulation”, and of [§18(1)7], “[§29(1)5(d) and (e)] of the Enforcement Rules of
 the  KOSDAQ  Market  Listing  Regulation”  shall  be  “[§19(1)3(b)(c)  and  (e)]  of  the
@@ -2114,7 +2139,7 @@ part as follows.
 
 Of [§15(9)2], the proviso to [§15-2(4)], the proviso to [§16(3)], the proviso to the part other
 than each subparagraph of [§17-2(2)], the proviso to [§17-3(1)], the proviso to [§18-2], and
-the proviso to the part other than each subparagraph of [§21-2(3)], “  [§56(1)3(k)] of the
+the proviso to the part other than each subparagraph of [§21-2(3)], “ [§56(1)3(k)] of the
 KOSDAQ  Market  Listing  Regulation”  shall  be  “  [§56(1)3(j)]  of  the  KOSDAQ  Market
 Listing Regulation”.
 
@@ -2222,6 +2247,11 @@ These Enforcement Rules shall become effective on July 3, 2026.
 §2. Case of Application concerning Designation of Unfaithful Disclosure Corporation
 
 The amended provisions of [§15(9)]shall apply starting with the corporation that is designated
+
+ADDENDUM
+(Regulation No. 2503 / September 11, 2026)
+
+These Enforcement Rules shall become effective on September 14, 2026
 
 [Annex  1]  Guidelines  for  Deliberation  of  Disciplinary  Actions  against  Unfaithful
 Disclosure
@@ -2391,7 +2421,7 @@ with Distributed Shareholders’ Meeting’ of the KOSDAQ Listed Corporations As
 -1.0 point
 
 (viii) In cases where the Articles of Incorporation stipulate that the regular general meeting
-of shareholders may be held  after three (3) months  from  the end of the fiscal  year, and
+of shareholders may be held  after three (3) months from  the end of the fiscal  year, and
 regular general meetings of shareholders have been held in a distributed manner for the
 past three (3) consecutive fiscal years in accordance with the KOSDAQ Listed Companies
 Association's  "Voluntary  Compliance  Program  for  Distributed  General  Meetings  of
@@ -2619,7 +2649,7 @@ Chairperson of the Korea Exchange
 Written Request for Withholding of Disclosure
 
 Pursuant to [§42] of the KOSDAQ Market Disclosure Regulation and [§20] of the Enforcement
-Rules of the same Regulation, I, the undersigned, hereby file a request for withholding of a
+Rules of the same Regulation, I, the undersigned, hereby file a request for  withholding of a
 disclosure for approval as follows:
 
 1. Title of the disclosure to be withheld:

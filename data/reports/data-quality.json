@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-10-28T14:02:12.315046Z",
+  "generated_at": "2026-11-30T08:06:49.949076Z",
   "summary": {
-    "documents": 121,
+    "documents": 126,
     "attachments": 605,
     "assets": 13,
     "attachment_status": {
@@ -10,17 +10,17 @@
     },
     "attachment_extensions": {
       "(none)": 39,
-      ".hwp": 558,
-      ".pdf": 8
+      ".hwp": 554,
+      ".pdf": 12
     },
     "quality_status": {
-      "ok": 603,
-      "warn": 2
+      "ok": 601,
+      "warn": 4
     },
     "converted_text_chars": {
       "count": 605,
       "min": 34,
-      "median": 1264,
+      "median": 1258,
       "max": 180411
     },
     "hwp_equation_source_blocks": 656
@@ -55,45 +55,45 @@
     },
     {
       "severity": "warn",
-      "document_id": "210228709",
+      "document_id": "330027786",
       "document_title": "파생상품시장 업무규정 시행세칙",
-      "asset_id": "asset-210228709-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114001-gif",
+      "asset_id": "asset-330027786-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114001-gif",
       "source_anchor": "html-img:https://rule.krx.co.kr/dataFile/law/img/202411010000022630000114001.gif",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (539x72)"
     },
     {
       "severity": "warn",
-      "document_id": "210228709",
+      "document_id": "330027786",
       "document_title": "파생상품시장 업무규정 시행세칙",
-      "asset_id": "asset-210228709-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114002-gif",
+      "asset_id": "asset-330027786-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114002-gif",
       "source_anchor": "html-img:https://rule.krx.co.kr/dataFile/law/img/202411010000022630000114002.gif",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (539x72)"
     },
     {
       "severity": "warn",
-      "document_id": "210228709",
+      "document_id": "330027786",
       "document_title": "파생상품시장 업무규정 시행세칙",
-      "asset_id": "asset-210228709-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114003-gif",
+      "asset_id": "asset-330027786-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114003-gif",
       "source_anchor": "html-img:https://rule.krx.co.kr/dataFile/law/img/202411010000022630000114003.gif",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (539x72)"
     },
     {
       "severity": "warn",
-      "document_id": "210228709",
+      "document_id": "330027786",
       "document_title": "파생상품시장 업무규정 시행세칙",
-      "asset_id": "asset-210228709-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114004-gif",
+      "asset_id": "asset-330027786-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114004-gif",
       "source_anchor": "html-img:https://rule.krx.co.kr/dataFile/law/img/202411010000022630000114004.gif",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (539x72)"
     },
     {
       "severity": "warn",
-      "document_id": "210228709",
+      "document_id": "330027786",
       "document_title": "파생상품시장 업무규정 시행세칙",
-      "asset_id": "asset-210228709-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114005-gif",
+      "asset_id": "asset-330027786-html-https-rule-krx-co-kr-datafile-law-img-202411010000022630000114005-gif",
       "source_anchor": "html-img:https://rule.krx.co.kr/dataFile/law/img/202411010000022630000114005.gif",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (588x141)"
@@ -101,9 +101,9 @@
     {
       "severity": "warn",
       "code": "image_content_unindexed",
-      "document_id": "210188913",
+      "document_id": "330027569",
       "document_title": "KRX금시장 운영규정 시행세칙",
-      "attachment_id": "210188913-202406250000022380000232001-byl-hwp",
+      "attachment_id": "330027569-202406250000022380000232001-byl-hwp",
       "attachment_title": "[별표 1] 거래소 및 품질인증기관의 상징 표식<개정 2018.1.15>",
       "file_name": "KRX금시장 운영규정 시행세칙_29차_거래소및품질인증기관의상징표식.hwp",
       "message": "preserved HWP picture content is not text searchable"
@@ -111,53 +111,53 @@
     {
       "severity": "warn",
       "code": "image_content_unindexed",
-      "document_id": "210188913",
+      "document_id": "330027569",
       "document_title": "KRX금시장 운영규정 시행세칙",
-      "attachment_id": "210188913-202406250000022380000232001-byl-hwp",
+      "attachment_id": "330027569-202406250000022380000232001-byl-hwp",
       "attachment_title": "[별표 1] 거래소 및 품질인증기관의 상징 표식<개정 2018.1.15>",
       "file_name": "KRX금시장 운영규정 시행세칙_29차_거래소및품질인증기관의상징표식.hwp",
       "message": "HWP picture content is not text searchable"
     },
     {
       "severity": "warn",
-      "document_id": "210188913",
+      "document_id": "330027569",
       "document_title": "KRX금시장 운영규정 시행세칙",
-      "asset_id": "asset-210188913-202406250000022380000232001-byl-hwp-hwp-bindata-bin0001-bmp",
+      "asset_id": "asset-330027569-202406250000022380000232001-byl-hwp-hwp-bindata-bin0001-bmp",
       "source_anchor": "hwp:BinData/BIN0001.bmp",
-      "attachment_id": "210188913-202406250000022380000232001-byl-hwp",
+      "attachment_id": "330027569-202406250000022380000232001-byl-hwp",
       "attachment_title": "[별표 1] 거래소 및 품질인증기관의 상징 표식<개정 2018.1.15>",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (471x574)"
     },
     {
       "severity": "warn",
-      "document_id": "210188913",
+      "document_id": "330027569",
       "document_title": "KRX금시장 운영규정 시행세칙",
-      "asset_id": "asset-210188913-202406250000022380000232001-byl-hwp-hwp-bindata-bin0002-jpg",
+      "asset_id": "asset-330027569-202406250000022380000232001-byl-hwp-hwp-bindata-bin0002-jpg",
       "source_anchor": "hwp:BinData/BIN0002.jpg",
-      "attachment_id": "210188913-202406250000022380000232001-byl-hwp",
+      "attachment_id": "330027569-202406250000022380000232001-byl-hwp",
       "attachment_title": "[별표 1] 거래소 및 품질인증기관의 상징 표식<개정 2018.1.15>",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (539x613)"
     },
     {
       "severity": "warn",
-      "document_id": "210188913",
+      "document_id": "330027569",
       "document_title": "KRX금시장 운영규정 시행세칙",
-      "asset_id": "asset-210188913-202406250000022380000232001-byl-hwp-hwp-bindata-bin0003-jpg",
+      "asset_id": "asset-330027569-202406250000022380000232001-byl-hwp-hwp-bindata-bin0003-jpg",
       "source_anchor": "hwp:BinData/BIN0003.jpg",
-      "attachment_id": "210188913-202406250000022380000232001-byl-hwp",
+      "attachment_id": "330027569-202406250000022380000232001-byl-hwp",
       "attachment_title": "[별표 1] 거래소 및 품질인증기관의 상징 표식<개정 2018.1.15>",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (720x764)"
     },
     {
       "severity": "warn",
-      "document_id": "210188913",
+      "document_id": "330027569",
       "document_title": "KRX금시장 운영규정 시행세칙",
-      "asset_id": "asset-210188913-202406250000022380000232001-byl-hwp-hwp-bindata-bin0004-jpg",
+      "asset_id": "asset-330027569-202406250000022380000232001-byl-hwp-hwp-bindata-bin0004-jpg",
       "source_anchor": "hwp:BinData/BIN0004.jpg",
-      "attachment_id": "210188913-202406250000022380000232001-byl-hwp",
+      "attachment_id": "330027569-202406250000022380000232001-byl-hwp",
       "attachment_title": "[별표 1] 거래소 및 품질인증기관의 상징 표식<개정 2018.1.15>",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (714x713)"
@@ -165,9 +165,9 @@
     {
       "severity": "warn",
       "code": "very_short_text",
-      "document_id": "210188913",
+      "document_id": "330027569",
       "document_title": "KRX금시장 운영규정 시행세칙",
-      "attachment_id": "210188913-202406250000022380000232011-byl-hwp",
+      "attachment_id": "330027569-202406250000022380000232011-byl-hwp",
       "attachment_title": "[별지 제6호 서식] 윤리 서약서 <삭제 2020.11.30>",
       "file_name": "KRX금시장 운영규정 시행세칙_29차_윤리서약서(삭제2020.11.30).hwp",
       "message": "converted text is very short (28 non-space chars)"
@@ -175,9 +175,9 @@
     {
       "severity": "warn",
       "code": "very_short_text",
-      "document_id": "210188913",
+      "document_id": "330027569",
       "document_title": "KRX금시장 운영규정 시행세칙",
-      "attachment_id": "210188913-202406250000022380000232012-byl-hwp",
+      "attachment_id": "330027569-202406250000022380000232012-byl-hwp",
       "attachment_title": "[별지 제7호 서식] 회피신청서 <삭제 2020.11.30>",
       "file_name": "KRX금시장 운영규정 시행세칙_29차_회피신청서(삭제2020.11.30).hwp",
       "message": "converted text is very short (28 non-space chars)"
@@ -212,6 +212,106 @@
       "attachment_title": "[서식 2] 기술평가신청서",
       "code": "image_content_unindexed",
       "message": "preserved image asset is not text searchable (1400x834)"
+    },
+    {
+      "severity": "warn",
+      "code": "pdf_comparison_structure_lost",
+      "document_id": "330028047",
+      "document_title": "유가증권시장 상장규정 개정 예고",
+      "attachment_id": "330028047-330028049-pdf",
+      "attachment_title": "유가증권시장 상장규정 일부개정규정안_예고.pdf",
+      "file_name": "유가증권시장 상장규정 일부개정규정안_예고.pdf",
+      "message": "amendment comparison columns were extracted without a structured table"
+    },
+    {
+      "severity": "warn",
+      "code": "very_short_text",
+      "document_id": "330026586",
+      "document_title": "유가증권시장 업무규정 시행세칙 개정 예고",
+      "attachment_id": "330026586-330026589-pdf",
+      "attachment_title": "유가증권시장 업무규정 시행세칙 일부개정세칙안.pdf",
+      "file_name": "유가증권시장 업무규정 시행세칙 일부개정세칙안.pdf",
+      "message": "converted text is very short (30 non-space chars)"
+    },
+    {
+      "severity": "warn",
+      "code": "pdf_text_layer_too_sparse",
+      "document_id": "330026586",
+      "document_title": "유가증권시장 업무규정 시행세칙 개정 예고",
+      "attachment_id": "330026586-330026589-pdf",
+      "attachment_title": "유가증권시장 업무규정 시행세칙 일부개정세칙안.pdf",
+      "file_name": "유가증권시장 업무규정 시행세칙 일부개정세칙안.pdf",
+      "message": "PDF has 30 non-space text characters across 9 page(s)"
+    },
+    {
+      "severity": "warn",
+      "code": "image_content_unindexed",
+      "document_id": "330026586",
+      "document_title": "유가증권시장 업무규정 시행세칙 개정 예고",
+      "attachment_id": "330026586-330026589-pdf",
+      "attachment_title": "유가증권시장 업무규정 시행세칙 일부개정세칙안.pdf",
+      "file_name": "유가증권시장 업무규정 시행세칙 일부개정세칙안.pdf",
+      "message": "PDF is preserved but image content is not searchable"
+    },
+    {
+      "severity": "warn",
+      "code": "very_short_text",
+      "document_id": "330026586",
+      "document_title": "유가증권시장 업무규정 시행세칙 개정 예고",
+      "attachment_id": "330026586-330026587-pdf",
+      "attachment_title": "유가증권시장 업무규정 시행세칙 제개정에 관한 예고.pdf",
+      "file_name": "유가증권시장 업무규정 시행세칙 제개정에 관한 예고.pdf",
+      "message": "converted text is very short (24 non-space chars)"
+    },
+    {
+      "severity": "warn",
+      "code": "pdf_text_layer_too_sparse",
+      "document_id": "330026586",
+      "document_title": "유가증권시장 업무규정 시행세칙 개정 예고",
+      "attachment_id": "330026586-330026587-pdf",
+      "attachment_title": "유가증권시장 업무규정 시행세칙 제개정에 관한 예고.pdf",
+      "file_name": "유가증권시장 업무규정 시행세칙 제개정에 관한 예고.pdf",
+      "message": "PDF has 24 non-space text characters across 2 page(s)"
+    },
+    {
+      "severity": "warn",
+      "code": "image_content_unindexed",
+      "document_id": "330026586",
+      "document_title": "유가증권시장 업무규정 시행세칙 개정 예고",
+      "attachment_id": "330026586-330026587-pdf",
+      "attachment_title": "유가증권시장 업무규정 시행세칙 제개정에 관한 예고.pdf",
+      "file_name": "유가증권시장 업무규정 시행세칙 제개정에 관한 예고.pdf",
+      "message": "PDF is preserved but image content is not searchable"
+    },
+    {
+      "severity": "warn",
+      "code": "pdf_comparison_structure_lost",
+      "document_id": "330028050",
+      "document_title": "코스닥시장 상장규정 개정 예고",
+      "attachment_id": "330028050-330028052-pdf",
+      "attachment_title": "코스닥시장 상장규정 일부개정규정안_예고.pdf",
+      "file_name": "코스닥시장 상장규정 일부개정규정안_예고.pdf",
+      "message": "amendment comparison columns were extracted without a structured table"
+    },
+    {
+      "severity": "warn",
+      "code": "pdf_comparison_structure_lost",
+      "document_id": "330026124",
+      "document_title": "파생상품시장 업무규정 시행세칙 개정 예고",
+      "attachment_id": "330026124-330026126-pdf",
+      "attachment_title": "파생상품시장 업무규정 시행세칙 일부개정세칙안_.pdf",
+      "file_name": "파생상품시장 업무규정 시행세칙 일부개정세칙안_.pdf",
+      "message": "amendment comparison columns were extracted without a structured table"
+    },
+    {
+      "severity": "warn",
+      "code": "pdf_comparison_structure_lost",
+      "document_id": "330026116",
+      "document_title": "파생상품시장 업무규정 시행세칙 개정 예고",
+      "attachment_id": "330026116-330026118-pdf",
+      "attachment_title": "파생상품시장 업무규정 일부개정세칙안.pdf",
+      "file_name": "파생상품시장 업무규정 일부개정세칙안.pdf",
+      "message": "amendment comparison columns were extracted without a structured table"
     }
   ]
 }
