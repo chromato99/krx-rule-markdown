@@ -2,6 +2,7 @@
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210132992",
   "noformyn": "N",
+  "listed_statehistoryid": "210143440",
   "statehistoryid": "210143440",
   "source_content_hash": "15ad9691efbe5b487bedd5feb706db3524bf8ba90c11dd616df1cd4be59bd925"
 }

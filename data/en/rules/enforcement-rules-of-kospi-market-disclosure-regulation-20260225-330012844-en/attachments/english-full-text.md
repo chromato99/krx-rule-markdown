@@ -23,7 +23,7 @@ November 25, 2021
 March 30, 2023; November 21, 2023
 May 23, 2024; November 14, 2024
 February 27, 2025; March 28, 2025; July 16, 2025; October 20, 2025
-January 30, 2026; February 25, 2026
+January 30, 2026; February 25, 2026; September 11, 2026
 
 This English version does not warrant or assume any liability or responsibility for the accuracy,
 completeness or usefulness of any information contained herein. Only Korean version shall be
@@ -99,36 +99,36 @@ Corporation and Imposition of Demerit Points, etc. ··············�
 
 §16. Disclosure Matters subject to Trading Suspension and Duration thereof ····················· 23
 
-§17. [Deleted on December 27, 2005] ·································································· 26
+§17. [Deleted on December 27, 2005] ·································································· 27
 
-§18. Withholding of Disclosures upon Request ······················································· 26
+§18. Withholding of Disclosures upon Request ······················································· 27
 
 §18-2.  Imposition  of  Demerit  Points  on  Noncompliance  with  Request  for  Sub-mission  of
 Materials ··································································································· 27
 
-§18-3. Exceptions to the Report of Changes in Disclosed Matters ·································· 27
+§18-3. Exceptions to the Report of Changes in Disclosed Matters ·································· 28
 
-§18-4. English Disclosure ················································································ 27
+§18-4. English Disclosure ················································································ 28
 
 §18-5. Corporations Subject to Verification Procedure, etc. ········································· 29
 
-§19. Receipt and Management, etc. of Reporting Documents ······································· 29
+§19. Receipt and Management, etc. of Reporting Documents ······································· 30
 
-§20. Disclosure of Matters Requiring Authorization, etc. ············································ 29
+§20. Disclosure of Matters Requiring Authorization, etc. ············································ 30
 
-§21. Registration of Submitter ··········································································· 29
+§21. Registration of Submitter ··········································································· 30
 
 §22. Submission of Copy of Registration Notification ··············································· 30
 
-§23. Submission of Paper Copies ······································································· 30
+§23. Submission of Paper Copies ······································································· 31
 
-§24. Training of Disclosure Officers and Disclosure Staff, etc. ····································· 30
+§24. Training of Disclosure Officers and Disclosure Staff, etc. ····································· 31
 
 §25. Calculation of Time Periods ······································································· 33
 
 §26. Public Opinion Gathering ·········································································· 34
 
-ADDENDA ························································································ 35
+ADDENDA ························································································ 36
 [Annex 1] [Deleted on March 26, 2013] ······················································· 48
 [Annex 2] Guidelines for Deliberation of Disciplinary Actions against Unfaithful Disclosure · 49
 
@@ -174,7 +174,7 @@ the  Regulation  refers  to  an  entity  falling  under  any  of  the  following
 (Amended on December 10, 2020)
 
 1. Entities under Subparagraphs 1 and 2 of Article 10(1) of the Enforcement Decree
-of the Financial  Investment Services and Capital Markets Act (hereinafter referred
+of the Financial Investment Services and Capital Markets  Act (hereinafter referred
 to as “the Enforcement Decree of the Act);
 
 2. Entities under Subparagraphs 1 through 10 and 13 through 16 of Article 10(2) of
@@ -220,7 +220,7 @@ the following subparagraphs: (Amended on August 28, 2015; December 10, 2020)
 
 1. A newly listed corporation;
 
-2. A  corporation designated as unfaithful disclosure corporation pursuant to  [§35]
+2. A  corporation designated as  unfaithful disclosure corporation pursuant to  [§35]
 of the Regulation;
 
 3. A corporation designated as administrative issue pursuant to [§47] of the KOSPI
@@ -252,7 +252,7 @@ on August 28, 2015)
 1. Matters to be disclosed concerning [§153] of the Listing Regulation and [§40] of
 the Regulation;
 
-2. In  cases where a corporation intends to  clarify rumors or news, etc.  pursuant  to
+2. In cases  where a corporation intends to  clarify rumors or news, etc. pursuant  to
 [§27] of the Regulation, the relevant matters to be disclosed; and
 
 3.  Other  matters  to  be  disclosed  that  the  Exchange  deems  necessary  for  the
@@ -349,7 +349,7 @@ is  nationwide.  (Amended  on  December  27,  2005;  September  11,  2006;  Febr
 
 §6. Request Time of Inquired Disclosure
 
-The time when the  request  for inquired disclosure is  made pursuant  to  [§12(1)]  of the
+The time when the request  for inquired disclosure is  made  pursuant  to  [§12(1)]  of the
 Regulation shall be the time when the Exchange sends out the notification pursuant to
 [§7]. (Amended on February 3, 2009)
 
@@ -364,7 +364,7 @@ document without delay. (Amended on February 3, 2009; April 19, 2012)
 §7-2. Disclosure of Reports on Corporate Governance
 
 (1)  Pursuant  to  [§24-2(4)]  of  the  Regulation,  in  the  case  where  a  KOSPI-stock-listed
-corporation  files  a report on corporate governance,  it shall  include a written statement
+corporation  files  a report on corporate governance,  it shall include  a written statement
 on filing of the report on corporate governance under [Annex: Form No. 8]. (Amended
 on November 25, 2021; November 21, 2023; July 16, 2025)
 
@@ -401,7 +401,7 @@ Foreign Exchange Transactions Act (hereinafter in this Article referred to as th
 exchange rate, etc.”) of the day in Korea that corresponds to the day when the cause of
 reporting has occurred. Provided that, from among the details of the relevant matters to
 be  reported,  the  financial  details  in  the  financial  statement  shall  be  applied  with  the
-exchange rate noted in  each of the  following  subparagraphs: (Amended on November
+exchange rate noted in  each of the  following subparagraphs: (Amended on November
 11, 2011)
 
 1.  For  the  matters  concerning  financial  details  in  the  financial  statement  or
@@ -429,7 +429,7 @@ prepared.
 
 §7-5. Qualification of Disclosure Agent, etc.
 
-(1) “Qualification requirements  set  forth  in the  Enforcement  Rules” in  [§26(1)] of the
+(1) “Qualification requirements set  forth  in  the  Enforcement  Rules” in  [§26(1)] of the
 Regulation shall refer to the requirements under each subparagraph of paragraph (2).
 
 (2)  “A  person  who  meets  the  requirements  set  forth  in  the  Enforcement  Rules”  in
@@ -455,7 +455,8 @@ professionals shall be set forth in [Annex 4].
 
 4. As the disclosure staff of a KOSPI-stock-listed corporation, the total accumulated
 demerit  points  imposed  for  having  been  designated  as  an  unfaithful  disclosure
-corporation during the latest one (1) year shall not exceed fifteen (15).
+corporation during the latest one (1) year shall  be less than ten  (10).  (Amended on
+September 11, 2026)
 
 [November 11, 2011]
 
@@ -463,10 +464,10 @@ corporation during the latest one (1) year shall not exceed fifteen (15).
 
 (1)  Pursuant  to  [§27(3)]  of  the  Regulation,  the  corporations  subject  to  clarification
 disclosure  shall  refer  to  the  KOSPI-stock-listed  corporations,  except  for  those
-corporations  that  are  recognized  by  the  Exchange  for  such  reasons  as  investor
 
 10
 
+corporations  that  are  recognized  by  the  Exchange  for  such  reasons  as  investor
 protection. (Amended on September 25, 2019)
 
 (2)  The  rumors  or  news,  etc.  subject  to  clarification  under  [§27(3)]  of  the  Regulation
@@ -506,13 +507,13 @@ after  the  submission  of  semiannual  and  annual  reports,  and  when  the  r
 natural resource development is halted, such fact shall be reported without delay;
 
 2-2.  Demonstration  of  economic  feasibility  of  the  volume  of  reserves  and
-production in  relation  to the resource development  under subparagraph 2. In such
+production in  relation  to the resource development  under subparagraph  2. In such
 cases,  an  appraisal  report  issued  by  an  institution  noted  in  each  of  the  following
 items and the statement on the appraisal institution shall be submitted:
 
-(a) Korea Resources Corporation;
-
 11
+
+(a) Korea Resources Corporation;
 
 (b) Korea Institute of Geoscience and Mineral Resources; and
 
@@ -555,10 +556,11 @@ correction  or  supplementation,  imposition  of  administrative  fine,  etc.  i
 under the Framework Act on Carbon Neutrality;
 
 (d)  Being  designated  as  green  enterprises  or  cancellation  thereof  pursuant  to
-Articles 16-2 and 16-3 of the Environmental  Technology  and  Industry Support
-Act; and
+Articles 16-2 and 16-3 of the  Environmental  Technology  and  Industry Support
 
 12
+
+Act; and
 
 (e) Matters pertaining to the sustainable management reports (regardless of their
 titles, it includes other reports related to the green management information) and
@@ -579,7 +581,7 @@ thereof;
 Settlements (BIS) of the mutual savings bank in which the relevant corporation
 holds an oligopolistic shareholder position has been lowered; and
 
-(c) The quarterly financial  statements of  the  mutual savings bank in  which  the
+(c) The quarterly financial  statements of the mutual  savings bank in  which the
 relevant corporation holds an oligopolistic shareholder position.
 
 10.  The  fact  that  a  lawsuit  for  nullification  or  revocation  of  the  resolution  at  the
@@ -610,8 +612,8 @@ the  financial
 
 institution  has  become  subject
 
-(a)  The  fact
 to  a
+(a)  The  fact
 recommendation,  demand  or  order  for  the  management  improvement,  or
 measures  such  as  conclusion  of  an  agreement  for  management  improvement,
 etc.; and
@@ -653,10 +655,10 @@ Markets Act has been met.
 
 19. When an improvement period is granted based on the results of the deliberation
 by  the  Corporate  Review  Committee  or  the  Listing  and  Disclosure  Committee  of
-the KOSPI market in relation to the listing maintenance review, the main contents
 
 14
 
+the KOSPI market in relation to the listing maintenance review, the main contents
 of  the  improvement  plan  reviewed  and  confirmed  by  the  relevant  Committee.
 [March 28, 2025]
 
@@ -698,9 +700,10 @@ unfaithful disclosure corporation afterward due to the reversal of disclosure.
 2. Review procedures, etc.
 
 (a) Timing of review: Within ten (10) days from the date of occurrence of reasons
-for review
 
 15
+
+for review
 
 (b)  Review  procedures,  etc.:  When  intending  to  start  the  review,  the  review
 schedule, etc. shall be notified to the relevant corporation without delay.
@@ -742,9 +745,9 @@ December 27, 2005; February 3, 2009)
 
 2. [Deleted on December 27, 2005]
 
-3. Purpose and rationale of the application;
-
 16
+
+3. Purpose and rationale of the application;
 
 4. Statements on the progress made in fulfilling the disclosure obligations (in cases
 where  the  reasons  for  filing  objection  are  related  to  [§39(2)]  or  [§88(5)]  of  the
@@ -760,7 +763,7 @@ February 3, 2009)
 
 (3)  Pursuant  to  the  proviso  to  [§34(2)]  of  the  Regulation,  the  Exchange  may  not  go
 through the deliberation at the KOSPI Market Listing and Disclosure Committee noted
-in  [§89] of the  Regulation  (hereinafter referred to as “Committee”) if a  KOSPI-stock-
+in  [§89] of the Regulation  (hereinafter referred to as  “Committee”) if a  KOSPI-stock-
 listed  corporation  falls  under  any  of  the  following  subparagraphs:  [June  20,  2017]
 (Amended on November 30, 2018; November 21, 2023; May 23, 2024)
 
@@ -775,9 +778,9 @@ February 25, 2026)
 25, 2026)
 
 (c)  The  relevant  KOSPI-stock-listed  corporation  shall  not  be  subject  to  the
-criteria  for  designation  as  an  administrative  issue  or  delisting  under  the
-Listing Regulations due to violation of disclosure obligations; and (Amended
-on February 25, 2026)
+criteria  for  delisting  under  the  Listing  Regulations  due  to  violation  of
+disclosure obligations; and (Amended on February 25, 2026; September 11,
+2026)
 
 (d) There shall be no objection filed pursuant to [§34(1)] of the Regulation.
 
@@ -1005,7 +1008,7 @@ shall  refer  to  a  case  that  falls  under  any  of  the  following  subparag
 Exchange deems it necessary to replace the disclosure officer and staff:
 
 1.  Where  the  motivation  and  seriousness  of  violation  falls  under  “intentional”  and
-“significant  violation”, respectively,  according to the guidelines for deliberation  of
+“significant  violation”, respectively, according to the guidelines for deliberation of
 disciplinary actions against unfaithful disclosure under [Annex 2]; and
 
 2. Where the corporation is designated as unfaithful disclosure corporation three (3)
@@ -1017,10 +1020,10 @@ officer  and  disclosure  staff  within  one  (1)  month  from  the  date  of  t
 replacement  under  [§38-2  (1)]  of  the  Regulation,  the  Exchange  may  impose  demerit
 points  up  to  two  (2).  Provided  that,  if,  as  a  result  of  the  imposition  of  the  relevant
 demerit points, a listed stock issued by the KOSPI-stock-listed corporation is likely to
-be designated as administrative issue for the reason of violation of disclosure obligation
-pursuant to [§47] of the Listing Regulation, the relevant demerit points may be reduced
-or  exempted  through  the  deliberation  by  the  Committee.  (Amended  on  December  28,
-2016)
+be fall under the criteria for a substantive review of listing eligibility pursuant to [§48]
+of  the  Listing  Regulation  due  to  the  reason  of  violation  of  disclosure  obligation,  the
+relevant  demerit  points  may  be  reduced  or  exempted  through  the  deliberation  by  the
+Committee. (Amended on December 28, 2016; September 11, 2026)
 
 [August 28, 2015]
 
@@ -1044,7 +1047,7 @@ Exchange’s  request  for  submission:  (Amended  on  December  27,  2005;  Feb
 4.  Details  of  the  improvement  plan,  including  the  structural  reform  necessary  for
 prevention of recurrence of the nonfulfillment and the implementation schedule; and
 
-5. Other matters necessary.
+5. Other matters that are necessary.
 
 (2) The implementation report under [§39(2)] of the Regulation shall contain the matters
 noted in each of the following subparagraphs in accordance with [Annex: Form No. 2]
@@ -1062,7 +1065,7 @@ corporation in the improvement plan; and
 
 (3)  In  cases  where  a  KOSPI-stock-listed  corporation  has  failed  to  submit  the
 improvement  plan  or  implementation  report  pursuant  to  paragraph  (1)  and  paragraph
-(2), the Exchange may impose two (2) demerit points on such corporation. (Amended
+(2), the Exchange may impose two (2) demerit points on such corporations. (Amended
 on December 27, 2005; February 3, 2009; December 3, 2010; August 28, 2015)
 
 §16. Disclosure Matters subject to Trading Suspension and Duration thereof
@@ -1150,7 +1153,7 @@ subparagraphs; (Amended on October 20, 2025)
 
 1. Where less than ten (10) demerit points are imposed; or [October 20, 2025]
 
-2. Where  rumors or  reports  regarding the main  sentence of  [§40(2)4(a)(iii)] of the
+2. Where  rumors  or  reports regarding the main  sentence of  [§40(2)4(a)(iii)]  of the
 Regulation fall under  any of the items  of  [§47(1)7)]  of the  KOSPI Market  Listing
 Regulation. [October 20, 2025]
 
@@ -1158,10 +1161,11 @@ Regulation. [October 20, 2025]
 each  of  the  following  subparagraphs:  (Amended  on  February  3,  2009;  December  3,
 2010; August 28, 2015)
 
-1.  Where  [§40(1)1]  of  the  Regulation  applies,  the  trading  shall  resume  when  an
-inquired  disclosure  is  made  in  response  to  the  request  for  relevant  inquired
-disclosure. Provided that, in cases where the matters to be disclosed falls under any
-subparagraph of [§40(2)] of the Regulation, it shall be subject to subparagraph 4;
+1.  In  the  case  of  [§40(1)1]  of  the  Regulation,  the  trading  shall  resume  30  minutes
+after the time  when  an  disclosure in  response  is  made in  response to  a  request  for
+relevant  disclosure  inquiry.  Provided that, if the time of disclosure falls within the
+time  specified  in  the  proviso  of  subparagraph  2,  trading  shall  resume  by  applying
+the proviso of subparagraph 2 mutatis mutandis.; (September 11, 2026)
 
 2. Where [§40(1)2] of the Regulation applies, the trading shall resume when thirty
 (30) minutes have elapsed after the time of the relevant disclosure. Provided that the
@@ -1178,10 +1182,10 @@ shall be the first trading day following the date of designation); and
 4.  Where  [§40(1)4]  of  the  Regulation  applies,  if  the  disclosure  on  the  result  of
 inquiry  on  the  causes  for  suspension  (if  it  is  related  to  ELW-listed  corporations,  it
 shall  include  the  reporting  under  [§145]  of  the  KOSPI  Market  Listing  Regulation
-and  if  it  is  related  to  ETN-listed  corporations,  it  shall  include  the  reporting  under
 
 25
 
+and  if  it  is  related  to  ETN-listed  corporations,  it  shall  include  the  reporting  under
 [§149-9]  of  the  Listing  Regulation;  the  same  hereinafter  in  this  Article)  has  been
 made,  the  trading  shall  resume  thirty  (30)  minutes  after  the  disclosure  time.
 Provided  that,  if  the  disclosure  time  falls  under  the  time  under  the  proviso  to
@@ -1190,7 +1194,7 @@ mutatis mutandis.
 
 (4) Notwithstanding paragraph (3), the Exchange may extend the duration of the trading
 suspension in the case falling under any of the following subparagraphs. In such cases,
-the ELWs issued by the ELW-listing corporations and ETNs issued by the ETN-listed
+the ELWs issued by  the ELW-listing corporations and ETNs  issued by the ETN-listed
 corporations falling under [§40(1)4] of the Regulation shall be included. (Amended on
 February 3, 2009; August 28, 2015)
 
@@ -1209,6 +1213,37 @@ where the Exchange deems it necessary.
 trading  company  when  necessary  for  investor  protection  and  market  management.
 [February 27, 2025]
 
+(6)  After  the  deadline  for  public  disclosure  on  the  same  day  pursuant  to  [§25(5)],  the
+Exchange  may  suspend  trading  in  accordance  with  [§40(1)1]  of  the  Regulations  if  it
+confirms a rumor or report falling under any of the following subparagraphs. Provided
+that, cases under subparagraphs 3 through 5 shall be excluded if the relevant matters are
+deemed  not  to  fall  under  the  criteria  for  delisting  pursuant  to  the  Listing  Regulations.
+[September 11, 2026]
+
+1. Case where an issued bill or check is dishonored or transactions with the banks are
+suspended; [September 11, 2026]
+
+2.  Application  for  commencement  of  rehabilitation  proceedings,  dismissal  of
+application for commencement of rehabilitation proceedings, cancellation of decision
+to commence rehabilitation proceedings, non-approval of rehabilitation plan, decision
+to terminate rehabilitation proceedings, etc.; [September 11, 2026]
+
+26
+
+3.  Adverse  opinion,  disclaimer  of  opinion,  or  qualified  opinion  due  to  limitation  of
+
+audit scope in the audit report of the latest fiscal year; [September 11, 2026]
+
+4. Prosecution by the public prosecutor's office regarding embezzlement and breach
+
+of trust by executives and employees, etc.; or [September 11, 2026]
+
+5.  Resolution  by  the  Financial  Services  Commission  or  the  Securities  and  Futures
+Commission to file a complaint or notify the prosecution for violations of accounting
+standards, and measures by the Financial Services Commission or the Securities and
+Futures  Commission  to  impose  fines  on  administrative  issues  or  investment  caution
+issues for violations of accounting standards. [September 11, 2026]
+
 §17. [Deleted on December 27, 2005]
 
 §18. Withholding of Disclosures upon Request
@@ -1224,8 +1259,6 @@ key reasons for cancellation, etc.;
 2.  Case  of  disclosing  the  matters  noted  in  [§7(1)2(b)(i)]  of  the  Regulation:
 Investment amount, investment purpose, etc.; and
 
-26
-
 3.  Case  of  disclosing  the  matters  noted  in  [§7(1)4]  of  the  Regulation:  The  matters
 that  the  relevant  KOSPI-stock-listed  corporation  has  requested  for,  specifying  the
 detailed reasons for keeping the business confidentiality and the scope of disclosure
@@ -1240,6 +1273,9 @@ shall be made in accordance with [Annex: Form No. 6].
 mission of Materials
 
 The demerit points under [§44(2)] of the Regulation shall be two (2).
+
+27
+
 [April 28, 2016]
 
 §18-3. Exceptions to the Report of Changes in Disclosed Matters
@@ -1268,8 +1304,6 @@ following fiscal year.    (Amended on January 30, 2026)
 
 1. [Deleted on January 30, 2026]
 
-27
-
 2. [Deleted on January 30, 2026]
 
 (3)  Matters  to  be  disclosed  in  English  noted  in  the  latter  part  of  [§48(2)]  of  the
@@ -1284,8 +1318,11 @@ Regulation shall refer to matters falling under [§7], [§8], [§12], [§14], [�
 3. [Deleted on January 30, 2026]
 
 (4) The deadline for disclosure under the latter part of [§48(2)] of the Regulation shall
+
+28
+
 be categorized as follows, based on the total assets as of the end of the latest fiscal year
-and foreign ownership  ratio as of the end of  fiscal year (applicable from the day after
+and foreign ownership ratio as of the end of fiscal year (applicable from the day after
 four months following the end of each fiscal year to the day fourth months following the
 end of the following fiscal year; the same shall apply hereinafter in this paragraph) of
 corporations  required  to  disclose  in  English  (hereinafter  referred  to  as  “corporation
@@ -1294,7 +1331,7 @@ subject  to  English  disclosure”)  under  the  former  part  of  [§48(2)]  o
 
 1.  Corporations  subject  to  English  disclosure  in  the  followings:  The  same  day  the
 Korean  disclosure  is  made.  Provided  that,  if  the  Korean  disclosure  is  made  in  the
-afternoon, the deadline shall be the following morning,  and,  for matters  subject  to
+afternoon, the deadline shall be the following  morning, and,  for matters  subject  to
 disclosure  pursuant  to  [§8]  of  the  Regulations,  the  deadline  shall  be  within  three
 trading days after the Korean disclosure is made: [January 30, 2026]
 
@@ -1312,9 +1349,6 @@ fiscal year. [January 30, 2026]
 subparagraph 1: [January 30, 2026]
 
 (5) To ensure the smooth operation of English disclosure, the Exchange may support the
-
-28
-
 English translation of Korean disclosures by corporations listed on the KOSPI Market.
 (Amended on February 25, 2026)
 
@@ -1329,6 +1363,8 @@ Regulation shall refer to the bond-listed corporations under [§53(1)] of the Re
 Regulation shall refer to the material business matters under [§57] of the Regulation and
 the details of disclosure made in response to the request for inquired disclosure pursuant
 to [§57-2] of the Regulation.
+
+29
 
 [August 28, 2015]
 
@@ -1356,9 +1392,6 @@ authorization, permission, or acceptance of the  reporting. (Amended on  Decembe
 submitter  or  to  change  the  registration  information  shall  connect  to  the  electronic
 disclosure  system  of  the  Exchange  and  register  the  details  relating  to  submission  of
 electronic  documents,  including  name  and  address  of  the  submitter.  (Amended  on
-
-29
-
 February 3, 2009)
 
 (2) When the registration of submitter or change of registration information pursuant to
@@ -1374,6 +1407,9 @@ Disclosure,  a  copy  of  registration  notification  issued  by  the  Financial
 Service may be submitted instead of the copies of documents relating to the submitter
 registration  that  were  submitted  to  the  Financial  Supervisory  Service  pursuant  to  the
 proviso to [§65(1)] and [§76(2)] of the Regulation. (Amended on December 27, 2005;
+
+30
+
 February 3, 2009)
 
 §23. Submission of Paper Copies
@@ -1394,15 +1430,12 @@ no practical benefit to convert into electronic documents.
 (1)  The  training  courses  that  a  disclosure  officer  and  disclosure  staff  are  required  to
 complete  pursuant  to  [§88(4)]  of  the  Regulation  shall  be  each  of  the  followings.
 Provided that, in cases where the custodian or the preservation custodian prescribed in
-the Debtor Rehabilitation and Bankruptcy Act is deemed as the disclosure officer as it
+the Debtor Rehabilitation and Bankruptcy Act is deemed as the disclosure  officer as it
 falls under the proviso to [§2(4)] of the Regulation, the provisions of subparagraphs 1
 through 4 may not apply with respect to the training courses that the disclosure officer
 shall complete. (Amended on February 3, 2009; August 28, 2015)
 
-1. Training courses specialized for disclosure officers or the stock training  courses
-
-30
-
+1. Training  courses  specialized for disclosure officers or the stock training courses
 that  are  provided  by  the  Exchange  or  the  Korea  Listed  Companies  Association
 (hereinafter referred to as “the Association”);
 
@@ -1416,15 +1449,17 @@ Regulation; and
 by the Exchange.
 
 (2)  The  persons  who  are  subject  to  the  training  courses  or  education  programs  under
-each subparagraph of paragraph (1) and the deadlines for the completion  thereof shall
+each subparagraph of paragraph (1) and the deadlines for the completion thereof shall
 be as noted in each of the following subparagraphs: (Amended on December 27, 2005;
 February 3, 2009; June 16, 2011; February 26, 2013; August 28, 2015)
+
+31
 
 1.  Any  newly  registered  disclosure  officer  or  disclosure  staff  shall  complete  the
 training courses under paragraph (1)1 by the end of sixth (6th) month from the date
 of new registration (in the case of initially listed corporations, the initial listing date;
 the  same  hereinafter).  Provided  that  this  shall  not  apply  to  the  case  where  the
-Exchange deems  completion of training courses unnecessary as the officer or staff
+Exchange deems  completion of training courses unnecessary as  the officer or staff
 falls under any of the following:
 
 (a) Where he/she has  completed the training courses under paragraph (1)1 (for
@@ -1446,17 +1481,14 @@ hours  each  year  [at  least  four  (4)  hours  for  those  who  have  been  re
 disclosure  staff  for  more  than  five  (5)  years],  respectively.  Provided  that  this  shall
 not apply for the year corresponding to the period when the training courses under
 subparagraph 1 shall be completed, and, for the disclosure staff of a KOSPI-stock-
-
-31
-
 listed  corporation  selected  as  an  outstanding  disclosure  corporation,  this  shall  not
 apply for the year in which the month of such appointment falls.
 
 3. Notwithstanding subparagraphs 1 and 2, in the case of a corporation required to
-complete the training programs  for unfaithful disclosure corporation  in  accordance
+complete the training programs  for unfaithful disclosure corporation in  accordance
 with  [§38]  of  the  Regulation,  the  disclosure  officer  and  more  than  one  (1)  staff
 member  responsible  for  disclosure  of  the  relevant  corporation  shall  complete  the
-training programs under paragraph (1)3 within six (6) months from the date of the
+training programs under paragraph (1)3 within six (6) months from the date of  the
 unfaithful  disclosure  corporation  designation,  as  set  forth  by  the  Exchange.
 (Amended on December 27, 2005; February 3, 2009; June 16, 2011; December 10,
 2020)
@@ -1465,6 +1497,9 @@ unfaithful  disclosure  corporation  designation,  as  set  forth  by  the  Exch
 
 (3)  When  the  disclosure  officer  and  disclosure  staff  have  completed  the  training
 programs under paragraph (1), they shall submit to the Exchange a document certifying
+
+32
+
 such fact, without delay. Provided that this provision shall not apply to the case where
 the  training  program  is  provided  by  the  Exchange  or  a  training  institution  notifies  the
 Exchange  of  the  details  of  completion  of  the  training  programs.  (Amended  on
@@ -1487,16 +1522,14 @@ disclosure officer or disclosure staff as requested and register the changes wit
 month from  the date of  the Exchange’s request  for replacement pursuant  to  paragraph
 (4),  the  Exchange  may  impose  two  (2)  demerit  points  on  the  relevant  KOSPI-stock-
 listed corporation. Provided that, if, due to the relevant demerit points imposed, a listed
-stock  issued  by  the  relevant  KOSPI-stock-listed  corporation  is  likely  be  designated  as
-an  administrative  issue  for  the  reason  of  noncompliance  with  disclosure  obligations
-pursuant to the Listing Regulation, the relevant demerit points imposed may be reduced
-or  exempted  through  the  deliberation  by  the  Committee.  (Amended  on  December  27,
-2005; February 3, 2009; February 26, 2013; December 28, 2016; December 10, 2020)
-
-32
+stock issued by the relevant KOSPI-stock-listed corporation may fall under the criteria
+for  a  substantive  review  of  listing  eligibility  pursuant  to  the  Listing  Regulation,  the
+relevant demerit points imposed may be reduced or exempted through the deliberation
+by the Committee. (Amended on December 27, 2005;  February 3, 2009; February 26,
+2013; December 28, 2016; December 10, 2020; September 11, 2026)
 
 (6)  Notwithstanding  paragraphs  (1)  and  (2),  in  cases  where  the  disclosure  officer  and
-disclosure staff under [§26] of  the Regulation  complete the training programs  that are
+disclosure staff under [§26] of the Regulation  complete the training programs  that are
 provided  separately  by  the  Exchange,  it  shall  be  deemed  that  the  training  programs
 under  [§38]  and  [§88(4)]  of  the  Regulation  have  duly  been  completed.  [February  26,
 2013].
@@ -1510,6 +1543,9 @@ November 11, 2011; April 30, 2015; April 28, 2016)
 1.  If  a  period  has  been  fixed  by  the  day,  the  first  day  of  such  period  shall  not  be
 included  in  the  computation,  and  the  computation  shall  be  made  based  on  the
 trading  day.  Provided  that  the  number  of  corporate  holidays  such  as  the  collective
+
+33
+
 vacation,  anniversaries,  etc.  of  KOSPI-stock-listed  corporations  shall  not  be
 included in the period, but the year-end market closing days under subparagraph 4
 of [§5] of the KOSPI Market Business Regulation shall be included (excluding the
@@ -1522,7 +1558,7 @@ Regulation shall be computed according to the calendar;
 3. If a period has been fixed by the week or month, it shall be computed according
 to the calendar;
 
-4. If a period is  not  calculated from  the first day of a week or month, such period
+4. If a period is  not  calculated from  the first  day of a week or month, such period
 shall  end  on  the  date  preceding  the  relevant  initial  date  of  calculation  in  the  last
 week or month of the relevant period. Provided that, if there is no such date in the
 last month, it shall end on the last day of the month;
@@ -1537,9 +1573,6 @@ minutes  before  the  opening  of  the  regular  session,  if  the  pre-hours  s
 open]; and
 
 6.  In  the  case  of  the  deadline  for  simultaneous  disclosure  by  listed  foreign
-
-33
-
 corporations, if there is an unavoidable reason that the reporting cannot be made at
 the same time, such as the case where the matter to be reported occurs after 18:00
 hours,  the  reporting  may  be  made  by  ten  (10)  minutes  before  the  opening  of  pre-
@@ -1557,6 +1590,8 @@ Regulations Management Regulation.
 [May 7, 2020]
 
 34
+
+35
 
 ADDENDA
 (January 24, 2005)
@@ -1577,7 +1612,7 @@ Exchange shall be abolished.
 
 The  actions  such  as  reporting,  etc.  pursuant  to  the  Enforcement  Rules  of  Disclosure
 Regulation  and the Enforcement Rules of the Regulation  on Electronic Submission of
-Reports, etc. by Listed  Corporations of the  former Korea Stock Exchange prior to  the
+Reports, etc. by Listed  Corporations of the former Korea Stock Exchange prior to  the
 effective  date  of  these  Enforcement  Rules  shall  be  construed  as  the  reporting,  etc.
 pursuant to these Enforcement Rules.
 
@@ -1596,7 +1631,7 @@ These Enforcement Rules shall become effective on September 18, 2006.
 ADDENDUM
 (September 23, 2008)
 
-35
+36
 
 These Enforcement Rules shall become effective on October1, 2008.
 
@@ -1635,7 +1670,7 @@ ADDENDA
 
 These Enforcement Rules shall become effective on September 6, 2010.
 
-36
+37
 
 §2. Effective Date of KOSPI Market Disclosure Regulation
 
@@ -1673,7 +1708,7 @@ These Enforcement Rules shall become effective on November 21, 2011.
 ADDENDUM
 (April 19, 2012)
 
-37
+38
 
 These Enforcement Rules shall become effective on April 23, 2012.
 
@@ -1695,8 +1730,8 @@ ADDENDA
 
 §1. Effective Date
 
-These Enforcement  Rules shall become effective on March 4,  2013. Provided that the
-amended provisions of  [§4-2] through [§4-5]  and [§13(4)2] and  [Annex  2] (limited to
+These Enforcement Rules shall become effective on March 4, 2013. Provided that the
+amended provisions of  [§4-2] through [§4-5]  and [§13(4)2] and [Annex  2] (limited to
 subparagraph 2(a)(viii)) shall become effective on May 2, 2013.
 
 §2. Exception in Taking Measures against Unfaithful Disclosure Corporation
@@ -1716,7 +1751,7 @@ ADDENDA
 
 §1. Effective Date
 
-38
+39
 
 These Enforcement Rules shall become effective on April 2, 2013.
 
@@ -1755,9 +1790,9 @@ ADDENDA
 
 §1. Effective Date
 
-These Enforcement Rules shall become effective on September 7, 2015. Provided that
+These Enforcement Rules shall become effective on September 7, 2015.  Provided that
 
-39
+40
 
 the  amended  provisions  of  [§4-2,  §18-3  and  §24(2)  1]  and  [Annex  3]  shall  become
 effective on January 1, 2016.
@@ -1766,7 +1801,7 @@ effective on January 1, 2016.
 
 In applying the amended provisions of [§4-2] and [Annex 3], a corporation that does not
 fall  under  the  causes  for  release  from  the  corporation  subject  to  confirmation  process
-noted in  the amended provisions, as of the effective date of  these Enforcement  Rules,
+noted in  the amended provisions, as of the effective date of  these Enforcement Rules,
 shall be appointed as a corporation subject to verification procedure and released at the
 time specified in the amended provisions.
 
@@ -1800,7 +1835,7 @@ amended provisions of [§13-3] shall become effective in April 3, 2017.
 §2.  Case  of  Application  of  Provisions  on  Fine  for  Noncompliance  with  Disclosure
 Obligations
 
-40
+41
 
 The  amended  provisions  of  [§13-3]  shall  apply  starting  with  the  corporation  that  is
 prior notified on designation as an unfaithful disclosure corporation after the effective
@@ -1841,7 +1876,7 @@ date of this Regulation.
 ADDENDUM
 (July 10, 2018)
 
-41
+42
 
 These Enforcement Rules shall become effective on July 11, 2018.
 
@@ -1872,7 +1907,7 @@ These Enforcement Rules shall become effective on September 30, 2019.
 
 §2. Abolition of Other Regulations
 
-The “Certification Standards for Disclosure Professionals  of the KOSPI  Market” shall
+The “Certification Standards for Disclosure Professionals  of  the KOSPI  Market” shall
 be abolished at the time these Enforcement Rules take effect.
 
 ADDENDA
@@ -1882,7 +1917,7 @@ ADDENDA
 
 These Enforcement Rules shall become effective on January 2, 2020. Provided that the
 
-42
+43
 
 amended provisions of [Annex 3] shall become effective on January 31, 2020.
 
@@ -1926,7 +1961,7 @@ These Enforcement Rules shall become effective on December 13, 2021.
 ADDENDUM
 (March 30, 2023)
 
-43
+44
 
 These Enforcement Rules shall become effective on January 1, 2024. Provided that the
 amended provisions of [§32(1)6] shall become effective from April 1, 2023.
@@ -1941,7 +1976,7 @@ These Enforcement Rules shall become effective on November 22, 2023.
 §2.  Case  of  Application  of  Provisions  on  Designation  as  Unfaithful  Disclosure
 Corporations
 
-The amended provisions of [Annex 2] shall apply starting with  the corporation that is
+The amended provisions of [Annex 2] shall apply starting with  the corporation  that is
 prior notified on designation as unfaithful disclosure corporation after the effective date
 of these Enforcement Rules.
 
@@ -1967,7 +2002,7 @@ ADDENDA
 
 These  Enforcement  Rules  shall  become  effective  on  April  1,  2025.  Provided  that  the
 
-44
+45
 
 amended provisions of [§8(19)] shall become effective on July 1, 2025.
 
@@ -2009,7 +2044,7 @@ These Enforcement Rules shall become effective on  March 1, 2026. Provided that 
 amended provisions (excluding the part concerning the disclosure of matters related to
 the  resolution  of  the  general  shareholders'  meeting  pursuant  to  [§7(1)3]  of  the
 
-45
+46
 
 Regulations; the same hereinafter) of [§18-4(3)] shall become effective on May 1, 2026.
 
@@ -2020,7 +2055,7 @@ Corporations  required  to  make  disclosures  in  English  pursuant  to  the  p
 provisions before the enforcement of the revised provisions of [§18-4(3)] are limited to
 those  corporations  subject  to  the  revised  provisions  of  [§18-4(4)1(a)  and  (b)].  In  this
 case,  the  disclosure  deadline  for  such  English  disclosures  shall  be  within  three  (3)
-trading days  after  the  relevant Korean disclosure  is  made, notwithstanding the revised
+trading  days  after  the  relevant Korean disclosure  is  made, notwithstanding the revised
 provisions other than each items of [§18-4(4)1].
 
 ADDENDA
@@ -2038,7 +2073,10 @@ Disclosure Corporation
 The  amended  provisions  of  [Annex  2]  shall  apply  starting  with  the  corporation  that
 receives  a  prior  notice  on  the  designation  as  an unfaithful  disclosure  corporation  after
 
-46
+ADDENDUM
+(Regulation No. 2504 / September 11, 2026)
+
+These Enforcement Rules shall become effective on September 14, 2026.
 
 47
 
@@ -2270,7 +2308,7 @@ Point  Limit
 
 +2
 
-Case of having been designated as an unfaithful disclosure corporation two (2) times or
+Case of having been designated  as an unfaithful disclosure corporation two (2) times or
 more within the past one (1) year
 
 +1
@@ -2350,7 +2388,7 @@ have been certified as a disclosure specialist pursuant to the Guidelines for Ce
 of Disclosure Specialist; Provided that it shall be limited to one (1) time.
 
 - Case where the rate of English disclosures was at least 10 % and the number of English
-disclosures was five (5) or higher within the past one (1) year, or case where the  rate
+disclosures was five (5) or higher  within the past one (1) year, or case where the rate
 and the number of English disclosures of a KOSPI-stock-listed-corporation that has an
 obligation to disclose in English pursuant to [§48(2)] of the Regulation is 15% or more
 and 10 cases or more, respectively, within the past one (1) year
@@ -2509,7 +2547,7 @@ be eighty (80) percent or higher of attendance for the relevant course.
 sixty (60) points based on one hundred (100) points.
 
 (e)  Those  who  have  completed  the  disclosure  professional  certification  course
-pursuant  to  item (c) can take the evaluation for one (1) year from  the date of course
+pursuant  to  item (c) can take the evaluation  for one (1) year from  the date of course
 completion.
 
 (f)  The  Exchange  may  decide  when  to  offer  the  disclosure  professional  certification
@@ -2558,7 +2596,7 @@ under [§6] of the “Selection Standards of Outstanding Disclosure Corporations
 KOSPI  Market”  when  a  person  who  has  been  certified  as  a  disclosure  professional
 performs the duties as disclosure staff, etc. of a KOSPI-stock-listed corporation.
 
-(b) The  Exchange may  not  apply item  (a) in  cases where the disclosure  professional
+(b) The  Exchange may  not  apply  item  (a) in  cases where the disclosure  professional
 certification is revoked pursuant to subparagraph 4(c).
 
 6. Others

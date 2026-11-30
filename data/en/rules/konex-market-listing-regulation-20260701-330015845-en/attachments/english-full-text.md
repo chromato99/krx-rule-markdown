@@ -13,7 +13,7 @@ April 17, 2019, August 28, 2019
 April 29, 2020
 March 8, 2021; August 25, 2021
 April 27, 2022
-May 15, 2026; July 1, 2026
+May 15, 2026; July 1, 2026; September 23, 2026
 
 Rules and Regulations available from this English version do not warrant or assume any liability or
 responsibility for the accuracy, completeness, or usefulness of any information. Only Korean version
@@ -21,7 +21,7 @@ shall be deemed authentic.
 
 Table of Contents
 
-§26-7. Review and Measures for Maintaining Qualifications of Designated Institutional Investors 28
+§26-7. Review and Measures for Maintaining Qualifications of Designated Institutional Investors 30
 
 CHAPTER I. GENERAL PROVISIONS
 
@@ -46,7 +46,7 @@ of the stocks which have not been listed on the KONEX Market.
 (4)  The  term  “KONEX-listing  applicant”  in  this  Regulation  shall  mean  a  corporation
 preparing for initial listing in the KONEX Market.
 
-(5) The term “venture capital” in this Regulation shall mean  a person coming under any of
+(5) The term “venture capital” in  this Regulation shall mean  a person coming under any of
 Article 2-2(1)2a of the Special Act on the Promotion of Venture Businesses.
 
 (6)  The  term  “the  largest  shareholder,  etc.”  in  this  Regulation  shall  mean  the  largest
@@ -149,10 +149,17 @@ the KSD, so that the transfer between accounts, the establishment and deletion o
 pledge,  sale,  etc.  (hereinafter  referred  to  as  “the  disposal,  etc.”)  are  restricted.  [August  28,
 2019]
 
-(21) Unless otherwise defined in this Regulation, the terms used in this Regulation shall have
-the  same  meanings  given  to  them  in  the  Act,  the  Enforcement  Decree  of  the  Act,  the
-Enforcement  Rule  of  the  Act,  other  relevant  Acts  and  Decrees,  and  other  Regulations
-established by the Exchange.
+(21)  In  this  Regulation,  a  “market  transfer  company”  shall  mean  a  company  –  either  a
+corporation  with  stocks  listed  on  the  KOSPI  market  under  [§2(1)4]  of  the  KOSPI  Market
+Listing  Regulation  (hereinafter  referred  to  as  “KOSPI  market-listed  company”)  or  a
+corporation  with  stocks  listed  on  the  KOSDAQ  market  under  [§2(1)3]  of  the  KOSDAQ
+Market  Listing  Regulation  (hereinafter  referred  to  as  “KOSDAQ  market-listed  company”)
+that intends to transfer its listing to the KONEX market. (Amended on September 23, 2026)
+
+(22)  Except  as  otherwise  specifically  provided  in  this  Regulation,  the  terms  used  in  this
+Regulation shall have the same meanings given to them in the Act, the Enforcement Decree
+of  the  Act,  the  Enforcement  Rule  of  the  Act,  other  relevant  Acts  and  Decrees,  and  other
+Regulations established by the Exchange. [September 23, 2026]
 
 §3. Application Standards
 
@@ -160,7 +167,6 @@ established by the Exchange.
 audit report on the consolidated financial statement, in the case of a corporation (hereinafter
 referred to as “the corporation subject to the preparation of consolidated financial statement”)
 owning  a  subsidiary  stated  in  Article  3(1)  of  the  Enforcement  Decree  of  Act  on  External
-
 Audit of Corporations] which the auditor, stated in Article 2(7) of the Act on External Audit
 of Corporations (limited to  accounting firms  designated pursuant  to  Article 11 of the Same
 Act  or  appointed  pursuant  to  Article  12  of  the  same  Act;  hereinafter  referred  to  as  “the
@@ -168,7 +174,7 @@ auditor”), prepared subsequent to auditing of the financial statement (referri
 statement  stated  in  Article  2/2  of  the  same  Act;  the  same  hereinafter)  or  the  consolidated
 financial statement (referring to the consolidated financial statement  stated in Article 2/3 of
 the  same  Act:  the  same  hereinafter)  prepared  in  accordance  with  the  accounting  standards
-stated in  Article 5(1) of  the  Act on External  Audit of Corporations.  In such cases, in cases
+stated in  Article 5(1) of  the Act on External  Audit of Corporations.  In such cases,  in cases
 where  the  concerned  auditor  including  the  accountant  in  charge  has  interests  in  the
 corporation-to-be-listed  by  holding  the  stocks  or  equity-related  bonds,  or  acquiring  stock
 options of the corporation concerned, etc., the audit report prepared by the auditor concerned
@@ -201,7 +207,15 @@ pursuant to [§13-2(3)] of this Regulation; and
 Division”) stated in [§26-2/2] of this Regulation
 
 4. A corporation assigned to the Crowdfunding Corporation Division (hereinafter referred
+
 to as “the Crowdfunding Corporation Division”) stated in [§26-2/3] of this Regulation
+
+5. A market transfer company that intend to list stocks on the KONEX Market pursuant to
+[§13-2(10)] of this Regulation; or (Amended on September 23, 2026)
+
+6. A corporation assigned to the Market Transfer Company Division (hereinafter referred
+to  as  “Market  Transfer  Company  Division”)  under  [§26-2(4)]  of  this  Regulation.
+(Amended on September 23, 2026)
 
 [December 14, 2016]
 
@@ -238,6 +252,7 @@ advisor.
 
 (2) Notwithstanding paragraph (1), in case of falling under any of following subparagraphs,
 the  designated  advisor  may  not  conduct  the  task  stated  in  the  subparagraph  concerned.
+
 Provided that this shall not apply to cases that are specified in the Enforcement Rules. [June
 14, 2017] (Amended on April 27, 2022)
 
@@ -251,12 +266,11 @@ paragraph (1)5.
 
 (3) Where a KONEX-listing applicant and a KONEX-listed corporation enter an appointment
 contract for the designated advisor with a designated advisor pursuant to paragraph (1), they
-
 shall determine the rights and obligations necessary between the relevant corporation and the
 designated  advisor  in  order  to  comply  with  this  Regulation.  In  such  cases,  the  matters
 prescribed by the Enforcement Rules shall be included.
 
-(4)  The validity of the appointment  contract  for designated advisors  stated in paragraph (3)
+(4)  The validity of  the appointment contract  for designated advisors  stated in paragraph (3)
 shall  continue  as  long  as  the  listing  of  the  corporation  concerned  continues,  and  if  the
 designated  advisor  changes  or  the  contents  of  the  appointment  contract  change,  it  shall  be
 reported in writing to the Exchange without delay. (Amended on June 14, 2017)
@@ -271,7 +285,7 @@ charge. Provided  that,  in  cases  where  the  designated  advisor  does  not  
 disclosure  and  reporting  pursuant  to  paragraph  (2)1,  the  KONEX-listed  corporation  shall
 perform the disclosure, etc. (Amended on June 14, 2017)
 
-(6) Other necessary matters concerning the  appointment, etc. of the designated advisor may
+(6) Other necessary matters concerning the appointment, etc. of the designated advisor may
 be prescribed by the Enforcement Rules.
 
 §5. [Deleted on June 10, 2015]
@@ -325,14 +339,14 @@ one (1) year from the date of listing; or
 §7-2. Appeal against Measures to Designated Advisor
 
 (1)  When  the  Exchange  decides  to  take  measures  stated  in  [§7(3)],  it  shall  make  a  notice
-including  the following  matters  in  writing  to the designated  advisors  concerned: (Amended
+including the following  matters  in  writing  to the designated  advisors  concerned: (Amended
 on June 10, 2015)
 
 1. The reasons and grounds for action;
 
 2. The purport that an objection can be raised against the measures; and
 
-3. Other matters that the Exchange deems necessary in relation to measures and official
+3. Other matters that the Exchange deems necessary in relation to measures and  official
 
 objections.
 
@@ -344,7 +358,7 @@ notification.
 Committee within fifteen (15) days upon receiving an official objection pursuant to paragraph
 (2).
 
-(4)  In addition  to  the provisions of paragraphs  (1) through  (3), necessary  matters  regarding
+(4)  In addition  to  the provisions of paragraphs  (1) through  (3), necessary matters regarding
 objections and deliberation by the Committee shall be stipulated in the Enforcement Rules.
 
 [June 18, 2014]
@@ -384,7 +398,7 @@ decision, or fact to the Exchange without delay: (Amended on June 10, 2015)
 
 are suspended or prohibited;
 
-2. When an  application  for commencement  of rehabilitation procedures is  filed, when a
+2. When an  application for commencement  of rehabilitation procedures is  filed, when a
 decision is made to  commence rehabilitation procedures, or when a decision is made to
 abolish the commencement of rehabilitation procedures;
 
@@ -419,20 +433,20 @@ CHAPTER III. LISTING
 
 (1) The corporation intending to initially list its stocks on the KONEX Market shall undergo
 the  examination  by  the  Exchange  by  submitting  to  the  Exchange  the  application  for  initial
+
 listing  fifteen  (15)  days  before  the  desired  date  of  listing.  In  this  case,  if  it  is  deemed
 necessary  for  the  investor  protection  and  reliability  of  KONEX  Market,  the  Exchange  may
 discuss the listing procedures, etc. with the KONEX-listing applicant before the application
 for initial listing.
 
-(2) When a corporation intending to apply for initial listing of stocks pursuant to paragraph
+(2) When a corporation intending to apply for initial listing of stocks pursuant to  paragraph
 (1) submits the application for initial listing, it shall file with the Exchange two (2) respective
 copies  of  application  for  initial  listing  (hereinafter  referred  to  as  “the  initial  listing
 application”) stipulated in the Enforcement Rules and report for listing eligibility (hereinafter
 referred  to  as  “the  listing  eligibility  report”)  prepared  by  the  designated  advisor  in  charge
 together with documents noted in each of the following subparagraphs. Provided that, if there
-is a correction or change in the initial listing application and listing eligibility report  due to
+is a correction or change in the initial listing application and listing eligibility report due to
 initial public offering, secondary offering or private placement, etc., the details of the initial
-
 listing application and listing eligibility report shall be corrected or changed and submitted to
 the  Exchange  by  the  date  of  completion  of  initial  public  offering,  secondary  offering  or
 private  placement  (referring  to  the  payment  date  for  stocks):  (Amended  on  June  18,  2014;
@@ -455,18 +469,19 @@ a.  Two  (2)  respective  copies  of  the  financial  statements  and  auditor�
 latest fiscal year; and
 
 b.  Two  (2)  respective  copies  of  the  semiannual  financial  statements  (referring  to  the
-semiannual  statement  of  financial  position,  semiannual
 income  statement  or
+semiannual  statement  of  financial  position,  semiannual
 comprehensive semiannual income statement and supplementary schedules thereof and
 consolidated  semiannual  financial  statement  in  the  case  of  the  corporation  subject  to
 the  preparation  of  consolidated  semiannual  financial  statement;  the  same  hereinafter)
-and auditor’s review report (limited to  the case of unqualified opinion, and including
+and auditor’s review report (limited to  the  case of unqualified opinion, and including
 the auditor’s review report on consolidated semiannual financial statement in the case
 of  the  corporation  subject  to  the  preparation  of  consolidated  semiannual  financial
 statement) for the latest fiscal year.
 
 2. Notwithstanding paragraph 1, a corporation that has not been audited by auditor on the
 financial  statements  for  the  latest  fiscal  year  (limited  to  corporations  prescribed  by  the
+
 Enforcement Rules) may submit each of the following documents:
 
 a. Two (2) respective copies of the semiannual financial statement for the current fiscal
@@ -487,7 +502,7 @@ end of the latest fiscal year).
 5. In addition  to  those mentioned in  subparagraphs 1 through  4, documents specified in
 
 (3) The KONEX-listing applicant shall not apply for partial listing of already-issued stocks.
-Provided that, in the case of stocks other than common stocks, the applicant may not apply
+Provided that, in the case of stocks other than common stocks,  the applicant may not apply
 for listing by issue.
 
 §13. Requirements for Initial Listing
@@ -568,7 +583,6 @@ listing  agreement”)  and  together  with  documents  specified  in  each  of 
 subparagraphs.  In  such  case,  when  a  designated  institutional  investor  agrees  to  listing
 pursuant paragraph (1)2 by adding up the stocks, etc. owned by other designated institutional
 investors  in  preparing  a  listing  agreement,  a  representative  may  be  selected  and  the  listing
-
 agreement  may  be  drawn  up  under  joint  names:  (Amended  on  June14,  2017;  August  28,
 2019)
 
@@ -589,8 +603,8 @@ the  bonus
 
 in
 
-issues  stipulated
 designated
+issues  stipulated
 Enforcement Rules; the same hereinafter in subparagraph 4 below and [§26(8)]);
 
 4. Two (2) copies of documents, issued by the depository, stipulated in the Enforcement
@@ -614,6 +628,7 @@ listing: [December 14, 2016] (Amended on June 14, 2017)
 2. Crowdfunding amount
 
 Amount  (hereinafter  referred  to  as  “the  crowdfunding  amount”)  of  stocks  [referring  to
+
 common  stocks  (including  class  stocks  converted  into  common  stocks  before  the
 application  for  initial  listing);  the  same  hereinafter  in  this  paragraph]  issued  by  the
 method  of  online  small  investment  brokerage  shall  be  KRW  300  million  or  more.
@@ -627,7 +642,6 @@ corporations the amount shall be KRW 150 million or more.
 3. Number of investors participating in crowdfunding
 
 The  number  of  investors  who  have  invested  in  stocks  through  online  small  investment
-
 brokerage  as  of  the  date  of  application  for  initial  listing  shall  be  fifty  (50)  or  more.
 Provided  that,  the  number  shall  be  twenty  (20)  or  more  in  the  case  of  a  crowdfunding
 corporation registered with the KSM. In such case, matters necessary for calculating the
@@ -652,14 +666,14 @@ pursuant to Article 117-13(1) of the Act; and
 
 3. Documents specified in the Enforcement Rules other than those in subparagraphs 1 and
 
-2
+2.
 
 (3)2,
 
 if  a  crowdfunding  corporation
 
-receives  a
 (5)  Notwithstanding  paragraph
+receives  a
 recommendation  for  listing  on  the  KONEX  Market  from  a  recommendation  institution
 prescribed  in  the  Enforcement  Rules  (hereafter  referred  to  as  “the  recommendation
 institution” in this paragraph), the crowdfunding amount shall be KRW 100 million or more,
@@ -668,6 +682,7 @@ KONEX Market by a recommendation institution, the crowdfunding amount shall be  
 75 million or more. [December 14, 2016]
 
 (6)  In  examining  the  requirements  under  paragraph  (1)3,  the  Exchange  may  reflect
+
 technological  prowess,  disclosure  capability,  and  management  transparency.  In  this  case,  it
 shall be as stipulated in Appendix. (Amended on April 17, 2019)
 
@@ -677,25 +692,82 @@ composition  and  operation  of  the  expert  group  shall  be  separately  dete
 Exchange. (Amended December 14, 2016)
 
 (8) [§12(3)] shall apply mutatis mutandis to an application for listing of stocks already issued
-by a technology evaluation corporation or crowdfunding corporation that intends to list stocks
-on the KONEX market. . (Amended December 14, 2016)
+by  a  technology  evaluation  corporation,  crowdfunding  corporation,  or  market  transfer
+company that intends to  list stocks on the KONEX market. (Amended December 14, 2016;
+September 23, 2026)
 
 (9) The proviso to [§12(2)] shall apply mutatis mutandis to initial listing applications, request
-
 for initial listing examination, and listing agreements.
+
+(10)  Notwithstanding  [§13],  a  company  transferring  to  the  KONEX  market  (excluding
+foreign  companies)  that  intends  to  newly  list  its  stocks  (limited  to  common  stocks)  on  the
+KONEX  shall  satisfy  all  of  the  following  requirements,  submit  an  application  for  initial
+listing,  and  undergo  a  review  by  the  Exchange.  In  such  cases,  for  the  purpose  of  investor
+protection and the integrity of the KONEX market, the company transferring to the KONEX
+market shall consult with the Exchange regarding listing procedures, etc. prior to submitting
+its application for initial listing. [September 23, 2026]
+
+1. Requirements under [§13(1)2, 4, and 5]; [September 23, 2026]
+
+2. As of the date of the application for initial listing, the company must be designated as
+an administrative issue due to the  grounds stipulated in [§47(1)9] of the KOSPI Market
+Listing Regulation or [§53(1)59] of the KOSDAQ Market Listing Regulation (hereinafter
+referred to as “cause of market capitalization below the required level”), and must not be
+designated  as  an  administrative  issue  for  any  other  reason  under  [§47]  of  the  KOSPI
+Market  Listing  Regulation  or  [§53]  of  the  KOSDAQ  Market  Listing  Regulation;
+(Amended on September 23, 2026) [September 23, 2026]
+
+3. Financial requirements
+The  company  shall  satisfy  any  one  of  the  following  items  and  shall  not  have  capital
+impairment. In this case, the criteria for applying specific financial requirements shall be
+determined by the Enforcement Rules: [September 23, 2026]
+
+a. Must have generated operating income in at least two (2) of the last three (3) fiscal
+years; or [September 23, 2026]
+
+b. Must have generated operating income in at least one (1) of the last three (3) fiscal
+years, and have equity of KRW 20 billion or more. [September 23, 2026]
+
+4. Public interest and investor protection
+
+It shall be recognized that there are no grounds for deeming the listing of the stocks of the
+relevant  corporation  inappropriate  in  terms  of  public  interest  and  investor  protection.
+[September 23, 2026]
+
+(11) A company transferring its market  that intends to  consult  pursuant  to the latter part of
+paragraph (10) shall apply for consultation within forty (40) days (based on the trading days
+of the relevant stock) from the date of designation as an administrative issue due to the failure
+of  meeting  the  market  capitalization  requirements,  and  shall  apply  for  initial  listing  within
+three (3) days (based on business days) from the date on which a ground for delisting from
+the  KOSPI  or  KOSDAQ  market  arises  (limited  to  reasons  under  [§48(1)9]  of  the  KOSPI
+Market  Listing  Regulation  or  [§54(1)12]  of  the  KOSDAQ  Market  Listing  Regulation).
+Provided  that  the  deadline  may  be  extended  if  the  Exchange  deems  it  necessary  for  the
+protection of investors, etc. [September 23, 2026]
+
+(12)  If  a  company  transferring  its  market  intends  to  apply  for  initial  listing  pursuant  to
+paragraph  (10),  it  shall  submit  to  the  Exchange  two  (2)  copies  each  of  the  application  for
+initial  listing and the request  for  a new listing review, attaching  the documents  specified in
+each of the following subparagraphs: [September 23, 2026]
+
+1.  Documents specified in each subparagraph of [§12(2)]; and [September 23, 2026]
+
+2.  Documents  prescribed  by  the  Enforcement  Rules  in  addition  to  subparagraph  1.
+
+[September 23, 2026]
 
 [June 10, 2015]
 
 §13-3. Appointment of Listing Agent
 
-(1) A technology evaluation corporation or a crowdfunding corporation that intends to list its
-stock on the KONEX market  pursuant to [§13(2)] may appoint a listing agent acting for or
-representing itself in all actions between the corporation concerned and the Exchange under
-this Regulation.
+(1)  A  technology  evaluation  corporation,  a  crowdfunding  corporation,  or  market  transfer
+company  that  intends  to  list  its  stock  on  the  KONEX  market  pursuant  to  [§13(2)]  may
+appoint a listing agent acting for or representing itself in all actions between the corporation
+concerned and the Exchange under this Regulation. (Amended on September 23, 2026)
 
 (2)  A  listing  agent  stated  in  paragraph  (1)  shall  be  a  person  who  falls  under  any  of  the
-followings. Provided that, in the case of a technology evaluation corporation, it is limited to
-the person falling under subparagraph 1:
+following.  Provided  that,  in  the  case  of  a  technology  evaluation  corporation  and  market
+transfer  company,  it  is  limited  to  the  person  falling  under  subparagraph  1:  (Amended  on
+September 23, 2026)
 
 1. Investment dealing company who have obtained 1-1-1 authorization among authorized
 business units in Appendix 1 of the Enforcement Decree of the Act; and
@@ -705,6 +777,7 @@ business units in Appendix 1 of the Enforcement Decree of the Act; and
 subparagraph of Article 9(27) of the Act.
 
 (3)  The  notification  of  the  Exchange  pursuant  to  this  regulation  may  be  replaced  with  the
+
 notification to the listing agent stated in paragraph (1).
 
 [December 14, 2016]
@@ -712,7 +785,7 @@ notification to the listing agent stated in paragraph (1).
 §14. Reports by Corporations Applying for Initial Listing
 
 A  corporation  applying  for  initial  listing  shall  report  to  the  Exchange  when  any  of  the
-following subparagraphs occurs from the date of application for initial listing to the date of
+following  subparagraphs  occur  from  the  date  of  application  for  initial  listing  to  the  date  of
 listing: (Amended on June 10, 2015; April. 17, 2019)
 
 1.  Resolution  of  the  board  of  directors  or  general  meetings  of  shareholders  on  matters
@@ -728,7 +801,6 @@ statement of an initial public offering or a secondary offering. In such case, t
 of any details stated in the prospectus shall be included;
 
 4. In the case of private placement, documents similar to those stated in subparagraph 3
-
 and  delivered  to  the  investor  who  participated  in  the  private  placement  (including  the
 contract for acquisition of securities). In such case, the correction of any details stated in
 the documents similar to prospectus shall be included;
@@ -736,10 +808,14 @@ the documents similar to prospectus shall be included;
 5. [Deleted on April 17, 2019]
 
 6. Financial statements of the latest fiscal year and the auditor’s audit report thereof, if a
-general meeting of shareholders for approval of the  settlement of accounts for the latest
+general meeting of shareholders for approval of the settlement of accounts for the  latest
 fiscal year (the board of directors in cases where the financial statements are approved by
 a resolution of the board of directors pursuant to Article 449-2(1) of the Commercial Act)
 is held.
+
+7. In the case where a company transferring its market that intends to initially list stocks
+on  the  KONEX  market  fails  to  satisfy  the  requirements  of  [§13-2(10)2],  that  fact.
+(Amended on September 23, 2026)
 
 §15. Approval of Initial Listing, etc.
 
@@ -747,20 +823,23 @@ is held.
 application  for  initial  listing  of  a  corporation  applying  for  initial  listing  on  the  KONEX
 Market.  However,  in  the  case  of  a  technology  evaluation  corporation  that  has  applied  for
 initial listing pursuant to [§13-2(1)], the result of the listing application is finalized after the
+
 examination, and the deliberation by the Committee. (Amended on June 10, 2015; December
 14, 2016)
 
 (2) The results of the listing application pursuant to paragraph (1) shall be notified in writing
 to  the  FSC,  the  corporation  concerned  and  its  designated  advisor  (excluding  technology
-evaluation corporation and crowdfunding corporation; the same hereinafter in this paragraph,
-[§16(1)]  and  [§18(4)])  within  the  desired  date  of  listing  stated  in  the  application  of  initial
-listing  by  the  corporation  applying  for  KONEX  Market  listing.  Provided  that,  if  there  are
-corrections or supplements in the initial listing application documents (referring to documents
-prescribed in the Enforcement Rules; the same hereinafter in [§16(1)2], or if there are other
-reasons prescribed in the Enforcement Rules, the notification of the result may be postponed.
-In  such  case,  the  Exchange  shall  make  notice  to  the  corporation  concerned  and  designated
-advisor in charge, specifying the reason and expected processing period. (Amended June 10,
-2016; December 14, 2016)
+evaluation  corporation,  crowdfunding  corporation,  and  market  transfer  company;  the  same
+hereinafter in this paragraph, [§16(1)] and [§18(4)]) within the desired date of listing (in the
+case  of  a  company  transferring  it  market,  it  shall  be  within  five  (5)  days  from  the  date  of
+application for listing) stated in the application of initial listing by the corporation applying
+for KONEX Market listing. Provided that, if there are corrections or supplements in the initial
+listing application documents (referring  to  documents prescribed  in  the  Enforcement  Rules;
+the same hereinafter in [§16(1)2], or if there are other reasons prescribed in the Enforcement
+Rules, the notification of the result may be postponed. In such case, the Exchange shall make
+notice to the corporation concerned  and designated advisor in charge, specifying the reason
+and expected processing period. (Amended June 10, 2016; December 14, 2016; September 23,
+2026)
 
 (3)  In  conducting  an  examination  under  paragraph  (1),  the  Exchange  shall  reject  the
 concerned  application  for  initial  listing  if  it  is  confirmed  that,  according  to  the  result  of  an
@@ -778,7 +857,24 @@ Regulations on External Audit and Accounting, etc.;
 
 Regulations on External Audit and Accounting, etc.; or
 
-3. Measures of imposing fine by the FSC or the Securities and Futures Commission
+3. Measures of imposing fines by the FSC or the Securities and Futures Commission
+
+(4) In conducting the examination pursuant to paragraph (1), if the Exchange confirms that a
+company transferring its market has not satisfied the requirements of  [§13-2(10)2] after the
+date of application for initial listing, it shall dismiss the relevant application for initial listing.
+(Amended on September 23, 2026)
+
+(5) When the Exchange approves an initial listing application for a company applying for an
+initial listing on the KONEX market pursuant to [§13-2(10)], it shall set the date of delisting
+on the KOSPI or KOSDAQ market (limited to delisting due to the reasons under [§48(1)9] of
+the  KOSPI  Market  Listing  Regulation  or  [§54(1)12]  of  the  KOSDAQ  Market  Listing
+Regulation) as the date of initial listing on the KONEX market. (Amended on September 23,
+2026)
+
+(6) The approval of listing pursuant to paragraph (5) shall lose its effect if the delisting on the
+KOSPI or KOSDAQ market does not occur within three (3) months from the date of approval
+of listing. Provided that the validity of the listing approval may be extended if the Exchange
+deems it necessary for the protection of investors, etc. (Amended on September 23, 2026)
 
 §16. Cancellation of Results of Initial Listing Examination
 
@@ -807,22 +903,29 @@ the initial listing examination.
 
 (2)  When  requesting  re-examination  pursuant  to  the  latter  part  of  paragraph  (1),  the
 corporation  concerned  shall  submit  documents  stipulated  in  each  subparagraph  of  [§12(2)]
-and  [§13-2(2)  and  (4)].  However,  submission  may  be  omitted  if  there  is  no  change  in  the
-documents  and  contents  that  have  already  been  submitted.  (Amended  on  June  10,  2019;
-December 14, 2016)
+and [§13-2(2), (4) and (12)]. However, submission  may be omitted if there is  no change in
+the documents and contents that have already been submitted. (Amended on June 10, 2019;
+December 14, 2016; September 23, 2026)
 
 (3) When it was confirmed that the Securities and Futures Commission made a resolution on
 measures  falling  under  [§26(1)1,  2,  or  4]  of  the  Regulations  on  External  Audit  and
-Accounting, Etc. to the  corporation applying for initial listing, according to the result of an
+Accounting, Etc. to the corporation applying for initial listing, according to the result of an
 inspection  under  [§23]  of  the  Regulations  on  External  Audit  and  Accounting,  Etc.  on  the
 documents under [§12(1)1 or 2], the Exchange may cancel the result of listing examination
 for  the  corporation  concerned  by  conducting  re-examination  based  on  the  initial  listing
 requirements under [§13(1)8]. (Amended on April 17, 2019)
 
+(4) If, after notification of the results of the examination pursuant to [§15(2)], it is confirmed
+that a market  transfer  company has  not  satisfied  the requirements  of  [§13-2(10)2]  as of the
+date of initial listing, the Exchange shall cancel the results of the listing examination, and the
+
+relevant company may not request a re-examination regarding this. (Amended on September
+23, 2026)
+
 §17. Appeal against Results of Initial Listing Examination
 
 (1) If there is an objection to the result of the initial listing examination pursuant to [§15], the
-corporation applying for initial listing may file an objection to the Exchange. (Amended  on
+corporation applying for initial listing may file an objection to the Exchange. (Amended on
 June 10, 2015>
 
 (2)  If  there  is  an  objection  pursuant  to  paragraph  (1),  the  Exchange  shall  manage  it  in
@@ -833,9 +936,9 @@ accordance with the procedure stipulated in the Enforcement Rules.
 (1)  Where  a  corporation  whose  initial  listing  application  has  been  rejected  pursuant  to
 [§15(3)] or whose initial listing examination result has been canceled pursuant to [§16] falls
 under any of the followings as a case for correcting the violation of Article 5(3) of the Act on
-External Audit of Stock Companies, Etc., it shall not apply for initial listing under [§12(1)]
-and  [§13-2(1)  and  (3)]  within  three  (3)  years  from  the  date  of  rejection  or  cancellation:
-(Amended on June 10, 2015; December 14, 2016; April 17, 2019)
+External Audit of Stock Companies, Etc., it shall not apply for initial listing  under [§12(1)]
+and [§13-2(1), (3) and (10)] within three (3) years from the date of rejection or cancellation:
+(Amended on June 10, 2015; December 14, 2016; April 17, 2019; September 23, 2026)
 
 1. [Deleted on June 10, 2015]
 
@@ -876,15 +979,15 @@ paragraph (1).
 listing)  has  been  filed  fall  under  any  of  the  following  subparagraphs,  the  listing  may  be
 postponed until the concerned cause are resolved:
 
-1.  In  case  where  a  lawsuit  concerning  such  matters  as  the  validity  of  issuance  of  new
-issues  has  been  filed.  Provided  that,  the  cases  stipulated  in  the  Enforcement  Rules,
-including  the  case  where  there  is  insignificant  risk  of  undermining  the  safety  of
-transactions, shall be excluded;
+1. Where a lawsuit concerning such matters as the validity of issuance of new issues has
+been  filed.  Provided  that,  the  cases  stipulated  in  the  Enforcement  Rules,  including  the
+case where there is  insignificant  risk of undermining  the safety  of transactions, shall be
+excluded;
 
-2. In case where the calculation date of dividend periods of stocks is not the same for each
-class of stocks; and
+2. Where the calculation date of dividend periods of stocks is not the same for each class
+of stocks; and
 
-3.  In  other  cases  where  the  Exchange  deems  it  necessary  to  suspend  the  listing  of  the
+3.  Other  cases  where  the  Exchange  deems  it  necessary  to  suspend  the  listing  of  the
 concerned stocks for investor protection and reliability of the KONEX Market
 
 (4) In case where there is an objection to the postponement of listing pursuant to paragraph
@@ -903,9 +1006,9 @@ rights  or  stock  options  by  the  day  before  the  day  the  exercise  is  p
 concerned  corporation  shall  submit  the  application  for  shelf-listing  stipulated  in  the
 
 (2)  In  case  where  the  KONEX-listed  corporation  that  submitted  the  application  for  shelf-
+
 listing pursuant to paragraph (1) intends to apply for listing of stocks issued subsequent to the
 exercise  of  subscription  rights,  conversion  rights  or  stock  options,  the  corporation  shall
-
 submit  the  written  notice  for  issuance  of  new  stocks  and  supplementary  document  as
 stipulated in the Enforcement Rules.
 
@@ -914,12 +1017,13 @@ stipulated in the Enforcement Rules.
 When  the  listing  has  been  approved  or  there  has  been  a  listing  change  or  supplementary
 listing,  the  Exchange  shall  record  the  details  of  concerned  listing  in  the  original  listing
 register,  notify  the  KONEX-listed  corporation  concerned,  designated  advisor  in  charge
-(excluding corporations in the Startups Division and those in the Crowdfunding Corporation
-Division:  the  same  hereinafter  in  [§29])  and  KSD  of  the  listing  details  and  disclose  such
-details  on  the  disclosure  media  without  delay.  Provided  that,  in  case  of  listing  change  and
-supplementary  listing,  the  Exchange  may  not  notify  the  concerned  listing  details  to  the
-concerned  KONEX  -listed  corporation  and  listing  sponsor.  (Amended  on  June  10,  2015;
-December 14, 2016)
+(excluding  corporations  in  the  Startups  Division,  those  in  the  Crowdfunding  Corporation
+Division,  and  those  in  the  Market  Transfer  Corporation  Division:  the  same  hereinafter  in
+[§29])  and  KSD  of  the  listing  details  and  disclose  such  details  on  the  disclosure  media
+without  delay.  Provided  that,  in  case  of  listing  change  and  supplementary  listing,  the
+Exchange  may  not  notify  the  concerned  listing  details  to  the  concerned  KONEX  -listed
+corporation and listing sponsor. (Amended on June 10, 2015; December 14, 2016; September
+23, 2026)
 
 Section 2. Obligations of Listed Corporations
 [June 10, 2015]
@@ -947,7 +1051,6 @@ shall report the reason to the Exchange.
 
 In case of falling under any of the following subparagraphs, the KONEX-listed corporation
 shall allow the attendance of the officers and/or employees of the Exchange in the general
-
 meeting of shareholders:
 
 1.    Case where it is necessary to verify the facts such as significant business facts
@@ -975,12 +1078,13 @@ eligibility  report),  etc.  through  the  electronic  disclosure  medium  of  t
 Internet website.
 
 (4)  Notwithstanding  the  provisions  of  paragraphs  (1)  through  (3),  a  corporation  in  the
-Startups  Division  or  the  Crowdfunding  Corporation  Division  shall  prepare  the  corporate
-status  report,  etc.  and submit  to  the Exchange  and  shall  disclose the  corporate  status  report
-(including the initial listing review request), etc. through the electronic disclosure medium of
-the  Exchange.  In  such  case,  the  details  of  the  corporate  status  report  of  the  corporation
-concerned,  the  submission  period,  and  other  necessary  matters  shall  be  determined  in  the
-Enforcement Rules. [June 10, 2015] (Amended on December 14, 2016)
+Startups  Division, the  Crowdfunding  Corporation Division, or Market  Transfer Corporation
+Division shall prepare the corporate status report, etc. and submit to the Exchange and shall
+disclose the corporate status report (including the initial listing review request), etc. through
+the electronic disclosure medium of the Exchange. In such case, the details of the corporate
+status report of the corporation concerned, the submission period, and other necessary matters
+shall be determined in the Enforcement Rules. [June 10, 2015] (Amended on December 14,
+2016; September 23, 2026)
 
 §26. Disclosure of Non-submission of Documents
 
@@ -998,26 +1102,31 @@ through  the  online  small  investment  brokerage,  the  Exchange  may  assign 
 division  by  classifying  the  corporations  into  the  divisions  noted  in  each  of  the  following
 subparagraphs: (Amended on December 14, 2016)
 
-1. Ordinary  Corporation  Division: A corporation  listed on the  KONEX Market that has
+1. Ordinary Corporation  Division: A corporation  listed on the  KONEX Market that has
 
 appointed the designated advisor;
 
 2. Startups Division: A corporation listed on the KONEX Market that has not appointed
 the  designated  advisor,  as  a  technology  evaluation  corporation  that  has  listed  stocks  on
-the KONEX Market pursuant to [§13-2(1)]; and
+the KONEX Market pursuant to [§13-2(1)];
 
 3. Crowdfunding Corporation Division: A corporation listed on the KONEX Market that
 has  not  appointed  the  designated  advisor,  as  a  crowdfunding  corporation  that  has  listed
-stocks on the KONEX Market pursuant to [§13-2(3)]
+stocks on the KONEX Market pursuant to [§13-2(3)]; and
+
+4.  Market  Transfer  Corporation  Division:  A  corporation  listed  on  the  KONEX  Market
+that  has  listed  its  stocks  on  the  KONEX  Market  pursuant  to  [§13-2(10)],  and  has  not
+appointed a designated advisor. [September 23, 2026]
 
 [June 10, 2015]
 
 §26-3. Change of Corporation Division
 
-(1) When corporations in the Startups Division and those of the Crowdfunding Corporation
-Division  enter  a  contract  for  appointment  of  a  designated  advisor  pursuant  to  [§4(3)]
-(hereinafter referred to as “the appointment contract for designated advisor”), they shall apply
-for the change of corporation division. (Amended on December 14, 2016; June 14, 2017)
+(1)  When  corporations  in  the  Startups  Division,  those  of  the  Crowdfunding  Corporation
+Division,  and  those  of  the  Market  Transfer  Corporation  Division  enter  a  contract  for
+appointment  of  a  designated  advisor  pursuant  to  [§4(3)]  (hereinafter  referred  to  as  “the
+appointment contract for designated advisor”), they shall apply for the change of corporation
+division. (Amended on December 14, 2016; June 14, 2017; September 23, 2026
 
 (2) If there is an application for change of the corporation division pursuant to paragraph (1),
 the  Exchange  shall  change  the  corporation  division  after  checking  the  facts  related  to  the
@@ -1034,12 +1143,11 @@ Section 4. Designated Institutional Investors
 §26-4. Application for Designation of Designated Institutional Investor
 
 (1)  A  person  who  intends  to  become  a  designated  institutional  investor  shall  apply  for
-
 designation as a designated institutional investor and undergo a review by the Exchange.
 
 (2)  When  applying  for  the  designation  pursuant  to  paragraph  (1),  the  application  for
 designation of  a designated institutional  investor (hereinafter  referred to  as  “the  application
-for designation of a designated institutional investor”) and attached documents  as stipulated
+for designation of a designated institutional investor”) and attached documents as stipulated
 in the Enforcement Rules shall be submitted to the Exchange
 
 [June 10, 2015]
@@ -1125,7 +1233,7 @@ one (1) year has elapsed from the date of listing; or
 2.  In  case  of  delisting  pursuant  to  [§28(1)  and  (2)]  (limited  to  cases  prescribed  in  the
 Enforcement Rules) due to a cause occurred within one (1) year from the date of listing.
 
-(4) Designated institutional investors may file an objection to the Exchange if they have an
+(4) Designated institutional investors may file an objection to the  Exchange if they have an
 objection to the measures taken by the Exchange under paragraphs (2) and (3). (Amended on
 June 14, 2017)
 
@@ -1164,6 +1272,7 @@ have  elapsed,  the  designated  institutional  investor  may  dispose  of  its 
 2019; August 28, 2019)
 
 (3) The following matters shall be stated in the confirmation of mandatory holding of stocks,
+
 etc. stated in [§13-2(2)3]: (Amended on August 28, 2019)
 
 1. A statement that the stocks, etc. owned by the designated institutional investor subject
@@ -1174,7 +1283,6 @@ etc. will not be disposed of except where the Exchange deems it necessary;
 
 institutional investor subject to mandatory holding during the mandatory holding period,
 details  on  the  method  of  disclosure,  and  in  the  case  when  mandatory  holding  is
-
 impossible due to the provision of collateral, details on the handling method, etc.; and
 
 3. A statement that no objection will be raised against the disclosure by the Exchange on
@@ -1257,7 +1365,7 @@ a. Cases where the auditor’s audit opinion on the financial statements of the 
 fiscal  year  has  been  an  adverse,  disclaimer  of  opinion,  or  qualified  due  to  the
 limitation of the scope of audit; or
 
-b. Cases where the audit report for the following fiscal  year is  not  submitted  within
+b. Cases where the audit report for the  following fiscal  year is  not  submitted  within
 
 ten (10) days from the day after the legal submission deadline of the annual report.
 
@@ -1267,10 +1375,9 @@ not up to standards under subparagraph 7 has not been resolved. [May 15, 2026]
 
 a. Cases where the auditor’s audit opinion on the financial statements or consolidated
 financial statements of the latest fiscal year has been an adverse, disclaimer of opinion,
-
 or qualified due to the limitation of the scope of audit; or [May 15, 2026]
 
-b. Cases where the annual report of the latest  fiscal year is not submitted within ten
+b. Cases where the annual report of the latest fiscal year is not submitted within ten
 
 (10) days from the day after the legal submission deadline. [May 15, 2026]
 
@@ -1308,6 +1415,7 @@ each  subparagraph  of  [§28(1)]  (excluding  subparagraph  10)  or  each  subp
 11.  In  cases  where  an  application  for  delisting  is  made  to  list  in  the  KOSPI  Market
 (referring  to  the  “KOSPI market”  established by the Exchange under  Article  386 of the
 Act)  or  the  KOSDAQ  Market  (referring  to  the  “KOSDAQ  market”  established  by  the
+
 Exchange under Article 386 of the Act)
 
 12.  In  cases  where  a  corporation  in  the  Startups  Division  fails  to  enter  an  appointment
@@ -1323,6 +1431,10 @@ corporations subject to the preparation of consolidated financial statements but
 the amount of non-controlling interests) as of the end of the latest fiscal year is zero (0) or
 negative.  Provided  that  this  provision  shall  not  apply  up  to  ten  (10)  consecutive  fiscal
 years including the year to which the date of initial listing belongs.
+
+15. In cases where a corporation belonging to the Market Transfer Corporation Division
+has not enter into a designated advisor appointment contract even after one (1) year has
+elapsed since the date of listing. (Amended on September 23, 2026)
 
 (2)  In  cases  where  a  KONEX-listed  corporation  falls  under  any  of  the  following
 subparagraphs  and  the  Exchange  recognized  that  delisting  is  necessary  taking  into  account
@@ -1341,7 +1453,7 @@ In  cases  where,  while  an  application  for  the  commencement  of  rehabilit
 procedure  (including  an  application  for  commencement  of  simplified  rehabilitation
 procedures)  has  been  filed  pursuant  to  the  Debtor  Rehabilitation  and  Bankruptcy  Act,
 there  is  a  decision  by  the  court  to  dismiss  the  application  for  commencement  of
-rehabilitation proceedings, cancel  the decision to  commence rehabilitation proceedings,
+rehabilitation  proceedings, cancel  the decision to  commence rehabilitation proceedings,
 reject the rehabilitation plan, or terminate the rehabilitation proceedings. Provided that in
 the case of simplified rehabilitation proceedings, this shall not apply if there is a decision
 to commence rehabilitation proceedings under Article 293-5, Paragraph 2, Subparagraph
@@ -1351,7 +1463,8 @@ May 15, 2026)
 
 3.
 In  cases  where  it  is  deemed  that  the  matters  falsely  recorded  or  omitted  in  the
-applications, reports and attached documents  related to  the listing are important  for the
+applications, reports and attached documents related to  the listing  are important  for the
+
 investor protection;
 
 4.
@@ -1366,7 +1479,6 @@ External Audit is confirmed; [Amended on May 15, 2026]
 
 7.  In  cases  where  the  Exchange  deems  it  necessary  to  delist  a  corporation  for  investor
 protection due to reasons equivalent to those in each subparagraph of paragraphs (1) and
-
 (2). [Amended on May 15, 2026]
 
 (3) The detailed standards for subparagraph 4 through 7 of paragraph (2) shall be specified by
@@ -1395,9 +1507,10 @@ under the criteria for delisting, the Exchange may request the concerned corpora
 designated advisor in charge for submission of relevant materials and opinion statements, and
 an on-site investigation, etc.
 
-(4) The  Exchange shall,  after determining  through the Committee whether  delisting criteria
+(4) The  Exchange shall,  after determining  through the Committee whether delisting criteria
 apply  or  whether  an  improvement  period  has  been  granted,  notify  the  concerned  KONEX-
 listed corporation and the designated advisor in charge of such fact without delay. (Amended
+
 on May 15, 2026)
 
 (5)  When  the  improvement  period  granted  pursuant  to  paragraph  (4)  expires,  the  Exchange
@@ -1411,7 +1524,6 @@ before the end of the improvement period. [May 15, 2026]
 
 (7) In addition to the provisions of paragraph (1) through (6), matters necessary regarding the
 standards of listing maintenance review, detailed review methods and procedures, etc., shall
-
 be determined separately by the Exchange. [May 15, 2026]
 
 §30. Appeal against Delisting and Granting of Grace Period for Improvement, etc.
@@ -1439,7 +1551,7 @@ through the deliberation the Committee.
 make  a  final  decision  on  whether  to  delist  through  the  deliberation  of  the  Committee  on
 whether the improvement plan was implemented.
 
-(5) Notwithstanding paragraph  (4), When the  KONEX-listed corporations  fall under  any of
+(5) Notwithstanding paragraph  (4),  When the  KONEX-listed corporations  fall under  any of
 the  following  subparagraphs,  the  Exchange  may  make  final  decision  on  whether  to  delist
 through  the  deliberation  of  the  Committee  even  before  the  improvement  period  expires.
 (Amended on April 17, 2019)
@@ -1458,7 +1570,7 @@ for  the  official  objection  and  the  details  of  the  improvement  plan,  t
 Committee may not take place. [March 8, 2021]
 
 (7) Notwithstanding paragraphs 4 and 5, if a KONEX-listed corporation that has been granted
-an improvement period due to the occurrence of grounds for delisting under [§28(1)7]  falls
+an improvement period due to the occurrence of grounds for delisting under [§28(1)7] falls
 under  a  cause  for  delisting  under  [§28(1)7-2]  (except  in  cases  where  delisting  has  been
 suspended pursuant to [§30-2(1)]), the Exchange shall delist the company without undergoing
 deliberation by the Committee, even during the period of improvement. [May 15, 2026]
@@ -1485,7 +1597,7 @@ the  Debtor  Rehabilitation  and  Bankruptcy  Act,  or  entered  into  an  agree
 implementation of a corporate improvement plan pursuant to the Corporate Restructuring
 Promotion Act; and
 
-3. A written opinion by the auditor stating that a change in the audit opinion is possible
+3. A written opinion by the auditor stating that a change in the audit opinion is  possible
 after  implementing  the  rehabilitation  plan  or  corporate  improvement  plan  under
 subparagraph 2 has been submitted within five (5) days (based on business days) from the
 date on which the company became subject to the causes under [§28(1)7-2(a)].
@@ -1503,13 +1615,12 @@ Rules. [May 15, 2026]
 
 Notwithstanding [§29(5)] and [§30(4)], the Committee may grant an additional improvement
 period  as  prescribed  by  the  Enforcement  Rules.  In  this  case,  the  deliberation  procedure
-
 following the expiration of the granted additional improvement period shall be in accordance
 with the provisions of the respective articles. [May 15, 2026]
 
 §31. Application for Delisting
 
-(1) A KONEX-listed corporation shall, when intending to  delist the  corporation  concerned,
+(1) A KONEX-listed corporation shall, when intending  to  delist  the  corporation concerned,
 submit to the Exchange the application for delisting and attached documents stipulated in the
 
 (2)  A  KONEX-listed  corporation  shall,  when  intending  to  delist  class  shares  issued  by  the
@@ -1544,7 +1655,6 @@ prescribed by the Enforcement Rules.
 §35. No Return of Listing Application and Attached Documents
 
 The  documents  submitted  in  accordance  with  this  Regulation  shall  not  be  returned  to  the
-
 applicant even if the listing has been rejected or the listing application has been withdrawn.
 
 §36. KONEX Market Listing and Disclosure Committee
@@ -1560,7 +1670,7 @@ Disclosure Committee stated in Paragraph (1) shall be separately determined by t
 
 §37. Listing Fees and Annual Dues
 
-(1)    A corporation  intending  to  list the stocks or KONEX-listed corporations shall pay the
+(1)    A corporation  intending  to  list  the stocks or KONEX-listed corporations shall pay the
 listing  fees  and  the  KONEX-listed  corporations  shall  pay  the  annual  dues  as  long  as  their
 stocks  are  listed.  Provided,  that  if  the  Exchange  deems  it  necessary,  the  listing  fees  and
 annual dues may be exempted.
@@ -1610,6 +1720,7 @@ shall be replaced as the auditor's audit report.
 Some of the KOSDAQ Market Listing Regulation shall be amended as follows:
 
 In [§2(2)], “pursuant to Article 9(13)1 of the Act” shall be replaced with “established by the
+
 Exchange pursuant to Article 386 of the Act”;
 
 In  [§2(3)],  “[pursuant  to  §4(1)1-2]  of  the  Business  Regulations”  shall  be  replaced  with
@@ -1651,6 +1762,7 @@ ADDENDUM
 This  Regulation  shall  become  effective  on  June  12,  2015.  Provided  that,  the  amended
 provisions of [§2(12) through (15)], [§3-2], [§13-2], [§15 through 18], [§21], [§25(4)], [§26-2
 through  26-8],  [§28(1)12],  and  [§36(1)]  shall  be  effective  from  the  date  stipulated  in  the
+
 Enforcement Rules in consideration of the period required for computer system development,
 etc.
 
@@ -1787,6 +1899,35 @@ ADDENDUM
 (Regulation No. 2454, July 1, 2026)
 
 This Regulation shall become effective on July 2, 2026.
+
+ADDENDA
+(Regulation No. 2507, September 23, 2026)
+
+§1. Effective Date
+
+This Regulation shall become effective on September 23, 2026.
+
+§2. Applicable Case Concerning Corporation Not Meet Market Capitalization Threshold
+
+Under [§13(2)2] and [§13(11)], the designation as an administrative issue due to insufficient
+market capitalization shall be limited to cases where the date of designation is July 1, 2026, or
+later.
+
+§3. Transitional Provisions
+
+Even in cases where a company listed on the KOSPI market (limited to companies designated
+as  administrative  issues  due  to  failing  to  meet  the  market  capitalization  threshold  under
+[§47(1)9] of the KOSPI Market Listing Regulation after July 1, 2026) or a company listed on
+the KOSDAQ market (limited to companies designated as administrative issues due to failing
+to meet the market capitalization threshold under [§53(1)9] of the KOSDAQ Market Listing
+Regulation  after  July  1,  2026)  has  applied  for  prior  consultation  for  initial  listing  on  the
+KONEX  market  because  a  reason  for  delisting  (limited  to  reasons  under  [§47(1)9]  of  the
+KOSPI Market Listing Regulation or [§53(1)9] of the KOSDAQ Market Listing Regulation)
+has  occur  or  is  likely  to  occur  in  the  relevant  market,  amended  provisions  of  [§2(21)],
+subparagraphs  5  and  6  of  [§3-2],  [§13-2(8),  (10),  (11),  and  (12)],  [§13-3(1)  and  (2)],
+subparagraph 7 of [§14], [§15(2), (4), (5), and (6)], [§16(2) and (4)], [§18(1)], [§21], [§25(4)],
+subparagraph 4 of [§26-2], [§26-3(1)], and [§28(1)15] shall apply. In this case, provisions of
+[§13-2(11)] may not apply.
 
 [Annex] Qualitative Listing Examination Criteria
 

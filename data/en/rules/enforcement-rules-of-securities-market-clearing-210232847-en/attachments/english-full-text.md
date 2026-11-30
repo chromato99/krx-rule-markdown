@@ -7,7 +7,7 @@ Business Regulation
 Formulated on February 27, 2025
 
 Amended on:
-April 17, 2026
+April 17, 2026; September 11, 2026
 
 This  English  version  does  not  warrant  or  assume  any  liability  or  responsibility  for  the
 accuracy,  completeness  or  usefulness  of  any  information  contained  herein.  Only  Korean
@@ -68,7 +68,7 @@ CHAPTER II. CLEARING AND SETTLEMENT IN SECURITIES MARKET
 
 Section 1. General Provisions
 
-§3. Exclusions from Application of  Clearing and  Settlement to Securities  Finance
+§3. Exclusions  from Application of Clearing and Settlement to Securities Finance
 Companies, etc.
 
 (1) “Cases stipulated in the Enforcement Rules” in the proviso to main sentence of [§5(1)]
@@ -89,12 +89,12 @@ compensation fund shall be made by the clearing member who is the counterparty w
 whom  a  delegation  agreement  is  deemed  to  have  been  established  with  the  securities
 finance company in accordance with the latter part of [§5(1)2] of the Regulation.
 
-(2)  In the case where the  Exchange uses the  joint  compensation  fund for the payment
-amount  that  a  securities  finance  company  has  not  made  (hereinafter  referred  to  as
-“unsettled amount” in this article), the joint compensation fund usage amount by clearing
+(2)  In the case where the  Exchange uses the joint  compensation fund for the payment
 
 2
 
+amount  that  a  securities  finance  company  has  not  made  (hereinafter  referred  to  as
+“unsettled amount” in this article), the joint compensation fund usage amount by clearing
 member shall be the amount calculated by proportionally allocating the variable reserve
 for  transactions  financed  by  securities  finance  company  (hereinafter  referred  to  as
 “variable reserve for transactions financed by securities finance company”) accumulated
@@ -138,6 +138,7 @@ settled on the same day as the trade date.
 §6. Notification of Transaction Details of Multilateral Trading Company
 
 Pursuant  to  [§7(2)]  of  the  Regulation,  the  transaction  details  to  be  notified  by  the
+
 multilateral trading company shall be as follows:
 
 1. Name of trading participant;
@@ -183,11 +184,11 @@ quantity and sale amount at the time of selling trade through securities lending
 relevant securities
 
 (c) In the case of purchase to be settled with the cash loan (hereinafter referred to as
-“the buying trade through margin loan”): purchased quantity and amount borrowed
-(referring to the amount obtained by subtracting the amount of the collateral noted
 
 4
 
+“the buying trade through margin loan”): purchased quantity and amount borrowed
+(referring to the amount obtained by subtracting the amount of the collateral noted
 in Article 4-25 of the Regulation on Financial Investment Business, which has been
 appropriated for the purchase amount, from the purchasing amount)
 
@@ -233,10 +234,9 @@ identification number.
 (4) When calculating the amount of settlement payment pursuant to paragraph (2), the
 amount less than KRW 1 shall be discarded.
 
-(5)  Notwithstanding  paragraph  (2),  when  it  is  deemed  necessary,  the  Exchange  may
-
 5
 
+(5)  Notwithstanding  paragraph  (2),  when  it  is  deemed  necessary,  the  Exchange  may
 determine the settlement securities and settlement amount by the method decided for each
 case. In such cases, the matters such as the settlement date may be specified differently.
 
@@ -265,7 +265,7 @@ but less than KRW 10,000 shall be rounded up to KRW 10,000.
 KRW 10 billion:
 
 The amount shall be determined by subtracting the sum of settlement payment noted
-in  subparagraph 1  from  the  total  settlement  payment of the  relevant  issue.  In such
+in  subparagraph 1  from  the total  settlement  payment of the  relevant  issue.  In such
 cases, if the total settlement payment of the relevant issue is multiples of KRW 10
 billion, the settlement payment determined very last shall be deemed to be less than
 KRW 10 billion.
@@ -282,12 +282,13 @@ shall be each of the followings:
 member. In such cases, the quantity resulted from customer account transactions and
 the quantity resulted from self-account transactions shall be separately indicated, and
 the quantity resulted from the customer account transactions noted in subparagraphs 2
-through 4 of [§9(1)] of the Regulation shall be separately indicated into the quantity
-resulted from the trust and the quantity resulted from other than the trust;
 
 6
 
-3. The amount of settlement payment netted  and  finalized  for the  relevant  member.
+through 4 of [§9(1)] of the Regulation shall be separately indicated into the quantity
+resulted from the trust and the quantity resulted from other than the trust;
+
+3. The amount of settlement payment netted  and finalized  for the  relevant  member.
 Provided that, in the case of settlement payments (excluding the settlement payment
 for the net cash settlement issue) subject to netting noted in [§9(1)2] of the Regulation,
 it shall be the settlement payment finalized by netting per issue for the relevant member;
@@ -299,7 +300,7 @@ and
 details obtained after making the correction shall be included: the same hereinafter in this
 Article)  have  been  determined,  the  Exchange  shall  notify  the  relevant  details  to  the
 member  without  delay.  In  such  cases,  apart  from  the  method  noted  in  [§10(3)]  of  the
-Regulation, the Exchange may transmit the settlement details  through the clearing and
+Regulation, the Exchange may transmit the settlement details through the clearing and
 settlement terminal device (referring to the member’s terminal device that is connected
 to the clearing and settlement system of the Exchange with the approval of the Exchange
 for the purpose of accomplishing the tasks related to the clearing and settlement of the
@@ -330,11 +331,10 @@ notified of them by the Exchange.
 
 §11. Request for Change of Settlement Deadline
 
-In cases where the Exchange deems necessary for the market management as a result of
-falling under any of the following subparagraphs, the Exchange may request the Korea
-
 7
 
+In cases where the Exchange deems necessary for the market management as a result of
+falling under any of the following subparagraphs, the Exchange may request the Korea
 Securities Depositary to change the settlement deadline:
 
 1. Case where the trading hours are changed;
@@ -364,7 +364,7 @@ clearing member.
 1. Issues falling under collective investment securities of ETF collective investment
 vehicle;
 
-2. Issues with a higher appraisal value of settlement security required to  be settled
+2. Issues with a higher appraisal  value of settlement security required to  be settled
 through the securities settlement account; and
 
 3. Issues with a higher quantity of settlement security required to be settled through
@@ -379,11 +379,10 @@ clearing member shall be given the priority:
 settlement failure caused by the interrelation of the securities market settlement with
 other settlement outside the securities market: the same hereinafter);
 
-2. Where there is a need for a constituent issue of the index that the relevant security
-tracks for the additional issuance of collective investment security of ETF collective
-
 8
 
+2. Where there is a need for a constituent issue of the index that the relevant security
+tracks for the additional issuance of collective investment security of ETF collective
 investment vehicle;
 
 3.  Where  the  relevant  security  is  needed  to  request  the  redemption  of  collective
@@ -429,11 +428,10 @@ the Regulation shall refer to 14:00 hour on the settlement date.
 (7) “Methods stipulated in the Enforcement Rules” in [§11(2)3(a)] of the Regulation shall
 refer to the method noted in each of the following subparagraphs:
 
-1.  Case  of  an  issue  for  which  all  clearing  members  obliged  to  deliver  have  fully
-delivered the settlement securities into the securities settlement account (hereinafter
-
 9
 
+1.  Case  of  an  issue  for  which  all  clearing  members  obliged  to  deliver  have  fully
+delivered the settlement securities into the securities settlement account (hereinafter
 referred to as the “fully-paid issue”): When the relevant delivery has been completed
 (At 15:30 hour in cases where the delivery has been completed before 15:30 hour on
 the settlement date), the securities of the fully-paid issue is transferred to the security-
@@ -451,7 +449,7 @@ security-receiving clearing member.
 (8) In cases where there are two (2) or more fully-paid issues, the transfer shall be made
 in the order noted in each of the following subparagraphs:
 
-1.  Issues with  a larger appraisal  amount to be settled through securities settlement
+1.  Issues with  a larger appraisal amount to be settled through securities settlement
 account;
 
 2. Issues with a larger quantity to be settled through the securities settlement account;
@@ -479,11 +477,11 @@ settlement account;
 member has delivered into the securities settlement account;
 
 3.  As  a  fixed  ratio  of  contribution  that  the  relevant  member  made  to  the  joint
-compensation  fund  and  the  collateral  that  the  relevant  member  deposited  with  the
-Exchange  for  the  efficient  settlement  (referred  to  the  “collateral  for  settlement
 
 10
 
+compensation  fund  and  the  collateral  that  the  relevant  member  deposited  with  the
+Exchange  for  the  efficient  settlement  (referred  to  the  “collateral  for  settlement
 expediency” hereinafter in this Article), the amount that the Exchange notified to the
 KSD in advance;
 
@@ -580,8 +578,6 @@ prescribed in Article 26(1)2 of the same Regulations;
 2. Case where it fails to meet the credit rating requirement noted in paragraph (2)3;
 
 3.  Case  where,  pursuant  to  Article  34  through  Article  36  of  the  Regulations  on
-the  Financial  Services  Commission  has
-Supervision  of  Banking  Business,
 
 12
 
@@ -589,10 +585,12 @@ the  management
 
 improvement,
 
-requested
-
+the  Financial  Services  Commission  has
 the  management
 
+requested
+
+Supervision  of  Banking  Business,
 recommended
 improvement or ordered the management improvement; or
 
@@ -640,10 +638,10 @@ security to the Bank of Korea.
 
 (4) Once the security has been transferred according to paragraph (3) and the repurchase
 fund for transferred securities is received the Exchange finances the repurchase fund by
-way of paying the settlement payment to the security-delivering clearing member with
 
 13
 
+way of paying the settlement payment to the security-delivering clearing member with
 the repurchase fund received.
 
 (5) When the repurchase fund was financed pursuant to paragraph (4), the Exchange shall
@@ -736,10 +734,9 @@ obtained by adding the sum of the net exposures for individual Repo agreement no
 in [§19(2)] of one party to the trade agreement to the sum of the amounts not returned
 among interest, etc. (hereinafter referred to as “profit”) noted in [§16] of the Regulation.
 
-2.  In  the  case  of  the  counterparty  of  trade  agreement:  An  amount  calculated  by
-
 15
 
+2.  In  the  case  of  the  counterparty  of  trade  agreement:  An  amount  calculated  by
 subtracting the sum of net balance of additional margin noted in [§20(2)] from the total
 amount obtained by adding the sum of the net exposures for individual Repo agreement
 noted in [§19(2)] of one party to the trade agreement to the sum of the amounts not
@@ -807,7 +804,7 @@ returned.
 
 Section 3. Special Cases of Securities Settlement
 
-§24. Range of Issues  Settled  on Record Date and Securities Precluded  from Non-
+§24. Range of Issues  Settled  on Record Date  and Securities Precluded from Non-
 delivery
 
 (1) The issue settled on the record date noted in [§19(1)3] of the Regulation shall refer to
@@ -815,7 +812,7 @@ an issue that is settled on the date falling under any of the following subparag
 relevant date is a market holiday, it shall be the immediately preceding trading day):
 
 1.  The  day  before  the  record  date  for  determining  the  shareholders  eligible  for
-exercising  the rights  to  dividend, etc., or the cut-off date for changing shareholder
+exercising the rights  to  dividend, etc., or the cut-off date for changing  shareholder
 names in the shareholder register; and
 
 2. In cases where the number of shares held by shareholders changes for such reasons
@@ -869,7 +866,7 @@ settlement date.
 
 §26. Calculation Methods of Deferred Settlement Payment, etc.
 
-(1) Pursuant to [§21(2)] of the Regulation, the amount of deferred settlement payment
+(1) Pursuant to [§21(2)] of the Regulation, the amount  of deferred settlement payment
 shall be the amount determined by multiplying the quantity  per issue that  the clearing
 member has not delivered to or received from the Exchange by the settlement deadline
 by the closing price (it shall be the base price if there is no closing price on the settlement
@@ -882,9 +879,10 @@ Bank of Korea) by 17:00 hour (in case of changing the settlement deadline, the t
 separately  by  the  Exchange  shall  be  used,  taking  into  account  the  changed  settlement
 deadline:  the  same  hereinafter  in  this  Article),  and  the  Exchange  shall  handover  the
 deferred settlement payment to the clearing member to who it is due after 17:00 hour. In
-such cases, [§12(4)] of the Regulation shall apply mutatis mutandis thereto.
 
 18
+
+such cases, [§12(4)] of the Regulation shall apply mutatis mutandis thereto.
 
 §27. Buy-in and Delivery by Exchange of Undelivered Stocks, etc.
 
@@ -897,8 +895,7 @@ date” in this Article) of the third day counting from the settlement date. In 
 the elapsed days shall be counted from the trading day; and
 
 2. The issue settled on record date or cut-off date that the clearing member has not
-delivered by fifty (50) minutes before the closing time of after-hours session on the
-settlement date.
+delivered by 17:10 on the settlement date. (Amended on September 11, 2026)
 
 (2) “Method stipulated in the Enforcement Rules” in [§22(2)1] of the Regulation shall
 refer to the method under each of the following subparagraphs:
@@ -913,8 +910,9 @@ minutes before the market closing on the purchase and delivery date and (ii) the
 quantity equivalent to 25% of average daily trading volume for one (1) month
 retroactive from the day before the purchase and delivery date.
 
-(b) Case of an issue falling under paragraph (1)2: the quantity not delivered by fifty
-(50) minutes before the closing time of off-hours session on the settlement date.
+(b) Case  of  an  issue  falling  under  paragraph  (1)2:  the  quantity  not  delivered  by
+
+17:10 on the settlement date. (Amended on September 11, 2026)
 
 2. The quotation shall be placed at the price noted in paragraph (4)3(b) for each of
 customer account transaction and self-account transaction per non-delivery period for
@@ -946,11 +944,11 @@ trading);
 
 2. The ask quotation shall be placed during the time under each of the following items:
 
-(a)  Case of an issue falling under paragraph (1)1:  For  ten (10) minutes counting
+(a) Case of an issue falling under paragraph (1)1:  For ten (10) minutes counting
 from five (5) minutes after the market closing time: and
 
 (b) Case of an issue falling under paragraph (1)2: For ten (10) minutes counting
-from ten (10) minutes before the closing time of the off-hours session.
+from 17:50. (Amended on September 11, 2026)
 
 3. The ask quotation shall be place at a price designated within the range of item (a)
 and item (b):
@@ -1069,7 +1067,7 @@ mutandis thereto, respectively, before the settlement deadline of the day.
 balance of additional margin, and income to the buyer and the seller, respectively, after
 the settlement deadline of the day.
 
-(2) In cases where the buyer is unable to file the request pursuant to paragraph (1) by
+(2) In cases where the buyer is unable to file the request  pursuant to paragraph (1) by
 13:30 of the day, the request may be filed by 13:30 of the next trading day.
 
 (3) The appraisal amount of the exchange bonds noted in [§24(2)] of the Regulation shall
@@ -1129,7 +1127,7 @@ the original issue on the trading day;
 for debt securities); and
 
 3. The amount obtained by multiplying the quantity not settled by the closing price of
-the original issue on the date of cash payment (in cases where the  delivery is made
+the original issue on the date of cash payment (in cases where the delivery is made
 before  the  determination  of  the  closing  price  of  the  day,  the  closing  price  of  the
 previous day shall be used; the same hereinafter in this Article).
 
@@ -1262,7 +1260,7 @@ rate determined and published on the member margin calculation date.
 (4) Notwithstanding paragraphs  (1) through (3),  in  cases where the collateral  value of
 foreign currency changes, a restriction is placed on the exchange of foreign currency or
 it is deemed necessary for the market management, the Exchange may limit the types of
-foreign currencies  accepted, change the basic market price and assessment rate, or the
+foreign currencies accepted, change the basic market price and assessment rate, or the
 valuation method.
 
 (5) The Exchange shall, after having calculated the evaluated prices of foreign currencies,
@@ -1431,7 +1429,7 @@ Substitute Securities, etc.
 as member margin fall under any of the following subparagraphs, the Exchange shall not
 recognize the validity of the relevant substitute securities.
 
-1. For the  listed stocks,  DRs  of foreign  stocks, and  collective investment securities of
+1. For the listed stocks,  DRs  of foreign  stocks, and  collective investment securities of
 business development collective investment vehicle : Cases that fall under any of the
 following items: [Amended on April 17, 2026]
 
@@ -1467,7 +1465,7 @@ classification falls under the stock group (derivative type).
 30
 
 of paragraph (1) (hereinafter referred to as the “eligibility assessment”) and the timing for
-denying  the validity of a substitute security  according  to  the  assessment results are as
+denying  the validity of a substitute security  according to  the  assessment results are as
 follows:
 
 1.  For  substitute  securities  falling  under  subparagraph  1  of  paragraph  (1):  The
@@ -1566,7 +1564,7 @@ listed beneficiary certificates: The amount equivalent to 10/100 of the amount o
 32
 
 by multiplying the base prices noted in [§30(1)1 and 5] of the Enforcement Rules of
-the KOSPI Market Business Regulation  as of the calculation date by the number of
+the KOSPI Market Business Regulation as of the calculation date by the number of
 listed stocks.
 
 (2)  The  deposit  limits  per  issue  of  substitute  securities  under  paragraph  (1)  shall  be
@@ -1603,7 +1601,7 @@ special  purpose  bond  group  as  classified  in  [Annex  3],  from  among  lis
 securities; and
 
 (b)  Securities  falling  under  the  government  bond  group  or  special  purpose  bond
-group as classified in  [Annex  4], from among  collective investment  securities of
+group as classified in  [Annex 4], from among  collective investment  securities of
 ETF investment companies.
 
 3. Corporate bond group; Substitute securities falling under any of the following items:
@@ -1703,7 +1701,7 @@ terms to maturities, etc.
 
 (4) The assessment rates under paragraphs (2) and (3) shall be calculated at the end of
 each quarter and applied during the quarter following the quarter in which the calculation
-date falls. Provided that, the assessment rates of the securities falling  under paragraph
+date falls. Provided that, the assessment  rates of the securities falling  under paragraph
 (3)2 shall be calculated every trading day and applied on the next trading day.
 
 35
@@ -1917,7 +1915,7 @@ the issues under paragraph (1)1: The assessment rates under [§50(3)2]; and
 3.  For  cases  in  subparagraphs  2  through  4  of  paragraph  (1):  The  assessment  rate
 pursuant to [§53(2)].
 
-(4) The Exchange may, when it deems necessary for the market management,  such as
+(4) The Exchange may, when it deems necessary for the market management, such as
 changes in market conditions or collateral value of the substitute securities, change the
 calculation methods of substitute prices, base market prices, assessment rates, etc.
 
@@ -1930,9 +1928,9 @@ the date when trades resume.) for applying the substitute price and determining 
 price of substitute securities.
 
 (6)  Notwithstanding  paragraph  (3),  [§50(2)  and  (3)],  [§53(2)]  and  [§54(4)],  when
-collecting a good faith deposit  from  a customer, if a member  deems it necessary after
+collecting a good faith deposit  from  a customer, if a member deems  it necessary after
 considering  the  value  of  collateral  and  cashability,  etc.  of  substitute  securities,  the
-member may change  and apply the assessment rates of substitute securities within the
+member may change  and apply  the assessment rates of substitute securities within the
 assessment rates stipulated in the same provisions. (Amended on April 17, 2026)
 
 §57. Substitute Prices of Beneficiary Certificates Noted in Article 189 of the Act, etc.
@@ -2000,7 +1998,7 @@ participant, and expected loss amount;
 
 2. In case of a failure in the trading system of a multilateral trading company: Facts and
 
-time of system failure, and matters related to suspension and resumption of trading;
+time of system failure, and matters related to suspension and  resumption of trading;
 
 and
 
@@ -2016,7 +2014,7 @@ settlement;
 
 2. Management and operation of financial resources for settlement such as margin, joint
 
-compensation  fund,  and  settlement  reserve  stipulated in  [§54(1)4] of the Articles of
+compensation fund,  and  settlement  reserve stipulated in  [§54(1)4] of the Articles of
 
 Incorporation (hereinafter referred to as “settlement reserve”)
 
@@ -2079,7 +2077,7 @@ or banks;
 
 5. Any other financial resources for settlement that the Exchange deems them necessary.
 
-(2) The financial  resources  for settlement  shall be used as stipulated by the Exchange
+(2) The financial  resources for settlement  shall be used as stipulated by the Exchange
 separately  in  consideration  of  such  factors  as  cashability,  promptness  or the  timing  of
 fulfilling settlement obligations.
 
@@ -2185,7 +2183,7 @@ subparagraphs:
 1. In the case of paragraph (2)1: The amount obtained by subtracting the sum of late
 settlement fee to pay during the period from the first day of the month to the last day
 of the month from the sum of late settlement fee to receive shall be paid by the 10th
-day of the next  month (it  shall be  the previous trading  day if the relevant day is  a
+day of the next  month (it  shall be the previous trading  day if the relevant day is  a
 market holiday). In such cases, the Exchange shall handover the late settlement fee
 
 45
@@ -2208,7 +2206,7 @@ following the deadline.
 §63. Settlement Support by Employee of the Exchange
 
 (1) Pursuant to [§39(8)] of the Regulation, the employee of the Exchange, who is posted
-to  support the clearing  and  settlement  operation  of the clearing member  who failed to
+to  support the clearing  and settlement  operation  of the clearing member  who failed to
 fulfill  the  settlement  obligation,  shall  present  the  instruction  to  support  the  settlement
 operation to the relevant clearing member.
 
@@ -2241,8 +2239,6 @@ Public opinion gathering pursuant to [§42] of the Regulation shall be governed 
 provisions of [§5] of the Internal Regulations Management Regulation and [§6] of the
 Regulations Management Regulation.
 
-47
-
 ADDENDA
 (Regulation No. 2297 / February 27, 2025)
 
@@ -2258,6 +2254,9 @@ revised as follows:
 Articles 91 through 96 shall be deleted, respectively.
 Chapter 5 (Articles 99-12 through 101-18) shall be deleted.
 Article 111-2(3) shall be deleted.
+
+47
+
 Article 112-2 through 121 shall be deleted, respectively.
 Annex 5 through Annex 10 and Annex Form No.14 through Annex Form No. 18 shall be
 deleted, respectively.
@@ -2288,13 +2287,15 @@ This Regulation shall become effective on April 27, 2026.
 §2. Effective Date of the Securities Market Clearing and Settlement Business Regulations
 
 “The  date  determined  by  the  Enforcement  Rules”  in  the  Addendum  of  the  Securities
-
-48
-
 Market Clearing and Settlement Business Regulations, Regulation No. 2418, amended on
 March 4, 2026 shall refer to April 27, 2026.
 
-49
+ADDENDA
+(Regulation No. 2502 / September 11, 2026)
+
+This Regulation shall become effective on September 14, 2026.
+
+48
 
 [Annex 1] Guidelines for Calculation of Member Margins and Margin Rates
 (Amended on April 17, 2026)
@@ -2308,6 +2309,9 @@ margins) and Margin Rates
 Member margins shall be calculated by aggregating the margin amounts produced by a
 member’s self-account group and customer account group, respectively, and the margin
 amount of each (self and customer) account group shall be calculated by aggregating the
+
+49
+
 net  exposure  margins  and  variable  margins.  Provided  that,  in  cases  where  the  margin
 amount is negative, the amount shall be counted as zero (‘0’) and the member margin of
 a  customer  account  group  shall  be  the  amount  adjusted  (hereinafter  referred  to  as
@@ -2342,8 +2346,6 @@ securities market  end  for each of  self-account group and customer  account  g
 member  by  the  net  purchase  and  the  net  sale  (hereinafter  referred  to  as  “net  exposure
 margins for net purchase” and “net exposure margins for net sale”, respectively)
 
-50
-
 Net Exposure Margin = Max{Net exposure margin for net purchase, net exposure margin for net
 sale}
 
@@ -2357,9 +2359,12 @@ issue.
 
 (a) Net exposure margin per issue
 
-Net  exposure margin  per issue shall be an  amount obtained by deriving  the absolute
+Net  exposure margin  per issue shall be  an amount  obtained by deriving  the absolute
 value of the quantity of net purchase or net sale (hereinafter referred to as “net remaining
 quantity per issue”) remaining after offsetting the aggregate quantity of purchase and
+
+50
+
 sale per issue, multiplied by “the closing price of the relevant trading day” under [§34]
 (hereinafter referred to as” member margin base price”) and the margin rate per issue.
 
@@ -2391,11 +2396,9 @@ margin base price × Margin rate
 per  issue  of  the  previous  day  -  ∑  Sales  quantities  per  issue  of  the  previous  day)  +
 (∑Purchase quantities per issue of the day- ∑ Sales quantities per issue of the day)
 
-51
-
 3. Variable Margins
 
-Variable margin is an amount equivalent to the loss or gain incurred at the time  when
+Variable margin is an amount equivalent to the loss or gain incurred at the time when
 trading hours in the securities market end (in the case of variable margin for calculation
 of intraday member margins, it shall the time of calculating intraday member margins)
 according to the changes in the price or value of securities after trading. The amount of
@@ -2406,6 +2409,8 @@ of the self-account group and the customer account group of a member.
 Variable Margin = ∑Variable margins per issue
 
 (a) Variable margin per issue
+
+51
 
 Variable margin per issue shall be an amount obtained by multiplying the net remaining
 quantity per issue by the price resulting from subtracting the execution price (it shall be
@@ -2438,9 +2443,6 @@ previous day’s execution price) × (-1)} + {Net remaining quantity per issue o
 (Intraday member margin base price per issue – The day’s execution price) × (-1)}
 
 * The execution price is calculated by dividing the total trading value of an issue executed in
-
-52
-
 the regular and off-hours sessions by the total trading volume, and numbers below KRW
 1 shall be discarded.
 
@@ -2457,10 +2459,9 @@ The Exchange shall separately  set  the margin  rates for the trading  of a  sec
 securities market, based on the rates of volatility in the price of the security, the sector
 
 index to which the relevant security belongs or the indices that can represent the price of
-
 all securities listed on the stock market.
 
-53
+52
 
 [Annex 2] Calculation Methods of Disposal Period and Proportions of Trade Execution
 Days for Stocks Listed on Stock Marke, Etc.
@@ -2477,6 +2478,9 @@ trading value (excluding trading at multilateral trading companies) per issue an
 of  days  with  trades  executed,  etc.  of  the  regular  session  trading  days  (excluding  trade
 suspension days; hereinafter referred to as the “assessment period”) of the KOSPI market,
 KOSDAQ market and KONEX market for the latest one-year period, counting from the
+
+53
+
 date of calculation.
 
 1. Calculation Method of Disposal Period
@@ -2969,7 +2973,7 @@ interval set by the combination of the liquidity grade and the yield grade of th
 
 60
 
-issue.  Provided that, for  the ETFs or ETNs classified as  ‘Stock Group (Derivative-
+issue. Provided that, for  the ETFs or ETNs classified as  ‘Stock Group (Derivative-
 type)’  under  [Annex  4],  assessment  rates  shall  be  calculated  after  deducting  10%
 points from their respective assessment rates.
 
@@ -2978,7 +2982,7 @@ sorting  the  average  daily  trading  value  during  the  assessment  period  o
 issues  which  are  classified  into  ‘eligible’  and  ‘ineligible’  according  to  the  result  of
 eligibility assessment under [§45], in  descending order,  and aligning  the  ineligible
 securities after the eligible securities. In such cases, the grades of the ETFs and ETNs
-classified as ‘Stock  Group’ (including  Derivative-types) under [Annex  4] shall be
+classified as ‘Stock  Group’ (including  Derivative-types) under [Annex 4] shall be
 upgraded by 2 grades from the initially assigned ones.
 
 b) Yield grade: Yield grades are assigned in the order of 1st grade to 6th grade, after
@@ -3013,7 +3017,7 @@ of each issue to the assessment rate calculation intervals.
 
 (i) Assessment rate of each calculation interval: The assessment rate of each calculation
 interval shall be set by assigning a difference of 1% point to 4% points between each
-grade, after dividing  debt  securities into 6 intervals  by type of issuer (for the issuers
+grade, after dividing  debt  securities into  6 intervals  by type of issuer (for the issuers
 other than those under the government bond group and municipal bond group, additional
 5 intervals shall be established according to their credit ratings) and 5 intervals by terms
 to maturity, based on the rate (hereinafter referred to as the “base rate”) corresponding
@@ -3348,7 +3352,7 @@ term to maturity, etc. Provided that, in the case of securities that are not sub
 rating, the credit rating of the debt securities of which issuer type falls under the special
 purpose bond group and the debt securities fall under subparagraphs 3, 4, and 4-2 of [§85]
 of the KOSPI Market Listing Regulation shall be ‘BBB+’, and the calculation intervals
-for the ETFs  and ETNs  whose type of index  underlying  asset is  ‘Bond  Type’  and  the
+for the ETFs  and ETNs  whose type of index underlying asset is  ‘Bond  Type’  and  the
 listed beneficial certificates whose type of underlying asset is ‘Bond Type’ under [Annex
 4] shall be set as follows:
 
@@ -3611,7 +3615,7 @@ to the foreign currency amount.
 5. The account information for deposit request shall be the bank account number under the Korea
 Exchange, and for withdrawal request it should be the bank account under the member’s name.
 6. Clearing members may include in their own assets an amount equivalent to non-clearing 5mber
-margins requirement among the assets deposited by a non-clearing member as non-clearing
+margins requirement among  the assets deposited by a non-clearing member as non-clearing
 member margin and pay it.
 
 68

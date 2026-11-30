@@ -8,7 +8,7 @@ import shutil
 import sys
 import tempfile
 
-from .collector import Client, guess_mime_type
+from .collector import Client, RuleRevisionError, guess_mime_type
 from .converters.core import convert_attachment
 from .assets import preserve_hwp_attachment_assets, preserve_inline_document_assets
 from .contracts import (
@@ -36,7 +36,7 @@ from .repository import (
     publish_staged_corpus,
     write_run_report,
 )
-from .validate import validate_data
+from .validate import validate_corpus_path, validate_data
 
 
 LANGUAGE_ALL = "all"
@@ -104,6 +104,10 @@ def sync_rules(
             staging = None
             final_result = 0
             return 0
+        except RuleRevisionError as exc:
+            run_error = str(exc)
+            print(f"error: refusing to publish unverified rule: {exc}", file=sys.stderr)
+            return 1
         except Exception as exc:
             run_error = f"{type(exc).__name__}: {exc}"
             raise
@@ -210,15 +214,22 @@ class SyncRunner:
         try:
             doc = self.client.fetch_document(item)
         except Exception as exc:  # noqa: BLE001 - keep long syncs moving.
-            print(f"warning: document fetch failed for {item.id}: {exc}", file=sys.stderr)
+            message = str(exc)
+            if item.document_type == DOCUMENT_RULE and not isinstance(exc, RuleRevisionError):
+                message = f"book {first_document_id(item)}: could not verify listed history {item.state_history_id!r}: {exc}"
+            print(f"warning: document fetch failed for {item.id}: {message}", file=sys.stderr)
             self.run_provenance.append(
                 {
                     "document_id": first_document_id(item),
                     "outcome": "failed",
                     "failed_at": now_utc(),
-                    "error": str(exc),
+                    "error": message,
                 }
             )
+            if isinstance(exc, RuleRevisionError):
+                raise
+            if item.document_type == DOCUMENT_RULE:
+                raise RuleRevisionError(message) from exc
             return None
         doc.language = LANGUAGE_KO
         self.run_provenance.append(
@@ -343,7 +354,16 @@ class SyncRunner:
             doc,
             getattr(self.client, "download_inline_asset", None),
         )
-        if reusable_document(previous, doc):
+        if previous is not None and reusable_document(previous, doc) and (not doc.source_request or previous.source_request_path):
+            if doc.source_request.get("listed_statehistoryid"):
+                # Identical body bytes do not imply the same revision or view selector.
+                request_path, errors = validate_corpus_path(
+                    self.data_dir, document_bundle_dir(self.data_dir, doc),
+                    previous.source_request_path, f"{doc.id}: source_request_path",
+                )
+                if request_path is None or errors:
+                    raise ValueError("; ".join(errors))
+                atomic_write_json(request_path, doc.source_request)
             doc = copy.deepcopy(previous)
         else:
             write_source_provenance(self.data_dir, doc)
