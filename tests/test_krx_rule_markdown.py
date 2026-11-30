@@ -384,8 +384,13 @@ document_type: rule
 
     def test_extract_state_history_id_for_english_download(self) -> None:
         html = """
+<script>
 obj.put("statehistoryid","210016751");
-$(".goRdoc").click(function(){});
+$(".goRdoc").click(function(){
+  $.ajax({type: "POST", url: "/web/regulation/downloadRuleFile.do",
+          data: {bookid: "210016700", statehistoryid: "210016751", filecd: this.name}});
+});
+</script>
 """
         self.assertEqual(extract_state_history_id(html), "210016751")
 

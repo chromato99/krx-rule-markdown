@@ -3,17 +3,17 @@ schema_version: 2
 id: "330022381"
 title: "KRX금시장 참가계약서"
 source_url: "https://rule.krx.co.kr/out/regulation/regulationViewPop.do"
-collected_at: "2026-11-30T07:48:10.783655Z"
-content_hash: "a5cd5381dd910fa37371999c17af53e69d7b060e72ebcdfb0de89ce3f9e73f39"
-body_hash: "cb11d48108a7c6be78e3826589f6480165ed2f0495ccb624cf9e8e3606248f27"
+collected_at: "2026-11-30T12:28:48.569138Z"
+content_hash: "e3b9aeb372f0a641016e12e3a994dae1fd4942ff8b08d2c42eb7d6573c440f39"
+body_hash: "5e259d4ebed06753ec6ccb2a63bf8bb71bbf659a8cffb20880feaec2d112e7d3"
 document_type: "rule"
 language: "ko"
 conversion_status: "converted"
 searchable: true
 category: "업무규정 / 일반상품시장규정"
 effective_date: "2026-12-14"
-published_date: "2014-03-11"
-source_content_hash: "b57c93ca8e2e89428365a6b4e6f42ecde7c149a806f587d7a5b753fbcd29c73d"
+published_date: "2026-10-26"
+source_content_hash: "53e6f511ffad09cd5b02ae30e2e0076c9c028dc8a1704f3ab8b5f45aa903b88c"
 source_content_path: "ko/rules/krx금시장-참가계약서-330022381/raw/source.html"
 source_request_path: "ko/rules/krx금시장-참가계약서-330022381/raw/request.json"
 converter_version: "2"
@@ -33,7 +33,7 @@ preservation_status: "preserved"
 
 4. "실물사업자"란 금, 은, 백금 등 귀금속의 매매, 중개·주선 또는 대리, 생산 또는 가공, 수입, 그 밖에 이와 유사한 행위를 업으로 하는 자를 말한다.
 
-5. "호가입력프로그램"이란 실물사업자인 자기매매회원이 매매거래를 위한 호가입력·정정·취소, 매매체결내역·결제내역·시세·통지사항의 확인 그 밖에 매매거래와 관련한 사항을 처리할 수 있도록 거래소일반상품시스템에 접속하는 프로그램을 말한다.
+5. "호가입력프로그램"이란 자기매매회원이 매매거래를 위한 호가입력·정정·취소, 매매체결내역·결제내역·시세·통지사항의 확인 그 밖에 매매거래와 관련한 사항을 처리할 수 있도록 거래소일반상품시스템에 접속하는 프로그램을 말한다. <개정 2026. 10. 26.>
 
 6. "보관기관"이란 금지금의 임치, 보관, 반환·인출과 시장에서의 매매거래에 따른 결제업무를 수행하는 자를 말한다.
 
@@ -75,7 +75,7 @@ preservation_status: "preserved"
 
 4. 통계작성, 학술연구 또는 시장 조사를 위하여 필요한 경우로서 특정 회원을 식별할 수 없는 형태로 제공하는 경우
 
-**제8조(호가입력프로그램의 제공 등)**① 거래소는 자기매매만 하는 실물사업자 회원에게 시장에서의 매매거래 참여에 필요한 전산시스템("호가입력프로그램"을 포함한다)을 제공할 수 있다.
+**제8조(호가입력프로그램의 제공 등)**① 거래소는 자기매매만 하는 회원에게  시장에서의 매매거래 참여에 필요한 전산시스템("호가입력프로그램"을 포함한다)을 제공할 수 있다. <개정 2026. 10. 26.>
 
 ② 회원이 거래소가 제공하는 제1항의 전산시스템을 이용하는 경우에는 그 이용료를 거래소에 납부하여야 한다.
 
@@ -200,3 +200,7 @@ preservation_status: "preserved"
 부칙 <제2148호, 2014. 3. 11.>
 
 이 계약서는 2014년 3월 11일부터 시행한다.
+
+부칙 <제2517호, 2026.10.26>
+
+이 계약서는 2026년 12월 14일부터 시행한다.

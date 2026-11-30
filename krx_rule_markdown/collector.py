@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from html.parser import HTMLParser
 from http.cookiejar import CookieJar
 from pathlib import Path
 from urllib import error, parse, request
@@ -31,6 +32,10 @@ MAX_FILE_NAME_BYTES = 180
 MAX_RESPONSE_BYTES = 64 * 1024 * 1024
 
 
+class RuleRevisionError(RuntimeError):
+    """The returned rule cannot be bound to the advertised revision."""
+
+
 class SameHostRedirectHandler(request.HTTPRedirectHandler):
     def __init__(self, allowed_host: str, allowed_scheme: str) -> None:
         self.allowed_host = (allowed_host or "").lower()
@@ -48,6 +53,7 @@ class Client:
         self.base_url = base_url.rstrip("/")
         self.rate_limit = rate_limit
         self.last_request = 0.0
+        self._rule_catalog: dict[str, list[Item]] | None = None
         self.csrf = ""
         self.csrf_header = "X-CSRF-TOKEN"
         base = parse.urlparse(self.base_url)
@@ -64,10 +70,33 @@ class Client:
         self.update_csrf(body)
 
     def current_rule_items(self, limit: int = 0) -> list[Item]:
-        self.ensure_session()
-        items = self.walk_tree("0", [], limit)
-        items.sort(key=lambda item: item.effective_date, reverse=True)
-        return items
+        catalog = self.rule_catalog()
+        return [self.listed_rule(book) for book in list(catalog)[:limit or None]]
+
+    def rule_catalog(self) -> dict[str, list[Item]]:
+        if self._rule_catalog is None:
+            self.ensure_session()
+            try:
+                # A later branch may repeat the book, even for --limit 1.
+                rows = self.walk_tree("0", [], 0)
+            except Exception as exc:
+                raise RuleRevisionError(f"cannot verify current rule listing: {exc}") from exc
+            catalog: dict[str, list[Item]] = {}
+            for row in sorted(rows, key=lambda r: r.effective_date, reverse=True):
+                catalog.setdefault(row.book_id, []).append(row)
+            self._rule_catalog = catalog
+        return self._rule_catalog
+
+    def listed_rule(self, book_id: str) -> Item:
+        rows = self.rule_catalog().get(book_id, [])
+        histories = {row.state_history_id for row in rows}
+        if not rows:
+            raise RuleRevisionError(f"book {book_id}: absent from the current rule listing")
+        if "" in histories:
+            raise RuleRevisionError(f"book {book_id}: missing revision in the current rule listing")
+        if len(histories) != 1:
+            raise RuleRevisionError(f"book {book_id}: conflicting listing revisions: {sorted(histories)}")
+        return rows[0]
 
     def recent_items(self) -> list[Item]:
         self.ensure_session()
@@ -82,23 +111,38 @@ class Client:
 
     def fetch_rule(self, item: Item) -> Document:
         self.ensure_session()
-        response = self.post_form(
-            "/out/regulation/regulationViewPop.do",
-            {
-                "bookid": first_non_empty(item.book_id, item.id),
-                "noformyn": first_non_empty(item.noformyn, "N"),
-                "_csrf": self.csrf,
-            },
-        )
+        endpoint = "/out/regulation/regulationViewPop.do"
+        book_id = first_non_empty(item.book_id, item.id)
+        listed = item
+        if not item.state_history_id:  # Recent and single-ID inputs carry no listing history.
+            listed = self.listed_rule(book_id)
+        params = {"bookid": book_id, "noformyn": first_non_empty(listed.noformyn, "N")}
+        expected = listed.state_history_id
+        response = self.post_form(endpoint, {**params, "_csrf": self.csrf})
         body = response.decode("utf-8", errors="replace")
-        item.state_history_id = first_non_empty(item.state_history_id, extract_state_history_id(body))
-        doc = parse_rule_document(body, item, self.base_url)
+        observed = extract_rule_identity(body)
+        if observed is None or observed != (book_id, expected):
+            # The default popup can silently serve a different book and edition.
+            params["oldyn"] = "N"
+            try:
+                response = self.post_form(endpoint, {**params, "_csrf": self.csrf})
+            except Exception as exc:
+                raise RuleRevisionError(f"book {params['bookid']}: expected history {expected!r}, "
+                                        f"default returned {observed!r}; scheduled lookup failed: {exc}") from exc
+            body = response.decode("utf-8", errors="replace")
+            scheduled = extract_rule_identity(body)
+            if scheduled is None or scheduled != (book_id, expected):
+                raise RuleRevisionError(f"book {params['bookid']}: expected history {expected!r}, "
+                                        f"default returned {observed!r}, scheduled returned {scheduled!r}")
+            observed = scheduled
+        doc = parse_rule_document(body, listed, self.base_url)
+        item.state_history_id = observed[1]  # Used by the subsequent English file lookup.
         doc.source_response_hash = hash_bytes(response)
         doc.source_request = {
-            "endpoint": "/out/regulation/regulationViewPop.do",
-            "bookid": first_non_empty(item.book_id, item.id),
-            "noformyn": first_non_empty(item.noformyn, "N"),
-            "statehistoryid": item.state_history_id,
+            "endpoint": endpoint,
+            **params,
+            "listed_statehistoryid": expected,
+            "statehistoryid": observed[1],
             "source_content_hash": doc.source_content_hash,
         }
         return doc
@@ -202,7 +246,7 @@ class Client:
                         effective_date=normalize_date(str(item.get("startdt", ""))),
                         published_date=normalize_date(str(item.get("promuldt", ""))),
                         document_type=DOCUMENT_RULE,
-                        state_history_id=str(item.get("statehistoryid", "")),
+                        state_history_id=str(item.get("statehistoryid") or ""),
                     )
                 )
                 if limit and len(items) >= limit:
@@ -369,12 +413,86 @@ def parse_rule_document(body: str, item: Item, base_url: str) -> Document:
     return doc
 
 
+# Match the portal's literal file-download request, not an arbitrary occurrence
+# of a history ID. Consume JS comments and strings whole so examples are inert.
+_JS_LITERALS_AND_COMMENTS = re.compile(r'''
+    (?://|<!--|-->)[^\r\n]* | /\* .*? (?:\*/|\Z)
+  | "(?:\\.|[^"\\])*+(?:"|\Z) | '(?:\\.|[^'\\])*+(?:'|\Z) | `(?:\\.|[^`\\])*+(?:`|\Z)
+''', re.VERBOSE | re.DOTALL)
+_RULE_STRING = re.compile(r'[0-9]*|\.goRdoc|POST|/web/regulation/downloadRuleFile\.do|(?i:statehistoryid)')
+
+
+def _mask_rule_script(match: re.Match[str]) -> str:
+    token = match[0]
+    if token[0] in "\"'" and token[-1] == token[0]:
+        value = token[1:-1]
+        return f'"{value}"' if _RULE_STRING.fullmatch(value) else '"?"'
+    return '"?"' if token[0] == '`' else ' '
+
+
+_RULE_SCRIPT = re.compile(r'''
+    (?<![\w$.]) \$\(\s*"\.goRdoc"\s*\)\.click\(\s*function\(\s*\)\s*\{\s*
+    \$\.ajax\(\s*\{\s* type\s*:\s*"POST"\s*,\s*
+    url\s*:\s*"/web/regulation/downloadRuleFile\.do"\s*,\s* data\s*:\s*\{\s*
+    bookid\s*:\s*"(?P<book>[0-9]+)"\s*,\s*statehistoryid\s*:\s*"(?P<history>[0-9]+)"\s*,\s*
+    filecd\s*:\s*this\.name\s*\}
+  | (?<![\w$.]) (?:obj\.put\(\s*"statehistoryid"\s*, | name\s*:\s*"(?i:statehistoryid)"\s*,\s*value\s*: |
+                    statehistoryid\s*:) \s* "(?P<other>[0-9]*|\?)"
+''', re.VERBOSE)
+
+
+class _RuleIdentityParser(HTMLParser):
+    inert_tags = {"template", "noscript", "textarea", "title", "iframe", "xmp", "noembed", "noframes", "plaintext"}
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.inert_depth = 0
+        self.inline_script = False
+        self.identities: set[tuple[str, str]] = set()
+        self.histories: set[str] = set()
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.inert_tags:
+            self.inert_depth += 1
+        elif tag == "script" and not self.inert_depth:
+            # Only the classic inline script used by the popup is evidence.
+            attrs = dict(attrs)
+            script_type = (attrs.get("type") or "").strip().lower()
+            language = (attrs.get("language") or "").strip().lower()
+            self.inline_script = ("src" not in attrs and "nomodule" not in attrs
+                                  and script_type in {"", "text/javascript", "application/javascript"}
+                                  and language in {"", "javascript"})
+
+    def handle_endtag(self, tag):
+        if tag in self.inert_tags and self.inert_depth:
+            self.inert_depth -= 1
+        elif tag == "script":
+            self.inline_script = False
+
+    def handle_data(self, data):
+        if self.inline_script and "statehistoryid" in data.lower():
+            code = _JS_LITERALS_AND_COMMENTS.sub(_mask_rule_script, data)
+            for match in _RULE_SCRIPT.finditer(code):
+                if match["book"] is not None:
+                    self.identities.add((match["book"], match["history"]))
+                elif match["other"] is not None:
+                    self.histories.add(match["other"])
+
+
+def extract_rule_identity(body: str) -> tuple[str, str] | None:
+    parser = _RuleIdentityParser()
+    parser.feed(body)
+    parser.close()
+    if len(parser.identities) == 1:
+        identity, = parser.identities
+        if not parser.histories - {identity[1]}:
+            return identity
+    return None
+
+
 def extract_state_history_id(body: str) -> str:
-    return first_non_empty(
-        first_match(r'obj\.put\(["\']statehistoryid["\']\s*,\s*["\']([^"\']+)["\']', body),
-        first_match(r'name\s*:\s*["\']statehistoryid["\']\s*,\s*value\s*:\s*["\']([^"\']+)["\']', body),
-        first_match(r'statehistoryid\s*:\s*["\']([^"\']+)["\']', body),
-    )
+    identity = extract_rule_identity(body)
+    return identity[1] if identity else ""
 
 
 def parse_notice_document(body: str, item: Item, base_url: str) -> Document:

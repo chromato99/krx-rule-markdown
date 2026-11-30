@@ -1,26 +1,26 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-11-30T08:06:49.949076Z",
+  "generated_at": "2026-11-30T12:46:31.668558Z",
   "summary": {
     "documents": 126,
-    "attachments": 605,
+    "attachments": 606,
     "assets": 13,
     "attachment_status": {
-      "converted": 605
+      "converted": 606
     },
     "attachment_extensions": {
-      "(none)": 39,
+      "(none)": 40,
       ".hwp": 554,
       ".pdf": 12
     },
     "quality_status": {
-      "ok": 601,
+      "ok": 602,
       "warn": 4
     },
     "converted_text_chars": {
-      "count": 605,
+      "count": 606,
       "min": 34,
-      "median": 1258,
+      "median": 1256,
       "max": 180411
     },
     "hwp_equation_source_blocks": 656
@@ -105,7 +105,7 @@
       "document_title": "KRX금시장 운영규정 시행세칙",
       "attachment_id": "330027569-202406250000022380000232001-byl-hwp",
       "attachment_title": "[별표 1] 거래소 및 품질인증기관의 상징 표식<개정 2018.1.15>",
-      "file_name": "KRX금시장 운영규정 시행세칙_29차_거래소및품질인증기관의상징표식.hwp",
+      "file_name": "KRX금시장 운영규정 시행세칙_30차_거래소및품질인증기관의상징표식.hwp",
       "message": "preserved HWP picture content is not text searchable"
     },
     {
@@ -115,7 +115,7 @@
       "document_title": "KRX금시장 운영규정 시행세칙",
       "attachment_id": "330027569-202406250000022380000232001-byl-hwp",
       "attachment_title": "[별표 1] 거래소 및 품질인증기관의 상징 표식<개정 2018.1.15>",
-      "file_name": "KRX금시장 운영규정 시행세칙_29차_거래소및품질인증기관의상징표식.hwp",
+      "file_name": "KRX금시장 운영규정 시행세칙_30차_거래소및품질인증기관의상징표식.hwp",
       "message": "HWP picture content is not text searchable"
     },
     {
@@ -169,7 +169,7 @@
       "document_title": "KRX금시장 운영규정 시행세칙",
       "attachment_id": "330027569-202406250000022380000232011-byl-hwp",
       "attachment_title": "[별지 제6호 서식] 윤리 서약서 <삭제 2020.11.30>",
-      "file_name": "KRX금시장 운영규정 시행세칙_29차_윤리서약서(삭제2020.11.30).hwp",
+      "file_name": "KRX금시장 운영규정 시행세칙_30차_윤리서약서(삭제2020.11.30).hwp",
       "message": "converted text is very short (28 non-space chars)"
     },
     {
@@ -179,7 +179,7 @@
       "document_title": "KRX금시장 운영규정 시행세칙",
       "attachment_id": "330027569-202406250000022380000232012-byl-hwp",
       "attachment_title": "[별지 제7호 서식] 회피신청서 <삭제 2020.11.30>",
-      "file_name": "KRX금시장 운영규정 시행세칙_29차_회피신청서(삭제2020.11.30).hwp",
+      "file_name": "KRX금시장 운영규정 시행세칙_30차_회피신청서(삭제2020.11.30).hwp",
       "message": "converted text is very short (28 non-space chars)"
     },
     {

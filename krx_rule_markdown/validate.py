@@ -47,6 +47,8 @@ SOURCE_REQUEST_KEYS = {
     "bookid",
     "noformyn",
     "statehistoryid",
+    "listed_statehistoryid",
+    "oldyn",
     "BBSID",
     "Menuid",
     "source_content_hash",
@@ -610,6 +612,13 @@ def validate_request_descriptor(path: Path, location: str, doc: Document) -> lis
     elif descriptor_hash != doc.source_content_hash:
         errors.append(f"{location}: request source_content_hash does not match document")
     endpoint = values.get("endpoint", "")
+    if "listed_statehistoryid" in payload or "oldyn" in payload:
+        if (endpoint != "/out/regulation/regulationViewPop.do" or values.get("bookid") != doc.id
+                or not values.get("listed_statehistoryid")
+                or values.get("listed_statehistoryid") != values.get("statehistoryid")):
+            errors.append(f"{location}: rule listing and response revision must match for this book")
+        if "oldyn" in payload and values.get("oldyn") != "N":
+            errors.append(f"{location}: unexpected scheduled rule view selector")
     if endpoint == "/out/regulation/regulationViewPop.do":
         if (
             doc.document_type != "rule"
