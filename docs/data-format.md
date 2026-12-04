@@ -15,6 +15,8 @@ Frontmatter identifies each document by `id`, `title`, `document_type` and `lang
 
 Each attachment belongs to its parent rule or notice. Its `raw_path` and `text_path` are relative to the data root and stay inside that bundle. Documents, attachments and assets share one ID namespace. Current rules retain annexes and forms. The collector skips duplicate full-text attachments (`전문/JUN`) and past revision material such as `개정이유` and `신구조문`. Amendment notices retain their own attachments.
 
+For a Korean rule, `published_date` and `effective_date` are distinct. A date in the verified detail header takes precedence over the catalog. If the portal says `시행예정` and has only the catalog placeholder `9999-12-31`, the bundle omits `effective_date`; the placeholder is not a legal effective date. An English PDF is the file the portal supplies for the selected rule and may not yet include the latest Korean amendment.
+
 ## Release manifest
 
 Before building a search index, validate the [manifest](../data/manifest.json) against every on-disk document and its frontmatter. Schema v2 distinguishes these SHA-256 values.

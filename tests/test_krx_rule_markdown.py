@@ -382,6 +382,42 @@ document_type: rule
         self.assertIn("두 번째 조문입니다.", doc.body)
         self.assertNotIn("닫기", doc.body)
 
+    def test_scheduled_rule_does_not_publish_unknown_effective_date_as_year_9999(self) -> None:
+        item = Item(id="1", title="규정", document_type="rule", effective_date="9999-12-31")
+        for label, expected in [("시행예정", ""), ("2026. 12. 14", "2026-12-14")]:
+            with self.subTest(label=label):
+                body = (f'<p class="jang">[일부개정 2026. 12. 2 규정 제2522호 &lt;시행일 : {label}&gt;]</p>'
+                        '<div id="innerbody">제1조</div>')
+                doc = parse_rule_document(body, item, "https://rule.krx.co.kr")
+                self.assertEqual(doc.effective_date, expected)
+                self.assertEqual(doc.published_date, "2026-12-02")
+
+    def test_unmatched_inline_end_tag_does_not_truncate_rule(self) -> None:
+        html = ('<div id="innerbody"><div><span>제1조</span></span></div>'
+                '<div><a name="bon2"><strong>제2조</strong></a>마지막 조문</div></div>'
+                '<p>화면 닫기</p>')
+        item = Item(id="1", title="규정", document_type="rule")
+        doc = parse_rule_document(html, item, "https://rule.krx.co.kr")
+        self.assertIn('name="bon2"', doc.source_content_html)
+        self.assertIn("마지막 조문", doc.body)
+        self.assertNotIn("화면 닫기", doc.body)
+
+    def test_rule_body_preserves_literal_ampersands_and_entity_spelling(self) -> None:
+        source = '<div id="innerbody">\n가. S&P: A- &amp; B; &unknown; &#65 &#65;</div>'
+        item = Item(id="1", title="규정", document_type="rule")
+        doc = parse_rule_document(source, item, "https://rule.krx.co.kr")
+        self.assertEqual(doc.source_content_html, '가. S&P: A- &amp; B; &unknown; &#65 &#65;')
+        self.assertEqual(doc.body, '가. S&P: A- & B; &unknown; A A')
+
+    def test_rule_keeps_final_text_node_ending_in_an_unterminated_reference(self) -> None:
+        item = Item(id="1", title="규정", document_type="rule")
+        for tail, expected in [('최종 값 &#65', '최종 값 A'), ('최종 등급 S&P', '최종 등급 S&P')]:
+            with self.subTest(tail=tail):
+                source = f'<div id="innerbody"><a name="bon1">제1조</a>{tail}</div>'
+                doc = parse_rule_document(source, item, "https://rule.krx.co.kr")
+                self.assertTrue(doc.source_content_html.endswith(tail))
+                self.assertEqual(doc.body, '제1조' + expected)
+
     def test_extract_state_history_id_for_english_download(self) -> None:
         html = """
 <script>

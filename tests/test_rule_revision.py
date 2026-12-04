@@ -23,7 +23,7 @@ def download_call(history, book="100"):
 
 def page(history, text, book="100"):
     marker = f'<script>{download_call(history, book)}</script>' if history else ""
-    return f'{marker}<div id="innerbody"><p>{text}</p></div>'.encode()
+    return f'{marker}<div id="innerbody"><a name="bon1"><strong>제1조</strong></a><p>{text}</p></div>'.encode()
 
 
 class RuleRevisionTests(unittest.TestCase):
@@ -50,6 +50,18 @@ class RuleRevisionTests(unittest.TestCase):
             doc = self.client.fetch_rule(rule())
         self.assertEqual(post.call_count, 1)
         self.assertNotIn("oldyn", doc.source_request)
+
+    def test_verified_edition_cannot_publish_an_incomplete_body(self):
+        source = page("202", "content").decode()
+        for reason, body in {
+            'missing container': source.replace('id="innerbody"', 'id="other"'),
+            'unclosed container': source.removesuffix('</div>'),
+            'missing article inventory': source.replace('name="bon1"', ''),
+            'lost supplementary article': source + '<a name="buc123">제1조(시행일)</a>',
+        }.items():
+            with (self.subTest(reason=reason), patch.object(self.client, "post_form", return_value=body.encode()),
+                  self.assertRaisesRegex(RuleRevisionError, 'body|article')):
+                self.client.fetch_rule(rule())
 
     def test_only_live_inline_download_metadata_identifies_the_edition(self):
         call = download_call("202")

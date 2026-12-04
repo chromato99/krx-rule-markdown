@@ -136,6 +136,11 @@ class Client:
                                         f"default returned {observed!r}, scheduled returned {scheduled!r}")
             observed = scheduled
         doc = parse_rule_document(body, listed, self.base_url)
+        expected_articles = rule_article_ids(body)
+        stored_articles = rule_article_ids(doc.source_content_html)
+        if not expected_articles or stored_articles != expected_articles:
+            raise RuleRevisionError(f"book {book_id}: article inventory is absent or differs from the full response "
+                                    f"(response {len(expected_articles)}, extracted {len(stored_articles)})")
         item.state_history_id = observed[1]  # Used by the subsequent English file lookup.
         doc.source_response_hash = hash_bytes(response)
         doc.source_request = {
@@ -385,13 +390,37 @@ def parse_recent_items(body: str) -> list[Item]:
     return items
 
 
+class _RuleArticleParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.ids: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            name = dict(attrs).get("name") or ""
+            if re.fullmatch(r"(?:bon|buc)[0-9]+(?:bu[0-9]+)*", name):
+                self.ids.append(name)
+
+
+def rule_article_ids(html: str) -> list[str]:
+    parser = _RuleArticleParser()
+    parser.feed(html)
+    parser.close()
+    return parser.ids
+
+
 def parse_rule_document(body: str, item: Item, base_url: str) -> Document:
     title = strip_tags(first_match(r"<p\b[^>]*class=[\"'][^\"']*\btitle\b[^\"']*[\"'][^>]*>(.*?)</p>", body)) or item.title
     inner = element_by_id(body, "innerbody")
-    source_content = sanitize_source_html(inner or body)
+    if not inner:
+        raise RuleRevisionError(f"book {item.id}: missing, empty or unclosed rule body")
+    source_content = sanitize_source_html(inner)
     body_md = html_to_markdown(source_content, base_url=base_url)
-    jang = strip_tags(first_match(r"<p\b[^>]*class=[\"'][^\"']*\bjang\b[^\"']*[\"'][^>]*>(.*?)</p>", body))
-    effective = first_non_empty(extract_effective_date(jang), item.effective_date)
+    # Strip markup before decoding the portal's literal &lt;시행일 : ...&gt;.
+    header = re.search(r"<p\b[^>]*class=[\"'][^\"']*\bjang\b[^\"']*[\"'][^>]*>(.*?)</p>", body, re.I | re.S)
+    jang = strip_tags(header.group(1)) if header else ""
+    listed_effective = "" if item.effective_date == "9999-12-31" else item.effective_date
+    effective = first_non_empty(extract_effective_date(jang), listed_effective)
     published = first_non_empty(extract_promul_date(jang), item.published_date)
     attachments = parse_rule_attachments(body, item)
     doc = Document(

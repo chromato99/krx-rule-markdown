@@ -3,7 +3,7 @@ schema_version: 2
 id: "330027786"
 title: "파생상품시장 업무규정 시행세칙"
 source_url: "https://rule.krx.co.kr/out/regulation/regulationViewPop.do"
-collected_at: "2026-11-30T12:29:14.300913Z"
+collected_at: "2026-12-04T10:01:37.844235Z"
 content_hash: "bfffa9d3bb6fddf7f02eb20e687b781cdd2e4be0ea6c33d18e8a74070f1181ec"
 body_hash: "c35379dce075063f55b8b0f0842410b9aa0edf8c07a781dc15ac47bdfa770bbe"
 document_type: "rule"
@@ -129,18 +129,18 @@ attachments:
     folder: "ATTACH"
     raw_path: "ko/rules/파생상품시장-업무규정-시행세칙-330027786/raw/별표1의5-주가지수옵션의-행사가격설정구간신설-2026-11-27.hwp"
     text_path: "ko/rules/파생상품시장-업무규정-시행세칙-330027786/attachments/별표1의5-주가지수옵션의-행사가격설정구간신설-2026-11-27.md"
-    content_hash: "413518b6466909a667c80c5841a0905d8c5f4ebaf74c03753f8cea0d82b2842b"
-    raw_file_hash: "413518b6466909a667c80c5841a0905d8c5f4ebaf74c03753f8cea0d82b2842b"
-    converted_text_hash: "139ddfc0f1b0de33b3e2e8df4dd18ba9a2288074461dd5d3ef1a934560701b72"
+    content_hash: "a332510ff1f3a1af2d76b469f1aa94630bb44bee321a738dcedea6e9975657b0"
+    raw_file_hash: "a332510ff1f3a1af2d76b469f1aa94630bb44bee321a738dcedea6e9975657b0"
+    converted_text_hash: "52712af89570d875d00a34f840c7d4b1743ff8f866f03698ccaa3a769a87c2b1"
     converter_version: "2"
     asset_inspection_version: "1"
     preservation_status: "preserved"
     searchable: true
-    size: 23552
+    size: 25088
     quality_status: "ok"
     quality_score: 100
-    converted_text_chars: 211
-    converted_non_space_chars: 164
+    converted_text_chars: 256
+    converted_non_space_chars: 201
     formula_hint_count: 1
   - id: "330027786-202411010000022630000114005-byl-hwp"
     title: "[별표 2] 주식옵션의 행사가격설정구간<신설 2024.4.5>"
