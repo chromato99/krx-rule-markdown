@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2018-01-24",
+  "catalog_startdt": "2018-01-29",
+  "detail_date_header": "[일부개정 2018. 1. 24 규정 제584호 <시행일 : 2018. 1. 29>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847787",
   "noformyn": "N",

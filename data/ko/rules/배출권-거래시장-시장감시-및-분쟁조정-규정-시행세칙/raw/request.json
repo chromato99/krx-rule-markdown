@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2024-10-15",
+  "catalog_startdt": "2024-10-16",
+  "detail_date_header": "[일부개정 2024. 10. 15 규정 제2254호 <시행일 : 2024. 10. 16>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847824",
   "noformyn": "N",

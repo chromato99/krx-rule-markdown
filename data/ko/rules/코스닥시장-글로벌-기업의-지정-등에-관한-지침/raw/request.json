@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-08-21",
+  "catalog_startdt": "2025-08-21",
+  "detail_date_header": "[일부개정 2025. 8. 21 지침 제954호 <시행일 : 2025-08-25>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210102217",
   "noformyn": "N",

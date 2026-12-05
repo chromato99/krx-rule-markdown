@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-01-29",
+  "catalog_startdt": "2026-01-29",
+  "detail_date_header": "[일부개정 2026. 1. 29 규정 제2392호 <시행일 : 2026. 1. 29>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210162282",
   "noformyn": "N",

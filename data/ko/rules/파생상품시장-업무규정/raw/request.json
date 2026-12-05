@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-04-15",
+  "catalog_startdt": "2026-06-29",
+  "detail_date_header": "[일부개정 2026. 4. 15 규정 제2432호 <시행일 : 2026. 6. 29>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210199976",
   "noformyn": "N",

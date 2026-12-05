@@ -1,8 +1,11 @@
 {
+  "catalog_promuldt": "2026-10-02",
+  "catalog_startdt": "2026-10-02",
+  "detail_date_header": "[일부개정 2026. 10. 2 규정 제2513호 <시행일 : 2026. 10. 2>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "330020420",
   "noformyn": "N",
   "listed_statehistoryid": "330020642",
   "statehistoryid": "330020642",
-  "source_content_hash": "6df384264528627185cbd287ef35604360a56544b25c7b41609845f43ad74e3e"
+  "source_content_hash": "21b13201ad83243919e35c7fd97d39f545c9bc53208cb12b72ff98b6400582ce"
 }

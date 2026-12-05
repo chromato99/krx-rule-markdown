@@ -8,7 +8,6 @@ from urllib.parse import urljoin
 
 
 IGNORED_CONTENT_TAGS = {"script", "style"}
-VOID_ELEMENTS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 
 
 @dataclass
@@ -157,6 +156,7 @@ class MarkdownHTMLParser(HTMLParser):
 def html_to_markdown(html: str, base_url: str = "") -> str:
     parser = MarkdownHTMLParser(base_url)
     parser.feed(html)
+    parser.close()
     return parser.markdown()
 
 
@@ -219,13 +219,17 @@ def html_cell_text(text: str) -> str:
 
 
 class ElementContentParser(HTMLParser):
-    def __init__(self, *, element_id: str = "", tag: str = "") -> None:
+    def __init__(self, source: str, *, element_id: str = "", tag: str = "") -> None:
         super().__init__(convert_charrefs=False)
         self.element_id = element_id
         self.tag = tag.lower()
         self.parts: list[str] = []
+        self.root_tag = ""
         self.depth = 0
         self.done = False
+        self.source_lines = source.split("\n")
+        self.feed(source)
+        self.close()
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if self.done:
@@ -235,10 +239,13 @@ class ElementContentParser(HTMLParser):
                 self.element_id
                 and any(name.lower() == "id" and value == self.element_id for name, value in attrs)
             ):
+                self.root_tag = tag
                 self.depth = 1
             return
         self.parts.append(render_start_tag(tag, attrs))
-        if tag.lower() not in VOID_ELEMENTS:
+        # Only another element of the same type can move the root boundary.
+        # Some portal articles contain orphan inline end tags such as </span>.
+        if tag == self.root_tag:
             self.depth += 1
 
     def handle_startendtag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
@@ -248,10 +255,11 @@ class ElementContentParser(HTMLParser):
     def handle_endtag(self, tag: str) -> None:
         if self.depth == 0 or self.done:
             return
-        self.depth -= 1
-        if self.depth == 0:
-            self.done = True
-            return
+        if tag == self.root_tag:
+            self.depth -= 1
+            if self.depth == 0:
+                self.done = True
+                return
         self.parts.append(f"</{tag}>")
 
     def handle_data(self, data: str) -> None:
@@ -259,12 +267,17 @@ class ElementContentParser(HTMLParser):
             self.parts.append(data)
 
     def handle_entityref(self, name: str) -> None:
-        if self.depth > 0 and not self.done:
-            self.parts.append(f"&{name};")
+        self.append_reference(f"&{name}")
 
     def handle_charref(self, name: str) -> None:
+        self.append_reference(f"&#{name}")
+
+    def append_reference(self, reference: str) -> None:
         if self.depth > 0 and not self.done:
-            self.parts.append(f"&#{name};")
+            # HTMLParser strips an optional ';' even for literal text like S&P.
+            line, column = self.getpos()
+            terminated = self.source_lines[line - 1].startswith(";", column + len(reference))
+            self.parts.append(reference + (";" if terminated else ""))
 
     def html(self) -> str:
         return "".join(self.parts).strip()
@@ -281,17 +294,12 @@ def render_start_tag(tag: str, attrs: list[tuple[str, str | None]]) -> str:
 
 
 def element_by_id(html: str, element_id: str) -> str:
-    parser = ElementContentParser(element_id=element_id)
-    parser.feed(html)
-    parser.close()
-    return parser.html()
+    parser = ElementContentParser(html, element_id=element_id)
+    return parser.html() if parser.done else ""
 
 
 def element_by_tag(html: str, tag: str) -> str:
-    parser = ElementContentParser(tag=tag)
-    parser.feed(html)
-    parser.close()
-    return parser.html()
+    return ElementContentParser(html, tag=tag).html()
 
 
 def strip_tags(html: str) -> str:

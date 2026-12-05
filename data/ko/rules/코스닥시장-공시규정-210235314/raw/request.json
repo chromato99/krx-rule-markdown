@@ -1,8 +1,11 @@
 {
+  "catalog_promuldt": "2026-07-31",
+  "catalog_startdt": "2026-08-03",
+  "detail_date_header": "[일부개정 2026. 7. 31 규정 제2480호 <시행일 : 2026. 8. 3>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210235314",
   "noformyn": "N",
   "listed_statehistoryid": "210235942",
   "statehistoryid": "210235942",
-  "source_content_hash": "d4142854ebb775ebd858a91c017bb4d135bba9f2f360ec38b7cd72d0e35ea396"
+  "source_content_hash": "58ef4366f002858ebb16c33b87994ca6b7b660cfb6034f4bec5f8d9ccde1e54b"
 }

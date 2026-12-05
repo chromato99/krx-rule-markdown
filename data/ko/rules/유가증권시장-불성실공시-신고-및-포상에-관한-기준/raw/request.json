@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-05-15",
+  "catalog_startdt": "2025-05-15",
+  "detail_date_header": "[일부개정 2025. 5. 15 규정 제930호 <시행일 : 2025.5.21.>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210069181",
   "noformyn": "N",

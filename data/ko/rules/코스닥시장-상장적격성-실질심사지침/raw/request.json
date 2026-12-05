@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-07-09",
+  "catalog_startdt": "2025-07-09",
+  "detail_date_header": "[일부개정 2025. 7. 9 지침 제941호 <시행일 : 2025-07-10>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210088759",
   "noformyn": "N",

@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2024-07-18",
+  "catalog_startdt": "2024-07-22",
+  "detail_date_header": "[일부개정 2024. 7. 18 규정 제894호 <시행일 : 2024. 7. 22>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847353",
   "noformyn": "N",

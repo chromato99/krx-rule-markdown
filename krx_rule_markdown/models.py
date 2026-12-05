@@ -359,6 +359,8 @@ class Item:
     published_date: str = ""
     effective_date: str = ""
     state_history_id: str = ""
+    catalog_promuldt: str = ""
+    catalog_startdt: str = ""
 
 
 def now_utc() -> str:

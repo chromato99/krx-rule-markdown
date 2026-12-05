@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2023-12-28",
+  "catalog_startdt": "2024-01-01",
+  "detail_date_header": "[일부개정 2023. 12. 28 지침 제864호 <시행일 : 2024. 1. 1>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847342",
   "noformyn": "N",

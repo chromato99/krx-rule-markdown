@@ -3,9 +3,9 @@ schema_version: 2
 id: "330020420"
 title: "유가증권시장 상장규정 시행세칙"
 source_url: "https://rule.krx.co.kr/out/regulation/regulationViewPop.do"
-collected_at: "2026-10-28T13:28:20.855762Z"
-content_hash: "a925e881b7ff3d85076a564922711be5f4ddb76833df9d200ea330beb2ad3fcb"
-body_hash: "44e9faa630a800abcea526dad479a63ebbc9f545ce5eeea43ce94b4630a0fc7a"
+collected_at: "2026-12-01T14:50:58.568229Z"
+content_hash: "d45d5e77bde4e38b92d53e9e292d34a3b137b70db37f55eee05b419bf54bdbf4"
+body_hash: "fff1ac9b60c4ddaa453bee69296ed0c896c03c0400b30a73efd98c09bb8724d5"
 document_type: "rule"
 language: "ko"
 conversion_status: "converted"
@@ -13,7 +13,7 @@ searchable: true
 category: "업무규정 / 유가증권시장규정"
 effective_date: "2026-10-02"
 published_date: "2026-10-02"
-source_content_hash: "6df384264528627185cbd287ef35604360a56544b25c7b41609845f43ad74e3e"
+source_content_hash: "21b13201ad83243919e35c7fd97d39f545c9bc53208cb12b72ff98b6400582ce"
 source_content_path: "ko/rules/유가증권시장-상장규정-시행세칙/raw/source.html"
 source_request_path: "ko/rules/유가증권시장-상장규정-시행세칙/raw/request.json"
 converter_version: "2"
@@ -2901,7 +2901,7 @@ attachments:
 
 2. 외국 신용평가회사의 경우
 
-가. S&P;: A-
+가. S&P: A-
 
 나. Moody's: A3
 

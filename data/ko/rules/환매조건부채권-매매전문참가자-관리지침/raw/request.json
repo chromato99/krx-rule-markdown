@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2019-11-26",
+  "catalog_startdt": "2019-12-02",
+  "detail_date_header": "[제정 2019. 11. 26 지침 제670호 <시행일 : 2019. 12. 2>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847919",
   "noformyn": "N",

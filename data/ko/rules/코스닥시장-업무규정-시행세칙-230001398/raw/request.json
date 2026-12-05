@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-09-10",
+  "catalog_startdt": "2026-09-14",
+  "detail_date_header": "[일부개정 2026. 9. 10 규정 제2500호 <시행일 : 2026. 9. 14>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "230001398",
   "noformyn": "N",

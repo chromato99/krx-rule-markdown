@@ -1,8 +1,11 @@
 {
+  "catalog_promuldt": "2026-09-09",
+  "catalog_startdt": "2026-09-14",
+  "detail_date_header": "[일부개정 2026. 9. 9 규정 제2498호 <시행일 : 2026. 9. 14>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210228704",
   "noformyn": "N",
   "listed_statehistoryid": "330010579",
   "statehistoryid": "330010579",
-  "source_content_hash": "d47d4b8ecba59687bb1ad0e1ca8845da782d83a675e814014772facdb42c8532"
+  "source_content_hash": "6c49fe6480d241da7d9fc443d0b96af79bf6d602001eec2e1249e3a6863fc670"
 }

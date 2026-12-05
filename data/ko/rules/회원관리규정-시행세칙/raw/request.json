@@ -1,8 +1,11 @@
 {
+  "catalog_promuldt": "2026-04-28",
+  "catalog_startdt": "2026-05-04",
+  "detail_date_header": "[일부개정 2026. 4. 28 규정 제2437호 <시행일 : 2026. 5. 4>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210204739",
   "noformyn": "N",
   "listed_statehistoryid": "210205003",
   "statehistoryid": "210205003",
-  "source_content_hash": "6ff6a7c9ce7a1ff0fcdf54ba61963e024d5a0c60faa222917c348948ef5510d0"
+  "source_content_hash": "8748c9158994f44d990b1583dede332b0f931cf2c96cb4e933bb89e4a8c4ac94"
 }

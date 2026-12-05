@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-11-27",
+  "catalog_startdt": "2026-12-07",
+  "detail_date_header": "[일부개정 2026. 11. 27 규정 제2521호 <시행일 : 2026. 12. 7>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "330027786",
   "noformyn": "N",

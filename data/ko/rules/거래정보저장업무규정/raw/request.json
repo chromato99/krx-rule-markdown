@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2021-03-08",
+  "catalog_startdt": "2021-04-01",
+  "detail_date_header": "[제정 2021. 3. 8 규정 제1914호 <시행일 : 2021. 4. 1>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847960",
   "noformyn": "N",

@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2014-05-30",
+  "catalog_startdt": "2014-05-30",
+  "detail_date_header": "[일부개정 2014. 5. 30 규정 제397호 <시행일 : 2014. 5. 30>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204846917",
   "noformyn": "N",

@@ -136,9 +136,17 @@ class Client:
                                         f"default returned {observed!r}, scheduled returned {scheduled!r}")
             observed = scheduled
         doc = parse_rule_document(body, listed, self.base_url)
+        expected_articles, expected_supplements = rule_inventory(body)
+        stored_articles, stored_supplements = rule_inventory(doc.source_content_html)
+        if not expected_articles or stored_articles != expected_articles:
+            raise RuleRevisionError(f"book {book_id}: article inventory is absent or differs from the full response "
+                                    f"(response {len(expected_articles)}, extracted {len(stored_articles)})")
+        if stored_supplements != expected_supplements:
+            raise RuleRevisionError(f"book {book_id}: supplementary headings or clause text differ from the full response")
         item.state_history_id = observed[1]  # Used by the subsequent English file lookup.
         doc.source_response_hash = hash_bytes(response)
         doc.source_request = {
+            **doc.source_request,
             "endpoint": endpoint,
             **params,
             "listed_statehistoryid": expected,
@@ -245,6 +253,8 @@ class Client:
                         noformyn=first_non_empty(str(item.get("noformyn", "")), "N"),
                         effective_date=normalize_date(str(item.get("startdt", ""))),
                         published_date=normalize_date(str(item.get("promuldt", ""))),
+                        catalog_promuldt=str(item.get("promuldt") or ""),
+                        catalog_startdt=str(item.get("startdt") or ""),
                         document_type=DOCUMENT_RULE,
                         state_history_id=str(item.get("statehistoryid") or ""),
                     )
@@ -385,13 +395,63 @@ def parse_recent_items(body: str) -> list[Item]:
     return items
 
 
+class _RuleArticleParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.ids: list[str] = []
+        self.supplements: list[tuple[str, str]] = []
+        self.seen_heading = False
+        self.block_tag = ""
+        self.depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        fields = dict(attrs)
+        if tag == 'p' and 'buchik_title' in (fields.get('class') or '').split():
+            self.seen_heading = True
+            self.block_tag, self.depth = tag, 1
+            self.supplements.append(('heading', ''))
+        elif self.seen_heading and tag == 'div' and fields.get('id') == 'jo':
+            self.block_tag, self.depth = tag, 1
+            self.supplements.append(('clause', ''))
+        elif tag == self.block_tag:
+            self.depth += 1
+        if tag == "a":
+            name = fields.get("name") or ""
+            if re.fullmatch(r"(?:bon|buc)[0-9]+(?:bu[0-9]+)*", name):
+                self.ids.append(name)
+            if self.block_tag == 'p' and name:
+                self.supplements.append(('anchor', name))
+
+    def handle_endtag(self, tag):
+        if tag == self.block_tag:
+            self.depth -= 1
+            if self.depth == 0:
+                self.block_tag = ''
+
+    def handle_data(self, data):
+        if self.block_tag and (text := ' '.join(data.split())) and not self.cdata_elem:
+            self.supplements.append(('text', text))
+
+
+def rule_inventory(html: str) -> tuple[list[str], list[tuple[str, str]]]:
+    parser = _RuleArticleParser()
+    parser.feed(html)
+    parser.close()
+    return parser.ids, parser.supplements
+
+
 def parse_rule_document(body: str, item: Item, base_url: str) -> Document:
     title = strip_tags(first_match(r"<p\b[^>]*class=[\"'][^\"']*\btitle\b[^\"']*[\"'][^>]*>(.*?)</p>", body)) or item.title
     inner = element_by_id(body, "innerbody")
-    source_content = sanitize_source_html(inner or body)
+    if not inner:
+        raise RuleRevisionError(f"book {item.id}: missing, empty or unclosed rule body")
+    source_content = sanitize_source_html(inner)
     body_md = html_to_markdown(source_content, base_url=base_url)
-    jang = strip_tags(first_match(r"<p\b[^>]*class=[\"'][^\"']*\bjang\b[^\"']*[\"'][^>]*>(.*?)</p>", body))
-    effective = first_non_empty(extract_effective_date(jang), item.effective_date)
+    # Strip markup before decoding the portal's literal &lt;시행일 : ...&gt;.
+    header = re.search(r"<p\b[^>]*class=[\"'][^\"']*\bjang\b[^\"']*[\"'][^>]*>(.*?)</p>", body, re.I | re.S)
+    jang = strip_tags(header.group(1)) if header else ""
+    listed_effective = "" if item.effective_date == "9999-12-31" else item.effective_date
+    effective = first_non_empty(extract_effective_date(jang), listed_effective)
     published = first_non_empty(extract_promul_date(jang), item.published_date)
     attachments = parse_rule_attachments(body, item)
     doc = Document(
@@ -401,6 +461,9 @@ def parse_rule_document(body: str, item: Item, base_url: str) -> Document:
         source_url=base_url + "/out/regulation/regulationViewPop.do",
         effective_date=effective,
         published_date=published,
+        source_request={k: v for k, v in (("catalog_promuldt", item.catalog_promuldt),
+                                          ("catalog_startdt", item.catalog_startdt),
+                                          ("detail_date_header", jang)) if v},
         collected_at=now_utc(),
         attachments=attachments,
         document_type=DOCUMENT_RULE,
@@ -692,7 +755,8 @@ def extract_effective_date(text: str) -> str:
 
 
 def extract_promul_date(text: str) -> str:
-    return normalize_date(first_match(r"([0-9]{4}\s*[.\-/]\s*[0-9]{1,2}\s*[.\-/]\s*[0-9]{1,2})", text))
+    return normalize_date(first_match(r"(?:공포일?|제정|개정|폐지)\s*[:：]?\s*"
+                                      r"([0-9]{4}\s*[.\-/]\s*[0-9]{1,2}\s*[.\-/]\s*[0-9]{1,2})", text))
 
 
 def parse_js_args(call: str) -> list[str]:

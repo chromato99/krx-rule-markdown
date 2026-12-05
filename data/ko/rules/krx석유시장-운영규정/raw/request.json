@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2021-12-20",
+  "catalog_startdt": "2022-01-03",
+  "detail_date_header": "[일부개정 2021. 12. 20 규정 제2008호 <시행일 : 2022. 1. 3>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847392",
   "noformyn": "N",

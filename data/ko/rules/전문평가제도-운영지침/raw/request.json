@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-05-19",
+  "catalog_startdt": "2026-05-19",
+  "detail_date_header": "[일부개정 2026. 5. 19 지침 제1003호 <시행일 : 2026. 5. 19>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210203237",
   "noformyn": "N",

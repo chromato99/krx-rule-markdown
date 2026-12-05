@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2014-07-14",
+  "catalog_startdt": "2014-07-14",
+  "detail_date_header": "[제정 2014. 7. 14 규정 제2149호 <시행일 : 2014. 7. 14>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204848017",
   "noformyn": "N",

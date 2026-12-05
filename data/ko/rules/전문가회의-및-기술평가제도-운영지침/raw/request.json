@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2021-04-16",
+  "catalog_startdt": "2021-04-16",
+  "detail_date_header": "[(타)일부개정 2021. 4. 16 지침 제728호 <시행일 : 2021. 4. 16>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847848",
   "noformyn": "N",

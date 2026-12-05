@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2013-01-10",
+  "catalog_startdt": "2013-01-14",
+  "detail_date_header": "[일부개정 2013. 1. 10 규정 제313호 <시행일 : 2013. 1. 14>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847401",
   "noformyn": "N",

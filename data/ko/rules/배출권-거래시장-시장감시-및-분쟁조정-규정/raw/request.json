@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2021-06-22",
+  "catalog_startdt": "2021-06-22",
+  "detail_date_header": "[일부개정 2021. 6. 22 규정 제1972호 <시행일 : 2021. 6. 22>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847819",
   "noformyn": "N",

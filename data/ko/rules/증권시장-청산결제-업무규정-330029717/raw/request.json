@@ -1,0 +1,12 @@
+{
+  "catalog_promuldt": "2026-12-02",
+  "catalog_startdt": "9999-12-31",
+  "detail_date_header": "[일부개정 2026. 12. 2 규정 제2522호 <시행일 : 시행예정>]",
+  "endpoint": "/out/regulation/regulationViewPop.do",
+  "bookid": "330029717",
+  "noformyn": "N",
+  "oldyn": "N",
+  "listed_statehistoryid": "330029774",
+  "statehistoryid": "330029774",
+  "source_content_hash": "bad9c5dadcb765de1dac031bc3f505d8e7c97e11ae418f8baa7a43142dc3779a"
+}

@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2023-06-26",
+  "catalog_startdt": "2023-07-03",
+  "detail_date_header": "[일부개정 2023. 6. 26 규정 제836호 <시행일 : 2023. 7. 3>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847707",
   "noformyn": "N",

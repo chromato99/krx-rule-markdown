@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-09-22",
+  "catalog_startdt": "2025-09-22",
+  "detail_date_header": "[제정 2025. 9. 22 규정 제2358호 <시행일 : 2025.10.24.>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210124215",
   "noformyn": "N",

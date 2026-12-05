@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-09-10",
+  "catalog_startdt": "2026-09-11",
+  "detail_date_header": "[제정 2026. 9. 10 지침 제1019호 <시행일 : 2026. 9. 11>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "330010926",
   "noformyn": "N",
