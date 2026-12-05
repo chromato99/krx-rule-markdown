@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2024-04-30",
+  "catalog_startdt": "2024-05-09",
+  "detail_date_header": "[일부개정 2024. 4. 30 지침 제879호 <시행일 : 2024. 5. 9>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847935",
   "noformyn": "N",

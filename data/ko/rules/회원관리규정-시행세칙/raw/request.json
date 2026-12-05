@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-04-28",
+  "catalog_startdt": "2026-05-04",
+  "detail_date_header": "[일부개정 2026. 4. 28 규정 제2437호 <시행일 : 2026. 5. 4>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210204739",
   "noformyn": "N",

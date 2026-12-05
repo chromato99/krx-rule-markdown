@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-07-01",
+  "catalog_startdt": "2026-07-02",
+  "detail_date_header": "[일부개정 2026. 7. 1 규정 제2459호 <시행일 : 2026. 7. 2>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210224312",
   "noformyn": "N",

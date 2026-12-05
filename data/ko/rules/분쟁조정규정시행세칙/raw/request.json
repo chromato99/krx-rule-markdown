@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2023-08-31",
+  "catalog_startdt": "2023-09-01",
+  "detail_date_header": "[일부개정 2023. 8. 31 규정 제2156호 <시행일 : 2023. 9. 1>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204844636",
   "noformyn": "N",

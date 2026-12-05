@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-03-04",
+  "catalog_startdt": "2025-03-04",
+  "detail_date_header": "[개정 2025. 3. 4 규정 제2286호 <시행일 : 2025. 3. 4>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210016572",
   "noformyn": "N",

@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-09-22",
+  "catalog_startdt": "2025-09-22",
+  "detail_date_header": "[일부개정 2025. 9. 22 규정 제(현행)2283호 <시행일 : 2025.11.3.>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210073008",
   "noformyn": "N",

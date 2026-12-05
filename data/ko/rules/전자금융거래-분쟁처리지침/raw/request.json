@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2023-04-27",
+  "catalog_startdt": "2023-05-02",
+  "detail_date_header": "[제정 2023. 4. 27 지침 제830호 <시행일 : 2023. 5. 2>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204848011",
   "noformyn": "N",

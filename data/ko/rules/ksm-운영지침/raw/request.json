@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2024-09-20",
+  "catalog_startdt": "2024-09-30",
+  "detail_date_header": "[일부개정 2024. 9. 20 지침 제899호 <시행일 : 2024. 9. 30>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847877",
   "noformyn": "N",

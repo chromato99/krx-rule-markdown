@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-03-26",
+  "catalog_startdt": "2025-03-26",
+  "detail_date_header": "[제정 2025. 3. 26 규정 제2319호 <시행일 : 2025.5.12>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210049902",
   "noformyn": "N",

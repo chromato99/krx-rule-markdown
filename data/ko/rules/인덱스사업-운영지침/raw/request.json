@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2024-09-10",
+  "catalog_startdt": "2024-09-10",
+  "detail_date_header": "[(타)일부개정 2024. 9. 10 지침 제2247호 <시행일 : 2024.9.10>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847912",
   "noformyn": "N",

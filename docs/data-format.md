@@ -15,7 +15,11 @@ Frontmatter identifies each document by `id`, `title`, `document_type` and `lang
 
 Each attachment belongs to its parent rule or notice. Its `raw_path` and `text_path` are relative to the data root and stay inside that bundle. Documents, attachments and assets share one ID namespace. Current rules retain annexes and forms. The collector skips duplicate full-text attachments (`전문/JUN`) and past revision material such as `개정이유` and `신구조문`. Amendment notices retain their own attachments.
 
-For a Korean rule, `published_date` and `effective_date` are distinct. A date in the verified detail header takes precedence over the catalog. If the portal says `시행예정` and has only the catalog placeholder `9999-12-31`, the bundle omits `effective_date`; the placeholder is not a legal effective date. An English PDF is the file the portal supplies for the selected rule and may not yet include the latest Korean amendment.
+For a Korean rule, `published_date` (공포일) and `effective_date` (시행일) are distinct. The verified detail header takes precedence for the date it identifies; an effective date is never used as a publication date. If the header has only an effective date, the collector uses the catalog's `promuldt` for publication, or leaves it unset. If the detail says `시행예정` and the catalog returns `startdt` of `9999-12-31`, the bundle omits `effective_date` rather than asserting a calendar date not given in the detail.
+
+The Korean rule's `raw/request.json` also retains the catalog strings (`catalog_promuldt`, `catalog_startdt`) and the visible `detail_date_header`, when supplied. These are observations, not request parameters. They keep a source value such as `9999-12-31` and the detail's `시행예정` independently of the normalized fields.
+
+An English bundle preserves the file KRX supplies for the selected Korean rule. Its `published_date` and `effective_date`, when present, refer to the Korean edition identified by `source_id`; neither field verifies the amendment date printed in the English PDF. The collector does not change the PDF to match the Korean edition.
 
 ## Release manifest
 

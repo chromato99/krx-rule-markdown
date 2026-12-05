@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2014-06-20",
+  "catalog_startdt": "2014-06-23",
+  "detail_date_header": "[일부개정 2014. 6. 20 규정 제1042호 <시행일 : 2014. 6. 23>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847714",
   "noformyn": "N",

@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-09-17",
+  "catalog_startdt": "2025-10-27",
+  "detail_date_header": "[일부개정 2025. 9. 17 규정 제2357호 <시행일 : 2025. 10. 27>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210124485",
   "noformyn": "N",

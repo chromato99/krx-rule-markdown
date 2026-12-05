@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2025-02-27",
+  "catalog_startdt": "2025-02-27",
+  "detail_date_header": "[(타)개정 2025. 2. 27 지침 제926호 <시행일 : 2025. 3. 4.>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210025875",
   "noformyn": "N",

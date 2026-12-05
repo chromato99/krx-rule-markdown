@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2024-05-24",
+  "catalog_startdt": "2024-05-27",
+  "detail_date_header": "[일부개정 2024. 5. 24 규정 제885호 <시행일 : 2024. 5. 27>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204844585",
   "noformyn": "N",

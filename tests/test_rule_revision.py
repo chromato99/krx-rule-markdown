@@ -45,6 +45,23 @@ class RuleRevisionTests(unittest.TestCase):
         self.assertEqual(doc.source_request["listed_statehistoryid"], "202")
         self.assertNotIn("_csrf", doc.source_request)
 
+    def test_catalog_and_detail_dates_are_preserved_without_inventing_an_effective_date(self):
+        node = dict(leaf=True, bookid='100', statehistoryid='202', title='규정',
+                    promuldt='2026. 12. 2.', startdt='9999-12-31')
+        with patch.object(self.client, 'tree_nodes', return_value=[node]):
+            item, = self.client.walk_tree('0', [], 0)
+        header = '[일부개정 2026. 12. 2 규정 제2522호 &lt;시행일 : 시행예정&gt;]'
+        with patch.object(self.client, 'post_form', return_value=f'<p class="jang">{header}</p>'.encode() + page('202', '내용')):
+            doc = self.client.fetch_rule(item)
+        self.assertEqual(doc.source_request.get('catalog_promuldt'), node['promuldt'])
+        self.assertEqual(doc.source_request.get('catalog_startdt'), node['startdt'])
+        self.assertEqual(doc.source_request.get('detail_date_header'), '[일부개정 2026. 12. 2 규정 제2522호 <시행일 : 시행예정>]')
+        self.assertEqual((doc.published_date, doc.effective_date), ('2026-12-02', ''))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'request.json'
+            path.write_text(json.dumps(doc.source_request))
+            self.assertEqual(validate_request_descriptor(path, 'test', doc), [])
+
     def test_matching_default_needs_only_one_request(self):
         with patch.object(self.client, "post_form", return_value=page("202", "correct")) as post:
             doc = self.client.fetch_rule(rule())
@@ -62,6 +79,19 @@ class RuleRevisionTests(unittest.TestCase):
             with (self.subTest(reason=reason), patch.object(self.client, "post_form", return_value=body.encode()),
                   self.assertRaisesRegex(RuleRevisionError, 'body|article')):
                 self.client.fetch_rule(rule())
+
+    def test_supplement_heading_and_unanchored_last_clause_cannot_be_lost(self):
+        prefix = page('202', 'main').decode().removesuffix('</div>')
+        title = '<p class="buchik_title"><a name="330029743">부칙 &lt;제2522호&gt;</a></p>'
+        clause = '<div id="jo">이 규정은 <span>세칙으로 정하는 날</span>부터 시행한다.</div>'
+        footer = '<a name="42">화면 닫기</a>'
+        for inside, outside in [('', title + clause), (title, clause), (title + clause, clause)]:
+            with (self.subTest(inside=inside), patch.object(self.client, 'post_form',
+                  return_value=(prefix + inside + '</div>' + outside + footer).encode()),
+                  self.assertRaisesRegex(RuleRevisionError, 'supplement')):
+                self.client.fetch_rule(rule())
+        with patch.object(self.client, 'post_form', return_value=(prefix + title + clause + '</div>' + footer).encode()):
+            self.assertIn('부터 시행한다.', self.client.fetch_rule(rule()).body)
 
     def test_only_live_inline_download_metadata_identifies_the_edition(self):
         call = download_call("202")

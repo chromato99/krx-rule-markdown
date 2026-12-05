@@ -392,6 +392,16 @@ document_type: rule
                 self.assertEqual(doc.effective_date, expected)
                 self.assertEqual(doc.published_date, "2026-12-02")
 
+    def test_effective_only_header_is_not_a_publication_date(self) -> None:
+        html = ('<p class="jang">&lt;시행일 : 2026. 12. 14&gt;</p>'
+                '<div id="innerbody">조문</div>')
+        for publication in ('2026-12-02', ''):
+            with self.subTest(publication=publication):
+                item = Item(id='1', title='규정', document_type='rule', published_date=publication)
+                doc = parse_rule_document(html, item, 'https://rule.krx.co.kr')
+                self.assertEqual(doc.published_date, publication)
+                self.assertEqual(doc.effective_date, '2026-12-14')
+
     def test_unmatched_inline_end_tag_does_not_truncate_rule(self) -> None:
         html = ('<div id="innerbody"><div><span>제1조</span></span></div>'
                 '<div><a name="bon2"><strong>제2조</strong></a>마지막 조문</div></div>'

@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-06-23",
+  "catalog_startdt": "2026-06-29",
+  "detail_date_header": "[일부개정 2026. 6. 23 지침 제1008호 <시행일 : 2026. 6. 29>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "210202173",
   "noformyn": "N",

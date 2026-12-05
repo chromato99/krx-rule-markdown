@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2017-05-11",
+  "catalog_startdt": "2017-05-12",
+  "detail_date_header": "[일부개정 2017. 5. 11 규정 제552호 <시행일 : 2017. 5. 12>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204847764",
   "noformyn": "N",

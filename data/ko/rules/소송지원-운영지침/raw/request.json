@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2014-03-24",
+  "catalog_startdt": "2014-03-24",
+  "detail_date_header": "[일부개정 2014. 3. 24 지침 제384호 <시행일 : 2014. 3. 24>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "204846763",
   "noformyn": "N",

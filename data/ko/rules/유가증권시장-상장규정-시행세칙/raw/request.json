@@ -1,4 +1,7 @@
 {
+  "catalog_promuldt": "2026-10-02",
+  "catalog_startdt": "2026-10-02",
+  "detail_date_header": "[일부개정 2026. 10. 2 규정 제2513호 <시행일 : 2026. 10. 2>]",
   "endpoint": "/out/regulation/regulationViewPop.do",
   "bookid": "330020420",
   "noformyn": "N",
